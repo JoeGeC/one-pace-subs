@@ -90,13 +90,13 @@ Dialogue: 50,0:07:28.97,0:07:30.55,Main-207+,,0,0,0,,要是媽媽還活著……
 Dialogue: 50,0:07:31.68,0:07:34.27,Main-207+,,0,0,0,,你這種話就說不了多久了。
 Dialogue: 50,0:07:39.06,0:07:43.48,Main-207+,,0,0,0,,我們現在對付的這傢伙，\N就是殺了她的人！
 Dialogue: 50,0:07:43.48,0:07:48.16,Main-207+,,0,0,0,,只要那些老傳說還在稱王稱霸，\N時代就不會改變！
-Dialogue: 50,0:07:49.03,0:07:51.66,Narrator-207+,,0,0,200,,在萬國蛋糕島群島的\N卡卡奧島上，
-Dialogue: 50,0:07:51.66,0:07:56.37,Narrator-207+,,0,0,200,,兩名入侵者來到了\N普琳的家鄉——巧克力鎮。
-Dialogue: 50,0:08:19.69,0:08:22.73,Narrator-207+,,0,0,100,,他們的目標是綁架普琳。
-Dialogue: 50,0:08:24.98,0:08:26.82,Narrator-207+,,0,0,100,,這兩名入侵者是……
-Dialogue: 50,0:08:26.82,0:08:29.95,Narrator-207+,,0,0,100,,黑鬍子海賊團的范·歐葛……
-Dialogue: 50,0:08:29.95,0:08:31.03,Narrator-207+,,0,0,100,,以及……
-Dialogue: 50,0:08:32.28,0:08:33.49,Narrator-207+,,0,0,100,,庫贊。
+Dialogue: 50,0:07:49.03,0:07:51.66,Narrator-207+,,0,0,200,,{\an8\pos(960,225.6)}在萬國蛋糕島群島的\N卡卡奧島上，
+Dialogue: 50,0:07:51.66,0:07:56.37,Narrator-207+,,0,0,200,,{\an8\pos(960,225.6)}兩名入侵者來到了\N普琳的家鄉——巧克力鎮。
+Dialogue: 50,0:08:19.69,0:08:22.73,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}他們的目標是綁架普琳。
+Dialogue: 50,0:08:24.98,0:08:26.82,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}這兩名入侵者是……
+Dialogue: 50,0:08:26.82,0:08:29.95,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}黑鬍子海賊團的范·歐葛……
+Dialogue: 50,0:08:29.95,0:08:31.03,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}以及……
+Dialogue: 50,0:08:32.28,0:08:33.49,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}庫贊。
 Dialogue: 50,0:08:35.29,0:08:40.04,Main-207+,,0,0,0,,我知道你們這些人想逼我做什麼。
 Dialogue: 50,0:08:41.04,0:08:43.34,Main-207+,,0,0,0,,我不會讓你們得逞的。
 Dialogue: 50,0:08:54.18,0:08:56.47,Main-207+,,0,0,0,,{\fad(150,150)}黑色漩渦！
@@ -381,10 +381,10 @@ Dialogue: 50,0:24:41.46,0:24:43.88,Main-207+,,0,0,0,,{\i1}快閃開，S-鯊！
 Dialogue: 50,0:24:43.88,0:24:45.76,Main-207+,,0,0,0,,{\fad(150,150)}光束！
 Dialogue: 50,0:24:55.89,0:24:57.48,Main-207+,,0,0,0,,他竟然發射了雷射光束！
 Dialogue: 50,0:24:57.48,0:24:58.85,Main-207+,,0,0,0,,這傢伙到底是誰啊？！
-Dialogue: 50,0:24:58.85,0:25:01.56,Main-207+,,0,0,100,,{\an8\pos(960,100)}威力還真不是蓋的！
-Dialogue: 50,0:25:01.56,0:25:03.19,Main-207+,,0,0,100,,{\an8}剛才真是好險！
-Dialogue: 50,0:25:04.19,0:25:06.69,Main-207+,,0,0,100,,{\an8}這熾天使還只是個小娃兒！
-Dialogue: 50,0:25:06.69,0:25:08.53,Main-207+,,0,0,200,,{\an8\pos(960,100)}他還沒準備好\N進行雷射實驗呢！
+Dialogue: 50,0:24:58.85,0:25:01.56,Main-207+,,0,0,100,,{\an8\pos(960,131.3)}威力還真不是蓋的！
+Dialogue: 50,0:25:01.56,0:25:03.19,Main-207+,,0,0,100,,{\an8\pos(960,131.3)}剛才真是好險！
+Dialogue: 50,0:25:04.19,0:25:06.69,Main-207+,,0,0,100,,{\an8\pos(960,131.3)}這熾天使還只是個小娃兒！
+Dialogue: 50,0:25:06.69,0:25:08.53,Main-207+,,0,0,200,,{\an8\pos(960,225.6)}他還沒準備好\N進行雷射實驗呢！
 Dialogue: 50,0:25:08.53,0:25:10.36,Main-207+,,0,0,0,,說得沒錯！
 Dialogue: 50,0:25:10.36,0:25:13.32,Main-207+,,0,0,0,,他以為一個熾天使要花多少錢啊？！
 Dialogue: 50,0:25:13.32,0:25:16.04,Main-207+,,0,0,0,,要我把這蠢貨的頭扯下來嗎？！
@@ -439,9 +439,9 @@ Dialogue: 50,0:28:09.88,0:28:11.42,Main-207+,,0,0,0,,糟了，怎麼偏偏現在
 Dialogue: 50,0:28:15.17,0:28:19.05,Main-207+,,0,0,0,,痛痛……我要暫時休戰！
 Dialogue: 50,0:28:19.64,0:28:22.64,Main-207+,,0,0,0,,我可不能錯過\N監測他成長的機會！
 Dialogue: 50,0:28:23.72,0:28:26.60,Main-207+,,0,0,0,,我得去上廁所，\N但一刻也不能浪費！
-Dialogue: 50,0:28:33.57,0:28:35.28,Main-207+,,0,0,0,,{\pos(300,1053)}舒服多了！
-Dialogue: 50,0:28:33.57,0:28:35.28,Main-207+,,0,0,0,,{\pos(950,1053)}舒服多了！
-Dialogue: 50,0:28:33.57,0:28:35.28,Main-207+,,0,0,0,,{\pos(1616,1053)}舒服多了！
+Dialogue: 50,0:28:33.57,0:28:35.28,Main-207+,,0,0,0,,{\an2\pos(300,948.7)}舒服多了！
+Dialogue: 50,0:28:33.57,0:28:35.28,Main-207+,,0,0,0,,{\an2\pos(950,948.7)}舒服多了！
+Dialogue: 50,0:28:33.57,0:28:35.28,Main-207+,,0,0,0,,{\an2\pos(1616,948.7)}舒服多了！
 Dialogue: 50,0:28:36.95,0:28:40.49,Main-207+,,0,0,0,,{\fad(150,150)}消化拳！
 Dialogue: 50,0:28:43.28,0:28:45.41,Main-207+,,0,0,0,,就是這樣！該做實驗了！
 Dialogue: 50,0:28:45.41,0:28:48.37,Main-207+,,0,0,0,,請把所有跟惡魔果實相關的\N資料都拿給我！
@@ -516,22 +516,22 @@ Dialogue: 50,0:32:18.58,0:32:20.59,Main-207+,,0,0,0,,好啊，來吧！
 Dialogue: 50,0:32:20.59,0:32:22.34,Main-207+,,0,0,0,,走吧，喬巴！
 Dialogue: 0,0:01:32.20,0:01:36.62,Title-207+,,0,0,100,,{\an8\pos(960,100)\fscx110\fscy110\c&HE6E6E6&\1a&HFF&\blur0.8\fad(976,0)\t(935,976,\1a&H00&)}六位貝卡帕庫
 Dialogue: 1,0:01:32.20,0:01:36.62,Title-207+,,0,0,100,,{\an8\pos(960,100)\fscx110\fscy110\bord0\c&HE6E6E6&\blur0.8\fad(976,0)}六位貝卡帕庫
-Dialogue: 0,0:07:34.27,0:07:36.98,Captions-207+,,0,0,0,,{\an8\pos(580,100)\alpha&H00&\b400\fnIwata Mincho Old Pro H Strp\fscx200\fscy200\bord3.5\shad1\blur1\1c&H000000&\3c&HF7F7F7&\4c&HF7F7F7&}夏洛特·普琳
-Dialogue: 1,0:07:34.27,0:07:36.98,Captions-207+,,0,0,0,,{\an8\pos(580,100)\alpha&H00&\b400\fnIwata Mincho Old Pro H Strp\fscx200\fscy200\bord0\blur1\c&H000000&}夏洛特·普琳
-Dialogue: 0,0:07:34.27,0:07:36.98,Captions-207+,,0,0,0,,{\an8\pos(580,210)\alpha&H00&\b900\fnA-OTF Maru Folk Pro H-Strp\fscx130\fscy130\bord4\shad1\blur1\c&H000000&\3c&HFFFFFF&\4c&HFFFFFF&}大媽海賊團
-Dialogue: 1,0:07:34.27,0:07:36.98,Captions-207+,,0,0,0,,{\an8\pos(580,210)\alpha&H00&\b900\fnA-OTF Maru Folk Pro H-Strp\fscx130\fscy130\bord0\c&H000000&\blur1}大媽海賊團
-Dialogue: 0,0:09:09.78,0:09:13.70,Captions-207+,,0,0,0,,{\an8\pos(1649,100)\fad(483,0)\fnA-OTF Shin Go Pr5 M-Strp\bord2.5\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(441,483,\1a&H00&)}未來島・蛋頭
-Dialogue: 1,0:09:09.78,0:09:13.70,Captions-207+,,0,0,0,,{\an8\pos(1649,100)\fad(483,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}未來島・蛋頭
-Dialogue: 0,0:09:23.50,0:09:29.47,Captions-207+,,0,0,0,,{\an8\pos(1512,100)\b400\fnIwata Mincho Old Pro H Strp\fscx125\fscy125\c&H000000&\blur1\3c&HFFFFFF&\4c&HFFFFFF&\bord4\fad(976,0)\shad1\1a&HFF&\t(0,976,\1a&H00&)}魯夫，70歲
-Dialogue: 1,0:09:23.50,0:09:29.47,Captions-207+,,0,0,0,,{\an8\pos(1512,100)\b400\fnIwata Mincho Old Pro H Strp\fscx125\fscy125\blur1\bord0\fad(976,0)\c&H000000&}魯夫，70歲
-Dialogue: 0,0:09:23.50,0:09:29.47,Captions-207+,,0,0,0,,{\an8\pos(1512,210)\fnRoboto\b1\c&H000000&\bord5\blur0.8\3c&HFFFFFF&\4c&HFFFFFF&\fscx90\fad(976,0)\fscy90\1a&HFF&\t(0,976,\1a&H00&)}（在某個可能的未來中）
-Dialogue: 1,0:09:23.50,0:09:29.47,Captions-207+,,0,0,0,,{\an8\pos(1512,210)\fnRoboto\b1\c&H000000&\bord0\blur0.8\3c&HFFFFFF&\4c&HFFFFFF&\fscx90\fad(976,0)\fscy90}（在某個可能的未來中）
-Dialogue: 0,0:12:20.22,0:12:23.93,Captions-207+,,0,0,0,,{\an8\pos(1688,100)\fad(476,0)\fnA-OTF Shin Go Pr5 M-Strp\bord2.5\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(434,476,\1a&H00&)}桑尼號守船組
-Dialogue: 1,0:12:20.22,0:12:23.93,Captions-207+,,0,0,0,,{\an8\pos(1688,100)\fad(476,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}桑尼號守船組
-Dialogue: 0,0:13:46.72,0:13:49.68,Captions-207+,,0,0,0,,{\an8\pos(1587.5,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord3\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(437,479,\1a&H00&)}實驗層\N未來島・蛋頭
-Dialogue: 1,0:13:46.72,0:13:49.68,Captions-207+,,0,0,0,,{\an8\pos(1587.5,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}實驗層\N未來島・蛋頭
-Dialogue: 0,0:17:11.09,0:17:14.76,Captions-207+,,0,0,0,,{\an8\pos(1687,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord2.5\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(438,479,\1a&H00&)}在實驗室
-Dialogue: 1,0:17:11.09,0:17:14.76,Captions-207+,,0,0,0,,{\an8\pos(1687,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}在實驗室
+Dialogue: 0,0:07:34.27,0:07:36.98,Captions-207+,,0,0,100,,{\an8\pos(580,100)\alpha&H00&\b400\fnIwata Mincho Old Pro H Strp\fscx200\fscy200\bord3.5\shad1\blur1\1c&H000000&\3c&HF7F7F7&\4c&HF7F7F7&}夏洛特·普琳
+Dialogue: 1,0:07:34.27,0:07:36.98,Captions-207+,,0,0,100,,{\an8\pos(580,100)\alpha&H00&\b400\fnIwata Mincho Old Pro H Strp\fscx200\fscy200\bord0\blur1\c&H000000&}夏洛特·普琳
+Dialogue: 0,0:07:34.27,0:07:36.98,Captions-207+,,0,0,100,,{\an8\pos(580,238.8)\alpha&H00&\b900\fnA-OTF Maru Folk Pro H-Strp\fscx130\fscy130\bord4\shad1\blur1\c&H000000&\3c&HFFFFFF&\4c&HFFFFFF&}大媽海賊團
+Dialogue: 1,0:07:34.27,0:07:36.98,Captions-207+,,0,0,100,,{\an8\pos(580,238.8)\alpha&H00&\b900\fnA-OTF Maru Folk Pro H-Strp\fscx130\fscy130\bord0\c&H000000&\blur1}大媽海賊團
+Dialogue: 0,0:09:09.78,0:09:13.70,Captions-207+,,0,0,100,,{\an8\pos(1649,100)\fad(483,0)\fnA-OTF Shin Go Pr5 M-Strp\bord2.5\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(441,483,\1a&H00&)}未來島・蛋頭
+Dialogue: 1,0:09:09.78,0:09:13.70,Captions-207+,,0,0,100,,{\an8\pos(1649,100)\fad(483,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}未來島・蛋頭
+Dialogue: 0,0:09:23.50,0:09:29.47,Captions-207+,,0,0,100,,{\an8\pos(1512,100)\b400\fnIwata Mincho Old Pro H Strp\fscx125\fscy125\c&H000000&\blur1\3c&HFFFFFF&\4c&HFFFFFF&\bord4\fad(976,0)\shad1\1a&HFF&\t(0,976,\1a&H00&)}魯夫，70歲
+Dialogue: 1,0:09:23.50,0:09:29.47,Captions-207+,,0,0,100,,{\an8\pos(1512,100)\b400\fnIwata Mincho Old Pro H Strp\fscx125\fscy125\blur1\bord0\fad(976,0)\c&H000000&}魯夫，70歲
+Dialogue: 0,0:09:23.50,0:09:29.47,Captions-207+,,0,0,100,,{\an8\pos(1512,190.5)\fnRoboto\b1\c&H000000&\bord5\blur0.8\3c&HFFFFFF&\4c&HFFFFFF&\fscx90\fad(976,0)\fscy90\1a&HFF&\t(0,976,\1a&H00&)}（在某個可能的未來中）
+Dialogue: 1,0:09:23.50,0:09:29.47,Captions-207+,,0,0,100,,{\an8\pos(1512,190.5)\fnRoboto\b1\c&H000000&\bord0\blur0.8\3c&HFFFFFF&\4c&HFFFFFF&\fscx90\fad(976,0)\fscy90}（在某個可能的未來中）
+Dialogue: 0,0:12:20.22,0:12:23.93,Captions-207+,,0,0,100,,{\an8\pos(1688,100)\fad(476,0)\fnA-OTF Shin Go Pr5 M-Strp\bord2.5\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(434,476,\1a&H00&)}桑尼號守船組
+Dialogue: 1,0:12:20.22,0:12:23.93,Captions-207+,,0,0,100,,{\an8\pos(1688,100)\fad(476,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}桑尼號守船組
+Dialogue: 0,0:13:46.72,0:13:49.68,Captions-207+,,0,0,200,,{\an8\pos(1587.5,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord3\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(437,479,\1a&H00&)}實驗層\N未來島・蛋頭
+Dialogue: 1,0:13:46.72,0:13:49.68,Captions-207+,,0,0,200,,{\an8\pos(1587.5,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}實驗層\N未來島・蛋頭
+Dialogue: 0,0:17:11.09,0:17:14.76,Captions-207+,,0,0,100,,{\an8\pos(1687,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord2.5\1a&HFF&\c&H010000&\3c&HFDFDFE&\blur0.8\fscx105\fscy105\t(438,479,\1a&H00&)}在實驗室
+Dialogue: 1,0:17:11.09,0:17:14.76,Captions-207+,,0,0,100,,{\an8\pos(1687,100)\fad(479,0)\fnA-OTF Shin Go Pr5 M-Strp\bord0\1c&H010000&\blur0.8\fscx105\fscy105}在實驗室
 Dialogue: 1,0:25:51.15,0:25:51.20,Captions-207+,,0,0,0,,{\pos(239,71.74)\fscx130\fscy160\fnFOT-Carat Std UB-Strp\fsp4\bord8\c&H41CBD3&\3c&HFDFDFE&\b900\blur3}P
 Dialogue: 1,0:25:51.20,0:25:51.24,Captions-207+,,0,0,0,,{\pos(239,241.08)\fscx130\fscy160\fnFOT-Carat Std UB-Strp\fsp4\bord8\c&H41CBD3&\3c&HFDFDFE&\b900\blur3}P
 Dialogue: 1,0:25:51.24,0:25:51.28,Captions-207+,,0,0,0,,{\pos(239,410.43)\fscx130\fscy160\fnFOT-Carat Std UB-Strp\fsp4\bord8\c&H41CBD3&\3c&HFDFDFE&\b900\blur3}P
@@ -1437,101 +1437,101 @@ Dialogue: 2,0:25:53.45,0:25:53.49,Captions-207+,,0,0,0,,{\pos(857,651.84)\fscx13
 Dialogue: 2,0:25:53.49,0:25:53.53,Captions-207+,,0,0,0,,{\pos(857,647.29)\fscx130\fscy160\fnFOT-Carat Std UB-Strp\fsp4\bord0\c&H1165FA&\3c&HFDFDFE&\b900\blur0.8}e
 Dialogue: 2,0:25:53.53,0:25:53.57,Captions-207+,,0,0,0,,{\pos(857,648.1)\fscx130\fscy160\fnFOT-Carat Std UB-Strp\fsp4\bord0\c&H1165FA&\3c&HFDFDFE&\b900\blur0.8}e
 Dialogue: 2,0:25:53.57,0:25:54.62,Captions-207+,,0,0,0,,{\pos(857,650)\fscx130\fscy160\fnFOT-Carat Std UB-Strp\fsp4\bord0\c&H1165FA&\3c&HFDFDFE&\b900\blur0.8}e
-Dialogue: 0,0:26:56.05,0:26:56.09,Captions-207+,,0,0,0,,{\an8\pos(734.23,100)\alpha&H00&\bord0\shad0.26\blur2\fscx40.94\fscy40.94\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.05,0:26:56.09,Captions-207+,,0,0,0,,{\an8\pos(734.23,100)\alpha&H00&\bord0\shad0.09\blur2\fscx40.94\fscy40.94\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.09,0:26:56.14,Captions-207+,,0,0,0,,{\an8\pos(733.76,100)\alpha&H00&\bord0\shad0.84\blur1.5\fscx65.16\fscy65.16\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.09,0:26:56.14,Captions-207+,,0,0,0,,{\an8\pos(733.76,100)\alpha&H00&\bord0\shad0.28\blur1.5\fscx65.16\fscy65.16\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.14,0:26:56.18,Captions-207+,,0,0,0,,{\an8\pos(733.14,100)\alpha&H00&\bord0\shad1.59\blur1\fscx96.41\fscy96.41\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.14,0:26:56.18,Captions-207+,,0,0,0,,{\an8\pos(733.14,100)\alpha&H00&\bord0\shad0.53\blur1\fscx96.41\fscy96.41\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.18,0:26:56.22,Captions-207+,,0,0,0,,{\an8\pos(732.53,100)\alpha&H00&\bord0\shad2.34\blur0.9\fscx127.66\fscy127.66\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.18,0:26:56.22,Captions-207+,,0,0,0,,{\an8\pos(732.53,100)\alpha&H00&\bord0\shad0.78\blur0.9\fscx127.66\fscy127.66\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.22,0:26:56.26,Captions-207+,,0,0,0,,{\an8\pos(732.05,100)\alpha&H00&\bord0\shad2.94\blur0.78\fscx152.4\fscy152.4\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.22,0:26:56.26,Captions-207+,,0,0,0,,{\an8\pos(732.05,100)\alpha&H00&\bord0\shad0.98\blur0.78\fscx152.4\fscy152.4\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.26,0:26:56.30,Captions-207+,,0,0,0,,{\an8\pos(731.87,100)\alpha&H00&\bord0\shad3.16\blur0.84\fscx161.87\fscy161.87\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.26,0:26:56.30,Captions-207+,,0,0,0,,{\an8\pos(731.87,100)\alpha&H00&\bord0\shad1.05\blur0.84\fscx161.87\fscy161.87\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.30,0:26:56.34,Captions-207+,,0,0,0,,{\an8\pos(731.92,100)\alpha&H00&\bord0\shad3.09\blur0.82\fscx158.91\fscy158.91\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.30,0:26:56.34,Captions-207+,,0,0,0,,{\an8\pos(731.92,100)\alpha&H00&\bord0\shad1.03\blur0.82\fscx158.91\fscy158.91\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:26:56.34,0:26:56.93,Captions-207+,,0,0,0,,{\an8\pos(732,100)\alpha&H00&\bord0\shad3\blur0.8\fscx155\fscy155\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
-Dialogue: 1,0:26:56.34,0:26:56.93,Captions-207+,,0,0,0,,{\an8\pos(732,100)\alpha&H00&\bord0\shad1\blur0.8\fscx155\fscy155\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
-Dialogue: 0,0:25:02.65,0:25:02.69,Captions-207+,,0,0,0,,{\pos(1809,1037)\fnFOT-Carat Std UB-Strp\fscy150\fsp1\fscx150\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur5\b900\fry92.903}愛迪生
-Dialogue: 0,0:25:02.69,0:25:02.73,Captions-207+,,0,0,0,,{\pos(1670.02,968.58)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry336.774\fscy146.786\fscx146.786\b900\blur4.7}愛迪生
-Dialogue: 0,0:25:02.73,0:25:02.77,Captions-207+,,0,0,0,,{\pos(1612.46,940.24)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry580.645\fscy143.571\fscx143.571\b900\blur4.4}愛迪生
-Dialogue: 0,0:25:02.77,0:25:02.81,Captions-207+,,0,0,0,,{\pos(1568.29,918.5)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry818.71\fscy140.357\fscx140.357\b900\blur4.1}愛迪生
-Dialogue: 0,0:25:02.81,0:25:02.86,Captions-207+,,0,0,0,,{\pos(1531.05,900.16)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1062.581\fscy137.143\fscx137.143\b900\blur3.8}愛迪生
-Dialogue: 0,0:25:02.86,0:25:02.90,Captions-207+,,0,0,0,,{\pos(1498.24,884.01)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1306.452\fscy133.929\fscx133.929\b900\blur3.5}愛迪生
-Dialogue: 0,0:25:02.90,0:25:02.94,Captions-207+,,0,0,0,,{\an8\pos(1468.58,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1544.516\fscy130.714\fscx130.714\b900\blur3.2}愛迪生
-Dialogue: 0,0:25:02.94,0:25:02.98,Captions-207+,,0,0,0,,{\an8\pos(1441.3,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1788.387\fscy127.5\fscx127.5\b900\blur2.9}愛迪生
-Dialogue: 0,0:25:02.98,0:25:03.02,Captions-207+,,0,0,0,,{\an8\pos(1415.92,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2032.258\fscy124.286\fscx124.286\b900\blur2.6}愛迪生
-Dialogue: 0,0:25:03.02,0:25:03.06,Captions-207+,,0,0,0,,{\an8\pos(1392.07,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2276.129\fscy121.071\fscx121.071\b900\blur2.3}愛迪生
-Dialogue: 0,0:25:03.06,0:25:03.11,Captions-207+,,0,0,0,,{\an8\pos(1369.52,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2514.194\fscy117.857\fscx117.857\b900\blur2}愛迪生
-Dialogue: 0,0:25:03.11,0:25:03.15,Captions-207+,,0,0,0,,{\an8\pos(1348.07,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2758.065\fscy114.643\fscx114.643\b900\blur1.7}愛迪生
-Dialogue: 0,0:25:03.15,0:25:03.19,Captions-207+,,0,0,0,,{\an8\pos(1327.57,100)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry3001.935\fscy111.429\fscx111.429\b900\blur1.4}愛迪生
-Dialogue: 0,0:25:03.19,0:25:03.23,Captions-207+,,0,0,0,,{\pos(1307.92,790.31)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry3240\fscy108.214\fscx108.214\b900\blur1.1}愛迪生
-Dialogue: 0,0:25:03.23,0:25:03.27,Captions-207+,,0,0,0,,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fry3483.871}愛迪生
-Dialogue: 0,0:25:03.27,0:25:03.31,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frz-2.31\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry12.6}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.31,0:25:03.36,Captions-207+,,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\fry170.95\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz357.89}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.36,0:25:03.40,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fry329.3\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz-1.91}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.40,0:25:03.44,Captions-207+,,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frx0\fry247\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz356.9}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.44,0:25:03.48,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fry208.62\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz2.01}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.48,0:25:03.52,Captions-207+,,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frz358.33\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry232.3}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.52,0:25:03.57,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fry315.9\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz-5.35}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.57,0:25:03.61,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fry15.6\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz0}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.61,0:25:03.65,Captions-207+,,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frz356.9\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry253}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.65,0:25:03.69,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frx0\fry156.5\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz3.97}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.69,0:25:03.73,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fry179\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur1.5\b900\frz0.2}愛{\blur1.15}迪{\blur0.8}生{\blur0.8}{\blur1.15}{\blur1.5}
-Dialogue: 0,0:25:03.73,0:25:03.77,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fry216.4\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz356.4}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.77,0:25:03.82,Captions-207+,,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry261.8}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.82,0:25:03.86,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frx0\fry307.3\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz354.7}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.86,0:25:03.90,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frz-3.49\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry330.7}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
-Dialogue: 0,0:25:03.90,0:25:03.94,Captions-207+,*,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frz-1.78\frx0\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fry342.1}愛迪生
-Dialogue: 0,0:25:03.94,0:25:03.98,Captions-207+,,0,0,0,x,{\pos(1289,781)\fnFOT-Carat Std UB-Strp\frz-0.69\frx0\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fry355.7}愛迪生
-Dialogue: 0,0:25:03.98,0:25:06.69,Captions-207+,,0,0,0,,{\pos(1289,781)\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fnFOT-Carat Std UB-Strp}愛迪生
-Dialogue: 0,0:25:02.77,0:25:03.15,Captions-207+,,0,0,0,,{\move(1761.64,875.55,1506,775,21,355)\fscx122.43\fscy122.43\fnFOT-Comet Std B-Strp\bord0\shad3.67\c&H15AF0C&\4c&H9DD06D&\alpha&H00&\blur3\b700\t(21,355,\fscy100\fry1800\blur0.8\fscx100)}遠見者
-Dialogue: 0,0:25:03.15,0:25:03.77,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\c&H15AF0C&\4c&H9DD06D&\blur0.8\bord0\shad3\b700\t(\fry3600)}遠見者
-Dialogue: 2,0:25:03.77,0:25:05.15,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\bord0\xshad1\yshad1\c&H15AF0C&\4c&H9DD06D&\blur0.8\b700\t(0.4,\fry360)}遠見者
-Dialogue: 1,0:25:03.77,0:25:05.15,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\bord0\xshad2\yshad2\c&H15AF0C&\4c&H9DD06D&\1a&HFE&\3a&HFF&\blur0.8\b700\t(0.4,\fry360)}遠見者
-Dialogue: 0,0:25:03.77,0:25:05.15,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\bord0\xshad3\yshad3\c&H15AF0C&\4c&H9DD06D&\1a&HFE&\3a&HFF&\blur0.8\t(0.4,\fry360)\b700\t(1180,1380,\4c&H144413&)}遠見者
-Dialogue: 2,0:25:05.15,0:25:06.69,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\bord0\xshad1.5\yshad1.5\c&H15AF0C&\4c&H9DD06D&\blur0.8\b700\t(0,477,\xshad1\yshad1\4c&H144413&)}遠見者
-Dialogue: 1,0:25:05.15,0:25:06.69,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\bord0\xshad2\yshad2\c&H15AF0C&\4c&H144413&\1a&HFF&\3a&HFF&\b700\blur0.8}遠見者
-Dialogue: 0,0:25:05.15,0:25:06.69,Captions-207+,,0,0,0,,{\pos(1506,775)\fnFOT-Comet Std B-Strp\bord0\xshad3\yshad3\c&H15AF0C&\4c&H144413&\1a&HFE&\3a&HFF&\b700\blur0.8}遠見者
-Dialogue: 0,0:30:04.95,0:30:04.99,Captions-207+,,0,0,0,,{\an8\pos(414,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:04.95,0:30:04.99,Captions-207+,,0,0,0,,{\an8\pos(414,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:04.99,0:30:05.03,Captions-207+,,0,0,0,,{\an8\pos(942,100)\fax-0.41\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:04.99,0:30:05.03,Captions-207+,,0,0,0,,{\an8\pos(942,100)\fax-0.41\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.03,0:30:05.07,Captions-207+,,0,0,0,,{\an8\pos(1441.41,100)\fax-0.39\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.03,0:30:05.07,Captions-207+,,0,0,0,,{\an8\pos(1441.41,100)\fax-0.39\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.07,0:30:05.12,Captions-207+,,0,0,0,,{\an8\pos(1462,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.07,0:30:05.12,Captions-207+,,0,0,0,,{\an8\pos(1462,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.12,0:30:05.16,Captions-207+,,0,0,0,,{\an8\pos(1484.69,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.12,0:30:05.16,Captions-207+,,0,0,0,,{\an8\pos(1484.69,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.16,0:30:05.20,Captions-207+,,0,0,0,,{\an8\pos(1508.45,100)\fax-0.65\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.16,0:30:05.20,Captions-207+,,0,0,0,,{\an8\pos(1508.45,100)\fax-0.65\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.20,0:30:05.24,Captions-207+,,0,0,0,,{\an8\pos(1520.29,100)\fax-0.71\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.20,0:30:05.24,Captions-207+,,0,0,0,,{\an8\pos(1520.29,100)\fax-0.71\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.24,0:30:05.28,Captions-207+,,0,0,0,,{\an8\pos(1520.29,100)\fax-0.67\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.24,0:30:05.28,Captions-207+,,0,0,0,,{\an8\pos(1520.29,100)\fax-0.67\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.28,0:30:05.33,Captions-207+,,0,0,0,,{\an8\pos(1444.22,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.28,0:30:05.33,Captions-207+,,0,0,0,,{\an8\pos(1444.22,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.33,0:30:05.37,Captions-207+,,0,0,0,,{\an8\pos(1318.64,100)\fax0.13\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.33,0:30:05.37,Captions-207+,,0,0,0,,{\an8\pos(1318.64,100)\fax0.13\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.37,0:30:05.41,Captions-207+,,0,0,0,,{\an8\pos(1264.41,100)\fax0.42\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.37,0:30:05.41,Captions-207+,,0,0,0,,{\an8\pos(1264.41,100)\fax0.42\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.41,0:30:05.45,Captions-207+,,0,0,0,,{\an8\pos(1288.46,100)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.41,0:30:05.45,Captions-207+,,0,0,0,,{\an8\pos(1288.46,100)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:05.45,0:30:07.79,Captions-207+,,0,0,0,,{\an8\pos(1329.44,100)\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:05.45,0:30:07.79,Captions-207+,,0,0,0,,{\an8\pos(1329.44,210)\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:07.79,0:30:07.83,Captions-207+,,0,0,0,*,{\an8\pos(1313.03,100)\fax0.12\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:07.79,0:30:07.83,Captions-207+,,0,0,0,*,{\an8\pos(1313.03,100)\fax0.12\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:07.83,0:30:07.87,Captions-207+,,0,0,0,,{\an8\pos(1292.02,100)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:07.83,0:30:07.87,Captions-207+,,0,0,0,,{\an8\pos(1292.02,100)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:07.87,0:30:07.91,Captions-207+,,0,0,0,,{\an8\pos(1277.43,100)\fax0.31\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:07.87,0:30:07.91,Captions-207+,,0,0,0,,{\an8\pos(1277.43,100)\fax0.31\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:07.91,0:30:07.95,Captions-207+,,0,0,0,,{\an8\pos(1274.89,100)\fax0.32\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:07.91,0:30:07.95,Captions-207+,,0,0,0,,{\an8\pos(1274.89,100)\fax0.32\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:07.95,0:30:07.99,Captions-207+,,0,0,0,,{\an8\pos(1446.78,100)\fax-0.09\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:07.95,0:30:07.99,Captions-207+,,0,0,0,,{\an8\pos(1446.78,100)\fax-0.09\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
-Dialogue: 0,0:30:07.99,0:30:08.04,Captions-207+,,0,0,0,,{\an8\pos(1770.27,100)\fax-0.47\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
-Dialogue: 1,0:30:07.99,0:30:08.04,Captions-207+,,0,0,0,,{\an8\pos(1770.27,100)\fax-0.47\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:26:56.05,0:26:56.09,Captions-207+,,0,0,100,,{\an8\pos(734.23,100)\alpha&H00&\bord0\shad0.26\blur2\fscx40.94\fscy40.94\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.05,0:26:56.09,Captions-207+,,0,0,100,,{\an8\pos(734.23,100)\alpha&H00&\bord0\shad0.09\blur2\fscx40.94\fscy40.94\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.09,0:26:56.14,Captions-207+,,0,0,100,,{\an8\pos(733.76,100)\alpha&H00&\bord0\shad0.84\blur1.5\fscx65.16\fscy65.16\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.09,0:26:56.14,Captions-207+,,0,0,100,,{\an8\pos(733.76,100)\alpha&H00&\bord0\shad0.28\blur1.5\fscx65.16\fscy65.16\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.14,0:26:56.18,Captions-207+,,0,0,100,,{\an8\pos(733.14,100)\alpha&H00&\bord0\shad1.59\blur1\fscx96.41\fscy96.41\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.14,0:26:56.18,Captions-207+,,0,0,100,,{\an8\pos(733.14,100)\alpha&H00&\bord0\shad0.53\blur1\fscx96.41\fscy96.41\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.18,0:26:56.22,Captions-207+,,0,0,100,,{\an8\pos(732.53,100)\alpha&H00&\bord0\shad2.34\blur0.9\fscx127.66\fscy127.66\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.18,0:26:56.22,Captions-207+,,0,0,100,,{\an8\pos(732.53,100)\alpha&H00&\bord0\shad0.78\blur0.9\fscx127.66\fscy127.66\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.22,0:26:56.26,Captions-207+,,0,0,100,,{\an8\pos(732.05,100)\alpha&H00&\bord0\shad2.94\blur0.78\fscx152.4\fscy152.4\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.22,0:26:56.26,Captions-207+,,0,0,100,,{\an8\pos(732.05,100)\alpha&H00&\bord0\shad0.98\blur0.78\fscx152.4\fscy152.4\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.26,0:26:56.30,Captions-207+,,0,0,100,,{\an8\pos(731.87,100)\alpha&H00&\bord0\shad3.16\blur0.84\fscx161.87\fscy161.87\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.26,0:26:56.30,Captions-207+,,0,0,100,,{\an8\pos(731.87,100)\alpha&H00&\bord0\shad1.05\blur0.84\fscx161.87\fscy161.87\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.30,0:26:56.34,Captions-207+,,0,0,100,,{\an8\pos(731.92,100)\alpha&H00&\bord0\shad3.09\blur0.82\fscx158.91\fscy158.91\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.30,0:26:56.34,Captions-207+,,0,0,100,,{\an8\pos(731.92,100)\alpha&H00&\bord0\shad1.03\blur0.82\fscx158.91\fscy158.91\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:26:56.34,0:26:56.93,Captions-207+,,0,0,100,,{\an8\pos(732,100)\alpha&H00&\bord0\shad3\blur0.8\fscx155\fscy155\fnFOT-Carat Std UB-Strp\c&H52F5FE&\4a&H4D&\b900\4c&HE1D7F0&}約克{\4c&H844CBE&}貪婪者
+Dialogue: 1,0:26:56.34,0:26:56.93,Captions-207+,,0,0,100,,{\an8\pos(732,100)\alpha&H00&\bord0\shad1\blur0.8\fscx155\fscy155\fnFOT-Carat Std UB-Strp\c&H52F5FE&\b900\4c&H58BAE9&}約克{\c&HBEEBFC&}貪婪者
+Dialogue: 0,0:25:02.65,0:25:02.69,Captions-207+,,0,0,100,,{\an8\pos(1809,235.6)\fnFOT-Carat Std UB-Strp\fscy150\fsp1\fscx150\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur5\b900\fry92.903}愛迪生
+Dialogue: 0,0:25:02.69,0:25:02.73,Captions-207+,,0,0,100,,{\an8\pos(1670.02,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry336.774\fscy146.786\fscx146.786\b900\blur4.7}愛迪生
+Dialogue: 0,0:25:02.73,0:25:02.77,Captions-207+,,0,0,100,,{\an8\pos(1612.46,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry580.645\fscy143.571\fscx143.571\b900\blur4.4}愛迪生
+Dialogue: 0,0:25:02.77,0:25:02.81,Captions-207+,,0,0,100,,{\an8\pos(1568.29,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry818.71\fscy140.357\fscx140.357\b900\blur4.1}愛迪生
+Dialogue: 0,0:25:02.81,0:25:02.86,Captions-207+,,0,0,100,,{\an8\pos(1531.05,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1062.581\fscy137.143\fscx137.143\b900\blur3.8}愛迪生
+Dialogue: 0,0:25:02.86,0:25:02.90,Captions-207+,,0,0,100,,{\an8\pos(1498.24,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1306.452\fscy133.929\fscx133.929\b900\blur3.5}愛迪生
+Dialogue: 0,0:25:02.90,0:25:02.94,Captions-207+,,0,0,100,,{\an8\pos(1468.58,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1544.516\fscy130.714\fscx130.714\b900\blur3.2}愛迪生
+Dialogue: 0,0:25:02.94,0:25:02.98,Captions-207+,,0,0,100,,{\an8\pos(1441.3,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry1788.387\fscy127.5\fscx127.5\b900\blur2.9}愛迪生
+Dialogue: 0,0:25:02.98,0:25:03.02,Captions-207+,,0,0,100,,{\an8\pos(1415.92,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2032.258\fscy124.286\fscx124.286\b900\blur2.6}愛迪生
+Dialogue: 0,0:25:03.02,0:25:03.06,Captions-207+,,0,0,100,,{\an8\pos(1392.07,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2276.129\fscy121.071\fscx121.071\b900\blur2.3}愛迪生
+Dialogue: 0,0:25:03.06,0:25:03.11,Captions-207+,,0,0,100,,{\an8\pos(1369.52,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2514.194\fscy117.857\fscx117.857\b900\blur2}愛迪生
+Dialogue: 0,0:25:03.11,0:25:03.15,Captions-207+,,0,0,100,,{\an8\pos(1348.07,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry2758.065\fscy114.643\fscx114.643\b900\blur1.7}愛迪生
+Dialogue: 0,0:25:03.15,0:25:03.19,Captions-207+,,0,0,100,,{\an8\pos(1327.57,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry3001.935\fscy111.429\fscx111.429\b900\blur1.4}愛迪生
+Dialogue: 0,0:25:03.19,0:25:03.23,Captions-207+,,0,0,100,,{\an8\pos(1307.92,235.6)\fnFOT-Carat Std UB-Strp\fsp1\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\fry3240\fscy108.214\fscx108.214\b900\blur1.1}愛迪生
+Dialogue: 0,0:25:03.23,0:25:03.27,Captions-207+,,0,0,100,,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fry3483.871}愛迪生
+Dialogue: 0,0:25:03.27,0:25:03.31,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frz-2.31\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry12.6}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.31,0:25:03.36,Captions-207+,,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\fry170.95\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz357.89}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.36,0:25:03.40,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fry329.3\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz-1.91}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.40,0:25:03.44,Captions-207+,,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frx0\fry247\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz356.9}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.44,0:25:03.48,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fry208.62\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz2.01}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.48,0:25:03.52,Captions-207+,,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frz358.33\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry232.3}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.52,0:25:03.57,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fry315.9\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz-5.35}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.57,0:25:03.61,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fry15.6\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz0}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.61,0:25:03.65,Captions-207+,,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frz356.9\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry253}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.65,0:25:03.69,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frx0\fry156.5\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz3.97}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.69,0:25:03.73,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fry179\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur1.5\b900\frz0.2}愛{\blur1.15}迪{\blur0.8}生{\blur0.8}{\blur1.15}{\blur1.5}
+Dialogue: 0,0:25:03.73,0:25:03.77,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fry216.4\fnFOT-Carat Std UB-Strp\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz356.4}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.77,0:25:03.82,Captions-207+,,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry261.8}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.82,0:25:03.86,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frx0\fry307.3\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\frz354.7}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.86,0:25:03.90,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frz-3.49\frx0\fscy105\fsp1\fscx105\shad4\c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur2\b900\fry330.7}愛{\blur1.4}迪{\blur0.8}生{\blur0.8}{\blur1.4}{\blur2}
+Dialogue: 0,0:25:03.90,0:25:03.94,Captions-207+,*,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frz-1.78\frx0\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fry342.1}愛迪生
+Dialogue: 0,0:25:03.94,0:25:03.98,Captions-207+,,0,0,100,x,{\an8\pos(1289,235.6)\fnFOT-Carat Std UB-Strp\frz-0.69\frx0\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fry355.7}愛迪生
+Dialogue: 0,0:25:03.98,0:25:06.69,Captions-207+,,0,0,100,,{\an8\pos(1289,235.6)\fscy105\fsp1\fscx105\shad4\1c&H4DF4FD&\4a&H99&\bord0\4c&H6D6D6D&\blur0.8\b900\fnFOT-Carat Std UB-Strp}愛迪生
+Dialogue: 0,0:25:02.77,0:25:03.15,Captions-207+,,0,0,100,,{\an8\pos(960,342.2)\fscx122.43\fscy122.43\fnFOT-Comet Std B-Strp\bord0\shad3.67\c&H15AF0C&\4c&H9DD06D&\alpha&H00&\blur3\b700\t(21,355,\fscy100\fry1800\blur0.8\fscx100)}遠見者
+Dialogue: 0,0:25:03.15,0:25:03.77,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\c&H15AF0C&\4c&H9DD06D&\blur0.8\bord0\shad3\b700\t(\fry3600)}遠見者
+Dialogue: 2,0:25:03.77,0:25:05.15,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\bord0\xshad1\yshad1\c&H15AF0C&\4c&H9DD06D&\blur0.8\b700\t(0.4,\fry360)}遠見者
+Dialogue: 1,0:25:03.77,0:25:05.15,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\bord0\xshad2\yshad2\c&H15AF0C&\4c&H9DD06D&\1a&HFE&\3a&HFF&\blur0.8\b700\t(0.4,\fry360)}遠見者
+Dialogue: 0,0:25:03.77,0:25:05.15,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\bord0\xshad3\yshad3\c&H15AF0C&\4c&H9DD06D&\1a&HFE&\3a&HFF&\blur0.8\t(0.4,\fry360)\b700\t(1180,1380,\4c&H144413&)}遠見者
+Dialogue: 2,0:25:05.15,0:25:06.69,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\bord0\xshad1.5\yshad1.5\c&H15AF0C&\4c&H9DD06D&\blur0.8\b700\t(0,477,\xshad1\yshad1\4c&H144413&)}遠見者
+Dialogue: 1,0:25:05.15,0:25:06.69,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\bord0\xshad2\yshad2\c&H15AF0C&\4c&H144413&\1a&HFF&\3a&HFF&\b700\blur0.8}遠見者
+Dialogue: 0,0:25:05.15,0:25:06.69,Captions-207+,,0,0,100,,{\an8\pos(1506,342.2)\fnFOT-Comet Std B-Strp\bord0\xshad3\yshad3\c&H15AF0C&\4c&H144413&\1a&HFE&\3a&HFF&\b700\blur0.8}遠見者
+Dialogue: 0,0:30:04.95,0:30:04.99,Captions-207+,,0,0,100,,{\an8\pos(414,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:04.95,0:30:04.99,Captions-207+,,0,0,100,,{\an8\pos(414,180.84)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:04.99,0:30:05.03,Captions-207+,,0,0,100,,{\an8\pos(942,100)\fax-0.41\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:04.99,0:30:05.03,Captions-207+,,0,0,100,,{\an8\pos(942,180.84)\fax-0.41\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.03,0:30:05.07,Captions-207+,,0,0,100,,{\an8\pos(1441.41,100)\fax-0.39\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.03,0:30:05.07,Captions-207+,,0,0,100,,{\an8\pos(1441.41,180.84)\fax-0.39\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.07,0:30:05.12,Captions-207+,,0,0,100,,{\an8\pos(1462,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.07,0:30:05.12,Captions-207+,,0,0,100,,{\an8\pos(1462,180.84)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.12,0:30:05.16,Captions-207+,,0,0,100,,{\an8\pos(1484.69,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.12,0:30:05.16,Captions-207+,,0,0,100,,{\an8\pos(1484.69,180.84)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.16,0:30:05.20,Captions-207+,,0,0,100,,{\an8\pos(1508.45,100)\fax-0.65\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.16,0:30:05.20,Captions-207+,,0,0,100,,{\an8\pos(1508.45,180.84)\fax-0.65\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.20,0:30:05.24,Captions-207+,,0,0,100,,{\an8\pos(1520.29,100)\fax-0.71\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.20,0:30:05.24,Captions-207+,,0,0,100,,{\an8\pos(1520.29,180.84)\fax-0.71\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.24,0:30:05.28,Captions-207+,,0,0,100,,{\an8\pos(1520.29,100)\fax-0.67\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.24,0:30:05.28,Captions-207+,,0,0,100,,{\an8\pos(1520.29,180.84)\fax-0.67\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.28,0:30:05.33,Captions-207+,,0,0,100,,{\an8\pos(1444.22,100)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.28,0:30:05.33,Captions-207+,,0,0,100,,{\an8\pos(1444.22,180.84)\fax-0.4\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.33,0:30:05.37,Captions-207+,,0,0,100,,{\an8\pos(1318.64,100)\fax0.13\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.33,0:30:05.37,Captions-207+,,0,0,100,,{\an8\pos(1318.64,180.84)\fax0.13\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.37,0:30:05.41,Captions-207+,,0,0,100,,{\an8\pos(1264.41,100)\fax0.42\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.37,0:30:05.41,Captions-207+,,0,0,100,,{\an8\pos(1264.41,180.84)\fax0.42\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.41,0:30:05.45,Captions-207+,,0,0,100,,{\an8\pos(1288.46,100)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.41,0:30:05.45,Captions-207+,,0,0,100,,{\an8\pos(1288.46,180.84)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:05.45,0:30:07.79,Captions-207+,,0,0,100,,{\an8\pos(1329.44,100)\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:05.45,0:30:07.79,Captions-207+,,0,0,100,,{\an8\pos(1329.44,180.84)\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:07.79,0:30:07.83,Captions-207+,,0,0,100,*,{\an8\pos(1313.03,100)\fax0.12\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:07.79,0:30:07.83,Captions-207+,,0,0,100,*,{\an8\pos(1313.03,180.84)\fax0.12\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:07.83,0:30:07.87,Captions-207+,,0,0,100,,{\an8\pos(1292.02,100)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:07.83,0:30:07.87,Captions-207+,,0,0,100,,{\an8\pos(1292.02,180.84)\fax0.23\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:07.87,0:30:07.91,Captions-207+,,0,0,100,,{\an8\pos(1277.43,100)\fax0.31\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:07.87,0:30:07.91,Captions-207+,,0,0,100,,{\an8\pos(1277.43,180.84)\fax0.31\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:07.91,0:30:07.95,Captions-207+,,0,0,100,,{\an8\pos(1274.89,100)\fax0.32\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:07.91,0:30:07.95,Captions-207+,,0,0,100,,{\an8\pos(1274.89,180.84)\fax0.32\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:07.95,0:30:07.99,Captions-207+,,0,0,100,,{\an8\pos(1446.78,100)\fax-0.09\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:07.95,0:30:07.99,Captions-207+,,0,0,100,,{\an8\pos(1446.78,180.84)\fax-0.09\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
+Dialogue: 0,0:30:07.99,0:30:08.04,Captions-207+,,0,0,100,,{\an8\pos(1770.27,100)\fax-0.47\fnFOT-Carat Std UB-Strp\fsp2\bord5\c&H000000&\fscy110\fscx110\b900\blur0.7}釋迦 正義者
+Dialogue: 1,0:30:07.99,0:30:08.04,Captions-207+,,0,0,100,,{\an8\pos(1770.27,180.84)\fax-0.47\fnFOT-Carat Std UB-Strp\fsp2\bord0\c&H50F7FB&\4a&HFF&\fscy110\fscx110\b900\blur0.6}釋迦{\c&HE2B012&}正義者
 Dialogue: 0,0:00:00.77,0:00:06.53,Credits-207+,,0,0,0,,{\pos(1441.48,653.85)\fscx55\fscy55\fnFOT-Aokane Std EB-Strp\b800\bord0\c&H4D0403&}Video Editing
 Dialogue: 0,0:00:00.77,0:00:06.53,Credits-207+,,0,0,0,,{\pos(1460.57,676.49)\fscx90\fscy90\fnFOT-Aokane Std EB-Strp\b800\bord0\c&H4D0403&}Feeso\NGalaxy 9000
 Dialogue: 0,0:00:18.96,0:00:20.96,Credits-207+,,0,0,0,,{\an1\fscx75\fscy75\fnFOT-Carat Std UB-Strp\b900\bord0\c&H4CDAE6&\pos(184,140)}Timing

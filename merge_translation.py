@@ -351,7 +351,7 @@ def _clip_dy(orig_text, text, style, dialogue_marginv, new_top, res_y, style_map
     if not CLIP_TAG_RE.search(orig_text):
         return 0
     old = _text_extent(orig_text, style, dialogue_marginv, res_y, style_map, style_fonts,
-                       nlines=_visible_line_count(text))
+                       nlines=_line_count(text, style, style_fonts))
     return new_top - old[0] if old else 0
 
 
@@ -368,7 +368,17 @@ def _float(v):
 
 
 def _parse_style_fonts(raw_lines):
-    """Return {style_name_lower: (Fontsize, ScaleY)} from the [V4+ Styles] header."""
+    """Return {style_name_lower: (Fontsize, ScaleY, ScaleX, wrap_width)} from the
+    [V4+ Styles] header. wrap_width is the line width the renderer wraps at
+    (PlayResX minus the style's left/right margins), or None under WrapStyle 2
+    (no automatic wrapping)."""
+    res_x, wrap_style = DEFAULT_RES_X, 0
+    for line in raw_lines:
+        low = line.lower()
+        if low.startswith("playresx:"):
+            res_x = _float(line.split(":", 1)[1].strip()) or DEFAULT_RES_X
+        elif low.startswith("wrapstyle:"):
+            wrap_style = int(_float(line.split(":", 1)[1].strip()))
     fonts = {}
     for line in raw_lines:
         m = STYLE_LINE_RE.match(line.strip())
@@ -378,7 +388,9 @@ def _parse_style_fonts(raw_lines):
         if len(parts) < 22:
             continue
         try:
-            fonts[parts[0].strip().lower()] = (float(parts[2]), float(parts[12]))
+            wrap_w = None if wrap_style == 2 else res_x - float(parts[19]) - float(parts[20])
+            fonts[parts[0].strip().lower()] = (float(parts[2]), float(parts[12]),
+                                               float(parts[11]), wrap_w)
         except ValueError:
             continue
     return fonts
@@ -398,7 +410,7 @@ def _visible_line_count(text):
 def _line_height(text, style, style_fonts):
     """Rendered height of one text line: font size x vertical scale, with
     \\fs / \\fscy overrides taking precedence over the style's values."""
-    size, scale_y = style_fonts.get(style.strip().lower(), (0.0, 100.0))
+    size, scale_y = style_fonts.get(style.strip().lower(), (0.0, 100.0))[:2]
     tags = _strip_comments(text)
     fs = FS_TAG_RE.search(tags)
     fscy = FSCY_TAG_RE.search(tags)
@@ -407,6 +419,41 @@ def _line_height(text, style, style_fonts):
     if fscy:
         scale_y = float(fscy.group(1))
     return size * scale_y / 100 * POS_LINE_SPACING
+
+
+def _glyph_em(ch):
+    """Approximate advance of one character in ems: CJK / full-width glyphs are
+    square; Latin in the dialogue fonts averages ~0.36em (measured off burned-in
+    Impress BT narration in Egghead 17: 40 chars over ~1170px at \\fs82)."""
+    return 1.0 if ord(ch) >= 0x2E80 else 0.36
+
+
+def _line_count(text, style, style_fonts):
+    """Rendered line count: explicit \\N breaks plus the renderer's own
+    word-wrapping of any line wider than the style's wrap width. Long
+    narration ("Before long, news of King Cobra's murder and the disappearance
+    of Princess Vivi," — Egghead 17) is authored as ONE line and wrapped to two
+    on screen; counting only \\N sized that English block a line short, so the
+    Chinese placed below it landed on its second line."""
+    n = _visible_line_count(text)
+    size, _scale_y, scale_x, wrap_w = style_fonts.get(style.strip().lower(),
+                                                      (0.0, 100.0, 100.0, None))
+    tags = _strip_comments(text)
+    fs = FS_TAG_RE.search(tags)
+    fscx = re.search(r'\\fscx(\d+(?:\.\d+)?)', tags)
+    if fs:
+        size = float(fs.group(1))
+    if fscx:
+        scale_x = float(fscx.group(1))
+    if (not wrap_w or size <= 0 or "\\q2" in tags or POS_TYPESET_RE.search(tags)):
+        return n
+    em = size * scale_x / 100
+    body = re.sub(r'\{[^}]*\}', '', text).replace("\\n", " ").replace("\\h", " ")
+    wrapped = 0
+    for seg in body.split("\\N"):
+        width = sum(_glyph_em(c) for c in seg.strip()) * em
+        wrapped += max(1, -(-width // wrap_w))
+    return max(n, int(wrapped))
 
 
 def _alignment(text, style, style_map):
@@ -431,7 +478,7 @@ def _text_extent(text, style, dialogue_marginv, res_y, style_map, style_fonts, n
         return None
     tags = _strip_comments(text)
     zone = _zone(_alignment(tags, style, style_map))
-    h = (nlines or _visible_line_count(text)) * _line_height(tags, style, style_fonts)
+    h = (nlines or _line_count(text, style, style_fonts)) * _line_height(tags, style, style_fonts)
     _x, y = _orig_pos(tags)
     if y is None:
         m = re.search(r'\\move\(\s*[^,]+,\s*([^,]+)', tags)
@@ -482,7 +529,7 @@ def _plan_pos_offsets(raw_lines, translations, res_y, style_map, style_fonts, sk
             continue
         en_top, en_bottom = extent
 
-        zh_h = _visible_line_count(translations[line_num]) * line_h
+        zh_h = _line_count(translations[line_num], style, style_fonts) * line_h
         room_above = en_top - POS_GAP
         room_below = res_y - (en_bottom + POS_GAP)
         if room_above >= zh_h or room_above >= room_below:
@@ -603,7 +650,7 @@ def _plan_top_positions(raw_lines, translations, res_x, res_y, style_map):
                 "place": plain,
                 "is_caption": False,
                 "plain": plain,
-                "nlines": 1 + plain.count("\\N"),
+                "nlines": _line_count(plain, style, style_fonts),
                 "line_h": _line_height(plain, style, style_fonts),
                 "members": [],
             })
@@ -650,7 +697,7 @@ def _plan_top_positions(raw_lines, translations, res_x, res_y, style_map):
             "place": place,
             "is_caption": is_caption,
             "plain": plain,
-            "nlines": 1 + trans_text.count("\\N"),
+            "nlines": _line_count(trans_text, style, style_fonts),
             "line_h": _line_height(trans_text, style, style_fonts),
             "members": [],
         })

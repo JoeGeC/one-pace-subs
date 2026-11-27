@@ -141,7 +141,7 @@ Dialogue: 50,0:09:18.70,0:09:21.17,Main-207+,,0,0,0,,這就是我的推論！
 Dialogue: 50,0:09:22.50,0:09:26.63,Main-207+,,0,0,0,,追問神是否存在根本毫無意義！{Z}
 Dialogue: 50,0:09:27.84,0:09:30.80,Main-207+,,0,0,0,,這世界不是很耐人尋味嗎？！
 Dialogue: 50,0:09:35.68,0:09:39.56,Main-207+,,0,0,0,,這些傢伙…難道不明白\N自己身在何處嗎？
-Dialogue: 50,0:09:40.27,0:09:43.69,Main-207+,,0,0,200,,{\an8\pos(960,100)}這裡可不是政府和海賊\N胡鬧的遊樂場！
+Dialogue: 50,0:09:40.27,0:09:43.69,Main-207+,,0,0,200,,{\an8\pos(960,225.6)}這裡可不是政府和海賊\N胡鬧的遊樂場！
 Dialogue: 50,0:09:46.82,0:09:48.94,Main-207+,,0,0,0,,今天本來是我的休假日。
 Dialogue: 50,0:09:48.94,0:09:50.78,Main-207+,,0,0,0,,{\i1}你怎麼拖這麼久，戰桃丸？！
 Dialogue: 50,0:09:51.65,0:09:53.91,Main-207+,,0,0,0,,喂，龐克老頭！
@@ -350,10 +350,10 @@ Dialogue: 50,0:27:06.69,0:27:07.90,Main-207+,,0,0,0,,我從沒搭過這種—
 Dialogue: 50,0:27:15.49,0:27:18.37,Main-207+,,0,0,0,,這還真厲害！
 Dialogue: 50,0:27:19.08,0:27:21.54,Main-207+,,0,0,0,,這是哪裡？！貝卡帕庫在哪？！
 Dialogue: 50,0:27:24.33,0:27:27.21,Main-207+,,0,0,0,,我還能打…
-Dialogue: 50,0:27:27.21,0:27:29.09,Main-207+,,0,0,0,,{\pos(1420,1053)}什麼？！你是誰？！
-Dialogue: 50,0:27:29.09,0:27:30.71,Main-207+,,0,0,0,,{\pos(462,590)}那是魯夫！\N發生了很多事！
-Dialogue: 50,0:27:30.71,0:27:32.46,Main-207+,,0,0,0,,{\pos(462,590)}我晚點再跟你說！
-Dialogue: 50,0:27:32.46,0:27:33.84,Main-207+,,0,0,0,,{\pos(1420,1053)}這太荒唐了！
+Dialogue: 50,0:27:27.21,0:27:29.09,Main-207+,,0,0,0,,{\an2\pos(1420,948.7)}什麼？！你是誰？！
+Dialogue: 50,0:27:29.09,0:27:30.71,Main-207+,,0,0,0,,{\an2\pos(462,391.4)}那是魯夫！\N發生了很多事！
+Dialogue: 50,0:27:30.71,0:27:32.46,Main-207+,,0,0,0,,{\an2\pos(462,485.7)}我晚點再跟你說！
+Dialogue: 50,0:27:32.46,0:27:33.84,Main-207+,,0,0,0,,{\an2\pos(1420,948.7)}這太荒唐了！
 Dialogue: 50,0:27:35.93,0:27:38.47,Main-207+,,0,0,0,,喔，我好像開始習慣了—\N不對！太快了！{Z}
 Dialogue: 50,0:27:38.47,0:27:39.76,Main-207+,,0,0,0,,閉嘴啦，船醫！
 Dialogue: 50,0:27:39.76,0:27:40.51,Main-207+,,0,0,0,,好快…
@@ -468,9 +468,9 @@ Dialogue: 0,0:04:35.46,0:04:38.17,Title-207+,,0,0,100,,{\an8\pos(960,100)\fscx11
 Dialogue: 1,0:04:35.46,0:04:38.17,Title-207+,,0,0,100,,{\an8\pos(960,100)\fscx110\fscy110\bord0\c&HE6E6E6&\blur0.8\fad(733,0)}人類最強的形態
 Dialogue: 0,0:05:34.98,0:05:39.65,Captions-207+,,0,0,200,,{\an8\pos(428,100)\fscx120\fscy120\fnFOT-KafuTechno Std U Strp\fsp1\b900\bord2.5\shad0\c&HFCFCFB&\3c&HFCFCFB&\4c&HFCFCFB&\1a&HFF&\blur0.8\fad(942,0)\t(900,942,\1a&H00&)}貓貓果實：豹型態\N覺醒形態
 Dialogue: 1,0:05:34.98,0:05:39.65,Captions-207+,,0,0,200,,{\an8\pos(428,100)\fad(942,0)\b900\fnFOT-KafuTechno Std U Strp\fscx120\fscy120\blur0.8\bord0\shad0\fsp1\c&H0D0C12&\3c&HFCFCFB&\4c&HFCFCFB&}貓貓果實：豹型態\N覺醒形態
-Dialogue: 2,0:09:40.81,0:09:45.98,Captions-207+,,0,0,200,,{\an8\pos(508,210)\fad(980,0)\fnIwata Mincho Old Pro H Strp\fscx150\fscy150\bord0\blur0.8\c&H000000&\3c&HFDFEFE&\4c&HFDFEFE&}戰桃丸\N{\fscx90\fscy90}海軍本部科學部隊隊長
-Dialogue: 1,0:09:40.81,0:09:45.98,Captions-207+,,0,0,200,,{\an8\pos(508,210)\fad(980,0)\fnIwata Mincho Old Pro H Strp\fscx150\fscy150\blur0.8\1a&HFF&\c&H000000&\3c&HFDFEFE&\4c&HFDFEFE&\t(938,980,\1a&H00&)\bord3\shad1}戰桃丸\N{\fscx90\fscy90}海軍本部科學部隊隊長
-Dialogue: 0,0:09:40.81,0:09:45.98,Captions-207+,,0,0,200,,{\an8\pos(508,210)\fad(980,0)\fnIwata Mincho Old Pro H Strp\fscx150\fscy150\1a&HFF&\c&HFDFEFE&\3c&HD7D7D7&\4c&HFDFEFE&\bord6\blur5}戰桃丸\N{\fscx90\fscy90}海軍本部科學部隊隊長
+Dialogue: 2,0:09:40.81,0:09:45.98,Captions-207+,,0,0,200,,{\an8\pos(508,660)\fad(980,0)\fnIwata Mincho Old Pro H Strp\fscx150\fscy150\bord0\blur0.8\c&H000000&\3c&HFDFEFE&\4c&HFDFEFE&}戰桃丸\N{\fscx90\fscy90}海軍本部科學部隊隊長
+Dialogue: 1,0:09:40.81,0:09:45.98,Captions-207+,,0,0,200,,{\an8\pos(508,660)\fad(980,0)\fnIwata Mincho Old Pro H Strp\fscx150\fscy150\blur0.8\1a&HFF&\c&H000000&\3c&HFDFEFE&\4c&HFDFEFE&\t(938,980,\1a&H00&)\bord3\shad1}戰桃丸\N{\fscx90\fscy90}海軍本部科學部隊隊長
+Dialogue: 0,0:09:40.81,0:09:45.98,Captions-207+,,0,0,200,,{\an8\pos(508,660)\fad(980,0)\fnIwata Mincho Old Pro H Strp\fscx150\fscy150\1a&HFF&\c&HFDFEFE&\3c&HD7D7D7&\4c&HFDFEFE&\bord6\blur5}戰桃丸\N{\fscx90\fscy90}海軍本部科學部隊隊長
 Dialogue: 0,0:11:52.07,0:11:53.53,Captions-207+,,0,0,100,,{\an8\pos(966,100)\fnM+ 1c\fsp-1\fscx130\fscy130\c&HEFD749&\bord0\blur0.8\4c&H8F3977&\shad3\b1}權限晶片
 Dialogue: 0,0:27:59.91,0:28:03.87,Captions-207+,,0,0,100,,{\an8\pos(1565,100)\fscx90\fscy90\fnRoboto\b1\bord2.5\c&HF2F6F1&\3c&HF2F6F1&\1a&HFF&\blur0.7\fad(482,0)\t(440,482,\1a&H00&)}實驗室內部
 Dialogue: 1,0:27:59.91,0:28:03.87,Captions-207+,,0,0,100,,{\an8\pos(1565,100)\fnRoboto\b1\blur0.7\bord0\fscx90\fscy90\c&H000101&\fad(482,0)}實驗室內部

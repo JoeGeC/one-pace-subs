@@ -375,8 +375,8 @@ Dialogue: 50,0:23:54.83,0:23:56.79,Main-207+,,0,0,0,,{\fad(150,150)}橡膠…
 Dialogue: 50,0:23:56.79,0:23:58.50,Main-207+,,0,0,0,,{\fad(150,150)}六王…
 Dialogue: 50,0:23:58.50,0:24:00.21,Main-207+,,0,0,0,,{\fad(150,150)}…猿王…
 Dialogue: 50,0:24:01.67,0:24:03.05,Main-207+,,0,0,0,,{\fad(150,150)}－…槍！\N－…槍！
-Dialogue: 50,0:24:35.95,0:24:39.04,Narrator-207+,,0,0,100,,在新世界的某座島嶼上…
-Dialogue: 50,0:24:43.75,0:24:46.84,Narrator-207+,,0,0,100,,有一間位於小港口的酒吧。
+Dialogue: 50,0:24:35.95,0:24:39.04,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}在新世界的某座島嶼上…
+Dialogue: 50,0:24:43.75,0:24:46.84,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}有一間位於小港口的酒吧。
 Dialogue: 50,0:24:46.84,0:24:48.59,Main-207+,,0,0,0,,你這個大混蛋！
 Dialogue: 50,0:24:49.01,0:24:51.18,Main-207+,,0,0,0,,我是認真的！
 Dialogue: 50,0:24:51.18,0:24:53.14,Main-207+,,0,0,0,,帶我去，帶我去！
@@ -416,8 +416,8 @@ Dialogue: 50,0:26:33.15,0:26:35.62,Main-207+,,0,0,0,,會演變成戰爭嗎，傑
 Dialogue: 50,0:26:35.62,0:26:38.66,Main-207+,,0,0,0,,我不會把這座島變成戰場的。
 Dialogue: 50,0:26:38.66,0:26:40.79,Main-207+,,0,0,0,,哇！他好帥喔！
 Dialogue: 50,0:26:41.37,0:26:45.25,Main-207+,,0,0,0,,我不想在這裡造成太大的破壞。
-Dialogue: 50,0:26:46.79,0:26:50.42,Narrator-207+,,0,0,100,,這是一片驕傲戰士的土地。
-Dialogue: 50,0:26:50.42,0:26:51.59,Narrator-207+,,0,0,100,,艾爾巴夫。
+Dialogue: 50,0:26:46.79,0:26:50.42,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}這是一片驕傲戰士的土地。
+Dialogue: 50,0:26:50.42,0:26:51.59,Narrator-207+,,0,0,100,,{\an8\pos(960,131.3)}艾爾巴夫。
 Dialogue: 50,0:27:01.06,0:27:03.18,Main-207+,,0,0,0,,你們願意幫我們嗎？
 Dialogue: 50,0:27:03.18,0:27:05.15,Main-207+,,0,0,0,,多利。布洛基。
 Dialogue: 50,0:27:06.77,0:27:08.98,Main-207+,,0,0,0,,沒問題，兄弟！
@@ -454,25 +454,25 @@ Dialogue: 0,0:02:55.82,0:02:57.99,Captions-207+,,0,0,100,,{\an8\pos(679,100)\fsc
 Dialogue: 0,0:02:57.99,0:02:58.03,Captions-207+,,0,0,100,,{\an8\pos(674,100)\fscx91.61\fscy91.61\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-40,-40,59,330)}C棟
 Dialogue: 0,0:02:58.03,0:02:58.07,Captions-207+,,0,0,100,,{\an8\pos(658,100)\fscx96.87\fscy96.87\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-80,-80,19,290)}C棟
 Dialogue: 0,0:02:58.07,0:02:58.12,Captions-207+,,0,0,100,,{\an8\pos(628,100)\fscx106.71\fscy106.71\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-130,-130,-31,240)}C棟
-Dialogue: 0,0:02:58.12,0:02:58.16,Captions-207+,,0,0,0,,{\pos(581,435)\fscx121.99\fscy121.99\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-170,-170,-71,200)}C棟
-Dialogue: 0,0:02:58.16,0:02:58.20,Captions-207+,,0,0,0,,{\pos(512,401)\fscx143.95\fscy143.95\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-210,-210,-111,160)}C棟
-Dialogue: 0,0:02:58.20,0:02:58.24,Captions-207+,,0,0,0,,{\pos(419,357)\fscx174.32\fscy174.32\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-250,-250,-151,120)}C棟
-Dialogue: 0,0:02:58.24,0:02:58.28,Captions-207+,,0,0,0,,{\pos(299,298)\fscx213.16\fscy213.16\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-290,-290,-191,80)}C棟
-Dialogue: 0,0:02:58.28,0:02:58.32,Captions-207+,,0,0,0,,{\pos(163,230)\fscx260.53\fscy260.53\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-330,-330,-231,40)}C棟
-Dialogue: 0,0:02:55.82,0:02:57.99,Captions-207+,,0,0,100,,{\an8\pos(1227,265)\fscx90\fscy90\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}B棟
-Dialogue: 0,0:02:57.99,0:02:58.03,Captions-207+,,0,0,100,,{\an8\pos(1232,100)\fscx91.61\fscy91.61\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-40,-40,59,330)}B棟
-Dialogue: 0,0:02:58.03,0:02:58.07,Captions-207+,,0,0,100,,{\an8\pos(1248,100)\fscx96.87\fscy96.87\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-80,-80,19,290)}B棟
-Dialogue: 0,0:02:58.07,0:02:58.12,Captions-207+,,0,0,100,,{\an8\pos(1278,100)\fscx106.71\fscy106.71\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-130,-130,-31,240)}B棟
-Dialogue: 0,0:02:58.12,0:02:58.16,Captions-207+,,0,0,0,,{\pos(1324,435)\fscx121.99\fscy121.99\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-170,-170,-71,200)}B棟
-Dialogue: 0,0:02:58.16,0:02:58.20,Captions-207+,,0,0,0,,{\pos(1389,401)\fscx143.95\fscy143.95\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-210,-210,-111,160)}B棟
-Dialogue: 0,0:02:58.20,0:02:58.24,Captions-207+,,0,0,0,,{\pos(1481,357)\fscx174.32\fscy174.32\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-250,-250,-151,120)}B棟
-Dialogue: 0,0:02:58.24,0:02:58.28,Captions-207+,,0,0,0,,{\pos(1597,298)\fscx213.16\fscy213.16\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-290,-290,-191,80)}B棟
-Dialogue: 0,0:02:58.28,0:02:58.32,Captions-207+,,0,0,0,,{\pos(1740,230)\fscx260.53\fscy260.53\an5\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-330,-330,-231,40)}B棟
-Dialogue: 0,0:02:55.82,0:02:57.99,Captions-207+,,0,0,100,,{\an8\pos(960,430)\fscx90\fscy90\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}A棟
-Dialogue: 0,0:02:57.99,0:02:58.03,Captions-207+,,0,0,100,,{\an8\pos(960.5,100)\fscx91.61\fscy91.61\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}A棟
-Dialogue: 0,0:02:58.03,0:02:58.07,Captions-207+,,0,0,100,,{\an8\pos(962,100)\fscx96.87\fscy96.87\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}A棟
-Dialogue: 0,0:02:58.07,0:03:03.08,Captions-207+,,0,0,0,,{\fnA-OTF Shin Go Pr5 M-Strp\b505\bord3\c&HFFFCF5&\3c&HFFFCF5&\4c&HFFFCF5&\shad1.5\blur0.8\1a&HFF&\fad(271,0)\t(229,271,\1a&H00&)\pos(1639,650)\fscx115\fscy115}三樓\NA棟
-Dialogue: 1,0:02:58.07,0:03:03.08,Captions-207+,,0,0,0,,{\fnA-OTF Shin Go Pr5 M-Strp\b505\blur0.8\bord0\c&H000101&\fad(271,0)\pos(1639,650)\fscx115\fscy115}三樓\NA棟
+Dialogue: 0,0:02:58.12,0:02:58.16,Captions-207+,,0,0,100,,{\an8\pos(581,100)\fscx121.99\fscy121.99\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-170,-170,-71,200)}C棟
+Dialogue: 0,0:02:58.16,0:02:58.20,Captions-207+,,0,0,100,,{\an8\pos(512,100)\fscx143.95\fscy143.95\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-210,-210,-111,160)}C棟
+Dialogue: 0,0:02:58.20,0:02:58.24,Captions-207+,,0,0,100,,{\an8\pos(419,100)\fscx174.32\fscy174.32\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-250,-250,-151,120)}C棟
+Dialogue: 0,0:02:58.24,0:02:58.28,Captions-207+,,0,0,100,,{\an8\pos(299,100)\fscx213.16\fscy213.16\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-290,-290,-191,80)}C棟
+Dialogue: 0,0:02:58.28,0:02:58.32,Captions-207+,,0,0,100,,{\an8\pos(163,100)\fscx260.53\fscy260.53\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-330,-330,-231,40)}C棟
+Dialogue: 0,0:02:55.82,0:02:57.99,Captions-207+,,0,0,100,,{\an8\pos(1227,521.98)\fscx90\fscy90\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}B棟
+Dialogue: 0,0:02:57.99,0:02:58.03,Captions-207+,,0,0,100,,{\an8\pos(1232,521.98)\fscx91.61\fscy91.61\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-40,-40,59,330)}B棟
+Dialogue: 0,0:02:58.03,0:02:58.07,Captions-207+,,0,0,100,,{\an8\pos(1248,521.98)\fscx96.87\fscy96.87\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-80,-80,19,290)}B棟
+Dialogue: 0,0:02:58.07,0:02:58.12,Captions-207+,,0,0,100,,{\an8\pos(1278,521.98)\fscx106.71\fscy106.71\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-130,-130,-31,240)}B棟
+Dialogue: 0,0:02:58.12,0:02:58.16,Captions-207+,,0,0,100,,{\an8\pos(1324,521.98)\fscx121.99\fscy121.99\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-170,-170,-71,200)}B棟
+Dialogue: 0,0:02:58.16,0:02:58.20,Captions-207+,,0,0,100,,{\an8\pos(1389,521.98)\fscx143.95\fscy143.95\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-210,-210,-111,160)}B棟
+Dialogue: 0,0:02:58.20,0:02:58.24,Captions-207+,,0,0,100,,{\an8\pos(1481,521.98)\fscx174.32\fscy174.32\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-250,-250,-151,120)}B棟
+Dialogue: 0,0:02:58.24,0:02:58.28,Captions-207+,,0,0,100,,{\an8\pos(1597,521.98)\fscx213.16\fscy213.16\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-290,-290,-191,80)}B棟
+Dialogue: 0,0:02:58.28,0:02:58.32,Captions-207+,,0,0,100,,{\an8\pos(1740,521.98)\fscx260.53\fscy260.53\fnRoboto\b1\bord0\c&H1B1816&\blur0.8\fade(255,0,255,-330,-330,-231,40)}B棟
+Dialogue: 0,0:02:55.82,0:02:57.99,Captions-207+,,0,0,100,,{\an8\pos(960,277.78)\fscx90\fscy90\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}A棟
+Dialogue: 0,0:02:57.99,0:02:58.03,Captions-207+,,0,0,100,,{\an8\pos(960.5,277.78)\fscx91.61\fscy91.61\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}A棟
+Dialogue: 0,0:02:58.03,0:02:58.07,Captions-207+,,0,0,100,,{\an8\pos(962,277.78)\fscx96.87\fscy96.87\fnRoboto\b1\bord0\c&H1B1816&\blur0.8}A棟
+Dialogue: 0,0:02:58.07,0:03:03.08,Captions-207+,,0,0,200,,{\an8\pos(1639,100)\fnA-OTF Shin Go Pr5 M-Strp\b505\bord3\c&HFFFCF5&\3c&HFFFCF5&\4c&HFFFCF5&\shad1.5\blur0.8\1a&HFF&\fad(271,0)\t(229,271,\1a&H00&)\fscx115\fscy115}三樓\NA棟
+Dialogue: 1,0:02:58.07,0:03:03.08,Captions-207+,,0,0,200,,{\an8\pos(1639,100)\fnA-OTF Shin Go Pr5 M-Strp\b505\blur0.8\bord0\c&H000101&\fad(271,0)\fscx115\fscy115}三樓\NA棟
 Dialogue: 0,0:04:47.31,0:04:55.07,Captions-207+,,0,0,200,,{\an8\pos(1671,100)\fnA-OTF Shin Go Pr5 M-Strp\b505\bord3\c&HFFFCFC&\3c&HFFFCFC&\4c&HFFFCFC&\shad1.5\blur0.8}二樓\NA棟
 Dialogue: 1,0:04:47.31,0:04:55.07,Captions-207+,,0,0,200,,{\an8\pos(1671,100)\fnA-OTF Shin Go Pr5 M-Strp\b505\blur0.8\bord0\c&H030101&}二樓\NA棟
 Dialogue: 0,0:05:40.32,0:05:43.41,Captions-207+,,0,0,300,,{\an8\pos(1671,100)\fnA-OTF Shin Go Pr5 M-Strp\b505\bord2\c&HF9F8F7&\3c&HF9F8F7&\4c&HF9F8F7&\shad1\blur0.8\fad(0,356)\t(2734,2776,\1a&HFF&)}控制室\N四樓\NA棟
