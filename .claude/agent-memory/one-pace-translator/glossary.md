@@ -6002,3 +6002,19 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Manmayer (Celestial Dragon family) | 曼梅耶家 | COINED phonetic, Egghead 22 |
 | Hands of liberation | 解放之手 | Egghead 22 |
 | Beehive, the Pirate Island (caption) | 新世界\N海賊島 蜂巢 | Egghead 22 |
+## 33 Egghead Shaved (Kuma Cut, anime 1131-1136 — Kuma's past)
+| Kumachi (Ginny/Bonney's name for Kuma) | 熊熊 | same as "Kuma bear" (Egghead 22) |
+| King Bekori (Sorbet Kingdom) | 貝可利國王 | COINED phonetic |
+| Bulldog (former king two generations ago) | 布爾多格 | COINED phonetic |
+| Gyogyo (Sorbet fisherman) / Totts / Potato / Pert | 魚魚 / 托茲 / 波泰托 / 珀特 | COINED |
+| Tumi, South Blue | 南海 托米 | COINED |
+| Sapphire Scales (Ginny/Bonney's disease) | 青玉鱗 | |
+| White Lead Disease | 珀鉛病 | |
+| Age-Age Fruit (Bonney) | 歲歲果實 | |
+| Age Skewer / Distorted Future / Nika-Like Future (Bonney attacks) | 年齡串刺 / 扭曲的未來 / 宛如尼卡的未來 | COINED |
+| Alpha (CP8 agent posing as nurse) | 阿爾法 | caption "CP8 情報員\N阿爾法" |
+| Betty (Revolutionary, Eastern Forces) | 貝蒂 | Eastern Forces Captain = 東軍軍隊長 |
+| Solo Revolution of the Sorbet Kingdom | 雪葩王國的單人革命 | COINED |
+| Marines' Science Group, Laboratory 8 | 海軍科學班 第8研究所 | later Egghead (蛋頭) |
+| Timid pacifist (origin of "Pacifista") | 膽小的和平主義者 | |
+| Hands of Liberation | 解放之手 | |
