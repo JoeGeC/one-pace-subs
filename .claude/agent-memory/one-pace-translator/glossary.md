@@ -5994,3 +5994,11 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Benevolent King of the Waves (Marine big brother's nickname; Fan Letter) | 波上仁王 | COINED |
 | 3D2Y (Luffy's message) | 3D2Y | kept as-is |
 | Greengrocer brothers (Fan Letter Marines) | 蔬果店兄弟（哥哥／弟弟） | COINED |
+| Buccaneer (race; Kuma's bloodline) | 巴卡尼亞族 | Egghead 22. "buccaneer boy" = 巴卡尼亞族的小鬼 |
+| Kuma bear (Ginny/Iva's nickname for Kuma, くまちー) | 熊熊 | Egghead 22 (also title card) |
+| Clapp (Kuma's father) | 克拉普 | COINED phonetic, Egghead 22 |
+| Knights of God | 神之騎士團 | Egghead 22 caption "St. Figarland Garling\NKnight of God" = 費加蘭·加林聖\N神之騎士團 |
+| Native-Hunting Competition (God Valley) | 獵殺原住民大賽 | COINED, Egghead 22 |
+| Manmayer (Celestial Dragon family) | 曼梅耶家 | COINED phonetic, Egghead 22 |
+| Hands of liberation | 解放之手 | Egghead 22 |
+| Beehive, the Pirate Island (caption) | 新世界\N海賊島 蜂巢 | Egghead 22 |
