@@ -5991,3 +5991,6 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Shark Crunch (Jinbe, Fishman Karate; Onigashima 31) | 鯊魚碎擊 | COINED |
 | Mariarson (Black Maria fire attack; Onigashima+ 33) | 瑪麗亞縱火 | COINED |
 | Undying Thistle (Marco attack; Onigashima+ 33) | 不死薊 | COINED |
+| Benevolent King of the Waves (Marine big brother's nickname; Fan Letter) | 波上仁王 | COINED |
+| 3D2Y (Luffy's message) | 3D2Y | kept as-is |
+| Greengrocer brothers (Fan Letter Marines) | 蔬果店兄弟（哥哥／弟弟） | COINED |
