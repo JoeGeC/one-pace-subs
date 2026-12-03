@@ -6018,3 +6018,30 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Marines' Science Group, Laboratory 8 | 海軍科學班 第8研究所 | later Egghead (蛋頭) |
 | Timid pacifist (origin of "Pacifista") | 膽小的和平主義者 | |
 | Hands of Liberation | 解放之手 | |
+
+## 33 Egghead Shaved (Shaved Egghead, anime 1137–1144 — buster call → Vegapunk broadcast → Gorosei descend)
+| English | 繁體中文 | Notes |
+|---|---|---|
+| Spider geezer (Bonney/Luffy's name for Saturn) | 蜘蛛老頭 | COINED |
+| Buster Call | 非常召集 | established (L984) |
+| Vacuum Rocket (Egghead elevator to the Labophase) | 真空火箭 | COINED |
+| Giant Pirate Crew / Red Ogre Brogy / Blue Ogre Dorry | 巨兵海賊團 / 「赤鬼」布洛基 / 「青鬼」多利 | |
+| Oimo / Kashii | 歐伊摩 / 卡西 | VERIFIED (L4197/L4198) |
+| Great Erik (Giant Pirates' ship) | 大艾立克號 | COINED |
+| Vice Admiral Red King | 赤王中將 | COINED |
+| Vice Admirals Bluegrass / Urban / Hound / Guillotine / Tosa / Pomsky | 布魯格拉斯 / 厄本 / 杭德 / 吉洛汀 / 土佐 / 博美斯基 | COINED (verify_names NOT_FOUND); Doberman 杜貝爾曼 (L5934) |
+| Tosa Bite | 土佐咬擊 | COINED |
+| Catarina Devon "Crescent Moon Hunter" | 「新月獵人」卡達莉納·戴彭 | VERIFIED |
+| Dog-Dog Fruit, Mythical Type, Model: Nine-Tailed Fox | 犬犬果實 幻獸種 九尾狐型態 | |
+| Warp-Warp Fruit (Van Augur) | 瞬移果實 | COINED |
+| "The commodore" (Blackbeard crew's title for Teach, 提督) | 提督 | |
+| Caribou / "Wet-Haired" | 乾隱布 / 「濕髮」乾隱布 | repo-established (11 files) |
+| Gum-Gum Dawn Gatling / Dawn Cymbal | 橡膠橡膠……黎明……機關槍 / ……鈸 | COINED |
+| Bubble Shield (Pacifista) | 泡泡護盾 | repo usage |
+| Alice (Iceberg's secretary) | 愛麗絲 | COINED; caption 冰山的秘書\N愛麗絲 |
+| Vega Coffee (instant coffee) | 貝卡咖啡 | COINED |
+| Gorosei beasts: Sandworm / Bakotsu / Fengxi / Itsumade / Gyuki | 沙蟲 / 馬骨 / 封豨 / 以津真天 / 牛鬼 | Calligraphy captions 〝…〞 |
+| Highest Authority of the World Government | 世界政府最高權力 | |
+| Three-Sword Style: Huhuva… Spot Hunt (Zoro) / Hand Gun: Spots (Lucci) | 三刀流：呼呼哇……獵豹斑 / 手槍：豹之點 | COINED |
+| Sun Saw | 太陽鋸 | COINED |
+| ED22 (Egghead ED, "Beep-bup-beep") | English lines translated (嗶噗嗶…); romaji ED22 JP kept | reuse from 1139+40 tsv |
