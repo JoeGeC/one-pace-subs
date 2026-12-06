@@ -606,8 +606,8 @@ Dialogue: 3,0:07:51.37,0:07:52.83,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じ�
 Dialogue: 0,0:07:53.35,0:07:56.06,Default ZH,,0,0,0,,{\q2}你們有聽到這傢伙說的嗎？！\N他一直在編這種東西耶！
 Dialogue: 0,0:07:56.06,0:07:58.27,Main-207+ ZH,,0,0,0,,那個老頭真是太好笑了！
 Dialogue: 0,0:07:58.27,0:08:00.98,Main-207+ ZH,,0,0,0,,那怎麼{\i1}可能？！{\i}
-Dialogue: 2,0:08:00.96,0:08:03.43,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord1.8\blur0.6\b0\shad0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1739.65,384.08)}櫻花王國\N{\fs35}（喬巴的故鄉）
-Dialogue: 3,0:08:00.96,0:08:03.43,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\b0\c&H030301&\4c&HFFFFFF&\4a&H00&\pos(1739.65,384.08)\shad0.6\4a&HFF&}櫻花王國\N{\fs35}（喬巴的故鄉）
+Dialogue: 2,0:08:00.96,0:08:03.43,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord1.8\blur0.6\b0\shad0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1739.65,369.71)}櫻花王國\N{\fs35}（喬巴的故鄉）
+Dialogue: 3,0:08:00.96,0:08:03.43,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\b0\c&H030301&\4c&HFFFFFF&\4a&H00&\pos(1739.65,369.71)\shad0.6\4a&HFF&}櫻花王國\N{\fs35}（喬巴的故鄉）
 Dialogue: 0,0:08:03.44,0:08:06.49,Main-207+ ZH,,0,0,0,,這種事怎麼會發生？
 Dialogue: 0,0:08:08.45,0:08:12.03,Main-207+ ZH,,0,0,0,,{\q2}我們的這個世界\N還真是充滿了奇妙啊！
 Dialogue: 0,0:08:12.58,0:08:15.58,Main-207+ ZH,,0,0,0,,{\q2}那座山差不多\N就是兩百公尺高。
@@ -706,8 +706,8 @@ Dialogue: 0,0:14:15.27,0:14:16.81,Main-207+ ZH,,0,0,0,,那冥王就是——
 Dialogue: 0,0:14:19.23,0:14:20.73,Main-207+ ZH,,0,0,0,,桃之助{\i1}大人{\i}！
 Dialogue: 0,0:14:21.28,0:14:23.19,Main-207+ ZH,,0,0,0,,請您注意言辭！
 Dialogue: 0,0:14:23.65,0:14:25.89,Main-207+ ZH,,0,0,0,,明白了。抱歉。
-Dialogue: 2,0:14:25.89,0:14:27.90,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord1.8\blur0.6\b0\shad0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1726.54,458.98)}新世界\N空蕩斷崖島\N巴基地區
-Dialogue: 3,0:14:25.89,0:14:27.90,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\b0\c&H030301&\4c&HFFFFFF&\4a&H00&\pos(1726.54,458.98)\shad0.6\4a&HFF&}新世界\N空蕩斷崖島\N巴基地區
+Dialogue: 2,0:14:25.89,0:14:27.90,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord1.8\blur0.6\b0\shad0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1726.54,435.98)}新世界\N空蕩斷崖島\N巴基地區
+Dialogue: 3,0:14:25.89,0:14:27.90,Typeset things ZH,,0,0,0,,{\q2}{\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\b0\c&H030301&\4c&HFFFFFF&\4a&H00&\pos(1726.54,435.98)\shad0.6\4a&HFF&}新世界\N空蕩斷崖島\N巴基地區
 Dialogue: 0,0:14:26.62,0:14:30.37,Main-207+ ZH,,0,0,0,,{\q2}{\i1}在過去，{\i}\N{\i1}古代兵器有三個，{\i}
 Dialogue: 0,0:14:30.37,0:14:34.71,Main-207+ ZH,,0,0,0,,{\q2}{\i1}而喬伊波伊想把它們{\i}\N{\i1}傳承給後世。{\i}
 Dialogue: 0,0:14:35.21,0:14:39.25,Main-207+ ZH,,0,0,0,,{\q2}{\i1}他為什麼要那麼做？{\i}\N{\i1}難道他想讓世界沉得更深嗎？{\i}

@@ -475,8 +475,8 @@ Dialogue: 0,0:10:35.63,0:10:37.76,Main-207+ ZH,,0,0,0,,請問那是什麼呢？
 Dialogue: 0,0:10:38.01,0:10:40.97,Main-207+ ZH,,0,0,0,,{\q2}{\i1}要了解那段時期，{\i}\N{\i1}唯一的方法……{\i}
 Dialogue: 0,0:10:41.35,0:10:45.56,Main-207+ ZH,,0,0,0,,{\q2}{\i1}……就是解讀被稱為{\i}\N{\i1}歷史本文的古代文字……{\i}
 Dialogue: 0,0:10:45.56,0:10:48.73,Main-207+ ZH,,0,0,0,,{\q2}{\i1}……它們散佈在{\i}\N{\i1}世界各地。{\i}
-Dialogue: 0,0:10:50.88,0:10:55.09,Typeset things ZH,,0,0,0,,{\q2\pos(1701.13,555.74)}{\fnA-OTF じゅん Pro 501\fs35\bord1.8\shad0.6\blur0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\b0\pos(1701.13,476.86)}東海\N橘子鎮
-Dialogue: 1,0:10:50.88,0:10:55.09,Typeset things ZH,,0,0,0,,{\q2\pos(1701.13,555.74)}{\fnA-OTF じゅん Pro 501\fs35\bord0\blur0.6\4c&HFFFFFF&\4a&H00&\c&H010101&\b0\shad0.6\4a&HFF&\pos(1701.13,476.86)}東海\N橘子鎮
+Dialogue: 0,0:10:50.88,0:10:55.09,Typeset things ZH,,0,0,0,,{\q2\pos(1701.13,545.67)}{\fnA-OTF じゅん Pro 501\fs35\bord1.8\shad0.6\blur0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\b0\pos(1701.13,476.86)}東海\N橘子鎮
+Dialogue: 1,0:10:50.88,0:10:55.09,Typeset things ZH,,0,0,0,,{\q2\pos(1701.13,545.67)}{\fnA-OTF じゅん Pro 501\fs35\bord0\blur0.6\4c&HFFFFFF&\4a&H00&\c&H010101&\b0\shad0.6\4a&HFF&\pos(1701.13,476.86)}東海\N橘子鎮
 Dialogue: 0,0:10:52.90,0:10:55.11,Main-207+ ZH,,0,0,0,,很久很久以前
 Dialogue: 1,0:10:55.09,0:11:01.93,Typeset things ZH,,0,0,0,,{\fnBurst My Bubble\fs40\blur0.8\c&H5D2B39&\fax-0.095507\fscx106.06\fscy105.48\frz-16.6924\frx-12.8304\fry-5.9932\xbord0.00\ybord0.00\org(1371.77,750.2)\pos(1373.79,802.20)}世界
 Dialogue: 0,0:10:55.32,0:10:58.41,Main-207+ ZH,,0,0,0,,有20位國王聚在一起
@@ -548,8 +548,8 @@ Dialogue: 0,0:15:10.28,0:15:11.91,Main-207+ ZH,,0,0,0,,{\i1}也就是所謂的�
 Dialogue: 0,0:15:21.25,0:15:27.09,Main-207+ ZH,,0,0,0,,{\q2}可以說是喬伊波伊的勢力太過強大，\N逼得他們不得不聯手。
 Dialogue: 0,0:15:27.84,0:15:32.35,Main-207+ ZH,,0,0,0,## AUTOMATIC LINEBREAK ##,我不知道引發這場戰爭的導火線是什麼，
 Dialogue: 0,0:15:32.72,0:15:37.31,Main-207+ ZH,,0,0,0,,{\q2}所以我會稱之為思想的衝突，\N而不是善與惡的問題。
-Dialogue: 0,0:15:40.92,0:15:47.43,Typeset things ZH,,0,0,0,,{\q2\pos(1638.92,1007.11)}{\fnA-OTF じゅん Pro 501\fs40\bord1.8\shad0.6\blur0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\b0\pos(1638.92,938.11)}新世界\N佐烏
-Dialogue: 1,0:15:40.92,0:15:47.43,Typeset things ZH,,0,0,0,,{\q2\pos(1638.92,1007.11)}{\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\4c&HFFFFFF&\4a&H00&\c&H010101&\b0\shad0.6\4a&HFF&\pos(1638.92,938.11)}新世界\N佐烏
+Dialogue: 0,0:15:40.92,0:15:47.43,Typeset things ZH,,0,0,0,,{\q2\pos(1638.92,984.11)}{\fnA-OTF じゅん Pro 501\fs40\bord1.8\shad0.6\blur0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\b0\pos(1638.92,938.11)}新世界 佐烏
+Dialogue: 1,0:15:40.92,0:15:47.43,Typeset things ZH,,0,0,0,,{\q2\pos(1638.92,984.11)}{\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\4c&HFFFFFF&\4a&H00&\c&H010101&\b0\shad0.6\4a&HFF&\pos(1638.92,938.11)}新世界 佐烏
 Dialogue: 0,0:15:41.15,0:15:45.19,Main-207+ ZH,,0,0,0,,{\q2}{\i1}如我先前所說，{\i}\N{\i1}喬伊波伊出生的國家……{\i}
 Dialogue: 0,0:15:45.19,0:15:51.62,Main-207+ ZH,,0,0,0,,{\q2}{\i1}……在900年前就擁有{\i}\N{\i1}先進得難以置信的文明。{\i}
 Dialogue: 0,0:15:54.20,0:15:56.00,Main-207+ ZH,,0,0,0,,喬伊波伊……
@@ -612,5 +612,5 @@ Dialogue: 0,0:19:23.56,0:19:25.52,ED22 ENG ZH,,0,0,0,,{\fad(100,100)\blur7}我�
 Dialogue: 0,0:19:25.52,0:19:27.97,ED22 ENG ZH,,0,0,0,,{\fad(100,100)\blur7}有個陌生人在向我招手
 Dialogue: 0,0:19:27.97,0:19:30.71,ED22 ENG ZH,,0,0,0,,{\fad(100,100)\blur7}笑得燦爛到不像真的
 
-Dialogue: 2,0:01:42.33,0:01:45.79,Typeset things ZH,,0,0,0,,{\q2\pos(349.63,597.37)}{\fad(440,0)\fnA-OTF じゅん Pro 501\fs40\bord1.8\shad0.6\blur0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\b0\1a&HFF&\t(395,440,\1a&H00&)\pos(349.63,509.37)}嘲笑城鎮{\1a&HFF&\3c&HFFFFFF&\c&HFFFFFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\1a&H00&\3c&HFFFFFF&\c&HFFFFFF&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N{\1a&HFF&\3c&HFFFFFF&\c&HFFFFFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\1a&H00&\3c&HFFFFFF&\c&HFFFFFF&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N
-Dialogue: 3,0:01:42.33,0:01:45.79,Typeset things ZH,,0,0,0,,{\q2\pos(349.63,597.37)}{\fad(440,0)\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\4c&HFFFFFF&\4a&H00&\c&H010101&\b0\shad0.6\4a&HFF&\pos(349.63,509.37)}嘲笑城鎮{\c&H010101&\1a&HFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\c&H010101&\1a&H00&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N{\c&H010101&\1a&HFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\c&H010101&\1a&H00&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N
+Dialogue: 2,0:01:42.33,0:01:45.79,Typeset things ZH,,0,0,0,,{\q2\pos(349.63,585.87)}{\fad(440,0)\fnA-OTF じゅん Pro 501\fs40\bord1.8\shad0.6\blur0.6\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\b0\1a&HFF&\t(395,440,\1a&H00&)\pos(349.63,509.37)}嘲笑城鎮{\1a&HFF&\3c&HFFFFFF&\c&HFFFFFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\1a&H00&\3c&HFFFFFF&\c&HFFFFFF&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N{\1a&HFF&\3c&HFFFFFF&\c&HFFFFFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\1a&H00&\3c&HFFFFFF&\c&HFFFFFF&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N
+Dialogue: 3,0:01:42.33,0:01:45.79,Typeset things ZH,,0,0,0,,{\q2\pos(349.63,585.87)}{\fad(440,0)\fnA-OTF じゅん Pro 501\fs40\bord0\blur0.6\4c&HFFFFFF&\4a&H00&\c&H010101&\b0\shad0.6\4a&HFF&\pos(349.63,509.37)}嘲笑城鎮{\c&H010101&\1a&HFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\c&H010101&\1a&H00&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N{\c&H010101&\1a&HFF&\3a&HFF&\4c&HFFFFFF&\4a&HFF&}.{\c&H010101&\1a&H00&\3a&H00&\4c&HFFFFFF&\4a&H00&}\N

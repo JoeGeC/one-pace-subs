@@ -311,8 +311,8 @@ Dialogue: 0,0:02:21.47,0:02:24.06,Main-207+ ZH,,0,0,0,,死亡{\i1}究竟{\i}是�
 Dialogue: 0,0:02:24.44,0:02:27.02,Main-207+ ZH,,0,0,0,,我們的思想究竟存在於何處？
 Dialogue: 0,0:02:32.69,0:02:36.32,Main-207+ ZH,,0,0,0,,{\q2}{\i1}我們的廣播{\i}\N{\i1}終將讓世界連結在一起。{\i}
 Dialogue: 0,0:02:36.86,0:02:42.20,Main-207+ ZH,,0,0,0,,{\q2}{\i1}那意味著得知，{\i}\N{\i1}以及被得知的不安。{\i}
-Dialogue: 1,0:02:44.89,0:02:51.94,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord3.2\shad0.6\blur0.6\b0\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(274.83,897.26)}西羅布村\N（騙人布的故鄉）\N東海
-Dialogue: 2,0:02:44.89,0:02:51.94,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord0\blur0.6\b0\c&H000000&\4c&HFFFFFF&\4a&H00&\shad0.6\4a&HFF&\pos(274.83,897.26)}西羅布村\N（騙人布的故鄉）\N東海
+Dialogue: 1,0:02:44.89,0:02:51.94,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord3.2\shad0.6\blur0.6\b0\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(274.83,868.51)}西羅布村\N（騙人布的故鄉）\N東海
+Dialogue: 2,0:02:44.89,0:02:51.94,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord0\blur0.6\b0\c&H000000&\4c&HFFFFFF&\4a&H00&\shad0.6\4a&HFF&\pos(274.83,868.51)}西羅布村\N（騙人布的故鄉）\N東海
 Dialogue: 0,0:02:47.04,0:02:49.59,Main-207+ ZH,,0,0,0,,{\i1}什麼？！{\i}
 Dialogue: 0,0:02:50.17,0:02:51.96,Main-207+ ZH,,0,0,0,,如果可雅家裡沒有的話，
 Dialogue: 0,0:02:51.96,0:02:54.47,Main-207+ ZH,,0,0,0,,那村裡就沒有人有了！
@@ -336,13 +336,13 @@ Dialogue: 0,0:04:13.38,0:04:16.76,Main-207+ ZH,,0,0,0,,沒錯。他是巴爾吉�
 Dialogue: 0,0:04:16.76,0:04:19.80,Main-207+ ZH,,0,0,0,,{\q2}喔，就是那個引發\N巴爾吉摩爾惡夢的人？！
 Dialogue: 0,0:04:19.80,0:04:23.97,Main-207+ ZH,,0,0,0,,{\q2}那是佛朗基。\N他現在變成一艘船了。
 Dialogue: 0,0:04:25.22,0:04:29.42,Main-207+ ZH,,0,0,0,,好幾十年沒見了，貝卡帕庫。
-Dialogue: 1,0:04:29.42,0:04:34.25,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord3.2\shad0.6\blur0.6\b0\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1653.01,942.49)}小鳥王國\N（喬巴的修行地）\N南海
-Dialogue: 2,0:04:29.42,0:04:34.25,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord0\blur0.6\b0\c&H000000&\4c&HFFFFFF&\4a&H00&\shad0.6\4a&HFF&\pos(1653.01,942.49)}小鳥王國\N（喬巴的修行地）\N南海
+Dialogue: 1,0:04:29.42,0:04:34.25,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord3.2\shad0.6\blur0.6\b0\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1653.01,913.74)}小鳥王國\N（喬巴的修行地）\N南海
+Dialogue: 2,0:04:29.42,0:04:34.25,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs50\bord0\blur0.6\b0\c&H000000&\4c&HFFFFFF&\4a&H00&\shad0.6\4a&HFF&\pos(1653.01,913.74)}小鳥王國\N（喬巴的修行地）\N南海
 Dialogue: 0,0:04:36.48,0:04:40.07,Main-207+ ZH,,0,0,0,,{\q2}大家好像都在談論\N狸貓先生所在的那座島呢。
 Dialogue: 0,0:04:40.07,0:04:41.95,Main-207+ ZH,,0,0,0,,他或許是現代科學之父，
 Dialogue: 0,0:04:42.28,0:04:47.41,Main-207+ ZH,,0,0,0,,{\q2}但貝卡帕庫的科學專業\N也幫忙製造了{\i1}很多{\i}武器。
-Dialogue: 1,0:04:47.39,0:04:50.35,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs40\bord2.4\shad0.6\blur0.6\b0\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1685.18,683.34)}海賊島「蜂巢」\N新世界
-Dialogue: 2,0:04:47.39,0:04:50.35,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs40\bord0\blur0.6\b0\c&H000000&\4c&HFFFFFF&\4a&H00&\shad0.6\4a&HFF&\pos(1685.18,683.34)}海賊島「蜂巢」\N新世界
+Dialogue: 1,0:04:47.39,0:04:50.35,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs40\bord2.4\shad0.6\blur0.6\b0\3c&HFFFFFF&\c&HFFFFFF&\4c&HFFFFFF&\4a&H00&\pos(1685.18,660.34)}海賊島「蜂巢」\N新世界
+Dialogue: 2,0:04:47.39,0:04:50.35,Typeset things ZH,,0,0,0,,{\q2}{\fnFOT-花風テクノ Std H\fs40\bord0\blur0.6\b0\c&H000000&\4c&HFFFFFF&\4a&H00&\shad0.6\4a&HFF&\pos(1685.18,660.34)}海賊島「蜂巢」\N新世界
 Dialogue: 0,0:04:50.37,0:04:52.96,Main-207+ ZH,,0,0,0,,閉上你們的臭嘴，你們這些廢物！
 Dialogue: 0,0:04:52.96,0:04:55.71,Main-207+ ZH,,0,0,0,,{\q2}這個叫貝卡什麼的傢伙\N有話要跟我們說！
 Dialogue: 0,0:04:55.71,0:04:57.21,Main-207+ ZH,,0,0,0,,{\i1}誰{\i}啊？！
