@@ -6045,3 +6045,11 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Three-Sword Style: Huhuva… Spot Hunt (Zoro) / Hand Gun: Spots (Lucci) | 三刀流：呼呼哇……獵豹斑 / 手槍：豹之點 | COINED |
 | Sun Saw | 太陽鋸 | COINED |
 | ED22 (Egghead ED, "Beep-bup-beep") | English lines translated (嗶噗嗶…); romaji ED22 JP kept | reuse from 1139+40 tsv |
+| Sun-Shield (1145+6 title card) / Svalinn Sun-Shield (Dorry & Brogy) | 日之盾 / 斯瓦林日之盾 | COINED, Shaved Egghead 1145+6 |
+| Skilja Split (Dorry & Brogy) | 斯基亞裂斬 | COINED |
+| Hákarl (Elbaf fermented-shark emergency ration) | 發酵鯊魚肉 | COINED (descriptive) |
+| Pacifista Mk. III | 和平主義者Mk.III | |
+| Transmission Transponder Snail | 傳訊電話蟲 | COINED |
+| Strong… Steam… Right (Franky, split; cut off "Knuc—") | 強力……／蒸汽……／……右拳！／……鐵——噗呃！ | |
+| Max Power (Marine shout) | 最大火力 | |
+| Map labels: Nami, Usopp and the rest / Luffy & Giants Current location / Elbaf ship / Bonney and the rest | 娜美、騙人布\N等人 / 魯夫&巨人\N目前位置 / 艾爾巴夫的船 / 波妮\N等人 | |
