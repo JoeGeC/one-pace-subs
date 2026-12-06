@@ -6053,3 +6053,24 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Strong… Steam… Right (Franky, split; cut off "Knuc—") | 強力……／蒸汽……／……右拳！／……鐵——噗呃！ | |
 | Max Power (Marine shout) | 最大火力 | |
 | Map labels: Nami, Usopp and the rest / Luffy & Giants Current location / Elbaf ship / Bonney and the rest | 娜美、騙人布\N等人 / 魯夫&巨人\N目前位置 / 艾爾巴夫的船 / 波妮\N等人 | |
+| Episode titles 1148/1150+1/1152/1153+4/1155: The Wings of Icarus / The Most Free / The Ebb and Flow of the Ages / The Void Fortnight / What Death Means | 伊卡洛斯之翼 / 最自由的 / 時代的潮起潮落 / 空白的兩週 / 死亡的意義 | COINED, Shaved Egghead 1147–1155 |
+| Video Transponder Snail / Transmission Transponder Snail / White Transponder Snail / Long-Distance Transponder Snail / Camsnail | 映像電話蟲 / 傳訊電話蟲 / 白電話蟲 / 長距離電話蟲 / 監視電話蟲 | |
+| Mental Waves (Transponder Snail / Vegapunk brain link) | 腦波 | |
+| the Alliance (20-kingdom coalition, Void Century) | 聯合軍 | |
+| Future Where I'm the Most Free (Bonney) / Giant-Like Future | 我……／……最自由的未來 / 宛如巨人的未來 | COINED |
+| Liberation Nika Punch / Nika Punch (Bonney) | 解放……／尼卡拳 | COINED |
+| Gum-Gum Dawn Balloon | 橡膠橡膠……黎明……氣球 | COINED |
+| Fishman Jujutsu: Piggyback (Jinbe) / Two-Sword Style: Restful Paradise Rashomon (Zoro) | 魚人柔術：背負 / 二刀流：極樂……羅生門 | COINED |
+| Aubade Coup Droit (Brook) / Rock-n-Roll Blaster (Doll) / Strong Impact / Super-Size Hell Memories | 晨曲·直刺 / 搖滾……爆破 / 強力衝擊 / 超大號……地獄回憶 | COINED |
+| Montblanc Cricket (Saruyama Alliance Last Boss) | 蒙布朗·庫力克 | |
+| Demalo Black (former Fake Luffy) / "Joyball" | 迪瑪洛·布萊克 / 喬伊球 | COINED |
+| Marine GS General Hospital / Naval Branch G-4 | 海軍GS綜合醫院 / 海軍G-4支部 | |
+| Marine HQ Special Ops SWORD Captain X Drake | 海軍本部機密特殊部隊 SWORD隊長 X·德雷克 | |
+| Clou D. Clover (Clover's true name) | 克洛·D·克洛巴 | COINED |
+| Sea Beast Weapons / Cloud Plant (island-cloud generator) | 海獸兵器 / 雲工廠 | COINED |
+| Godhead of Science & Defense (Garling's new title) | 科學防衛武神 | matches 武神 used for the Elders |
+| Tequila / Vodka / Rum / Bourbon Wolf | 泰基拉狼 / 伏特加狼 / 蘭姆狼 / 波本狼 | Tequila established; rest COINED |
+| Warland, Elbaph | 戰士之國 艾爾巴夫 | |
+| Bjørn, Sig (giants) | 比約恩、席格 | COINED |
+| Emperor X's hideout / Red Force | 四皇X的根據地 / 紅色勢力號 | |
+| Mock Town (card) / Prodence / Sakura Kingdom / Birdie Kingdom / Orange Town | 嘲笑城鎮 / 普羅丹斯王國 / 櫻花王國 / 小鳥王國 / 橘子鎮 | |
