@@ -6115,3 +6115,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | War-Land (Elbaf) | 戰士之國 | |
 | WEJ lackeys | 世界經濟新聞社的爪牙 | |
 | 1161 title: A Dangerous Deal! Loki of the Underworld and Luffy | 危險的交易！地下世界的洛基與魯夫 | |
+| Stansen (New Giants shipwright) | 斯坦森 | COINED, 1161 |
+| Jewel Tree Adam | 寶樹亞當 | |
+| Underworld (Elbaf's lowest level) / First World | 地下世界 / 最初的世界 | |
+| Special Government Bounty | 政府特別懸賞金 | Loki card 26億貝里 |
+| Painter (CR term, carrying aid; meaning unclear in 1161) | 畫家 | literal — recheck if it recurs |
+| Masters (Chopper's term for Dorry/Brogy) | 師父們 | |
+| 1162 title: A Gargantuan Wave of Emotion - The Dreamlike Scenery of Elbaph | 巨大的感動浪潮──夢幻的艾爾巴夫風景 | |
