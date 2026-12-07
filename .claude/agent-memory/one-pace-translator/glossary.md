@@ -6097,3 +6097,8 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Black Rope Dragon Twister (Zoro) / Elephant Whip (Luffy) / Épaule Strike (Sanji) | 黑繩·大龍捲 / 象鞭 / 肩肉射擊 | split calls |
 | Elbaf ED (English lines, "Here I am straining both my eyes") | translated in 1157; romaji kept | |
 | Episode titles 1157/1158 preview: Nami in a Fix! An Adventure in Block Kingdom / A Quest in the Land of Mystery! The Secret of the Sun God | 娜美陷入危機！積木王國大冒險 / 神秘國度大探險！太陽神的秘密 | |
+| Iscat-sama (cat god of Bigstein Castle) / Needle God (hedgehog) / Fodder (food) | 伊斯卡特大人 / 針神 / 飼料 | COINED, 1158 |
+| Muginn! / Hilmungardr! (attack calls, 1158) | 穆金！ / 希爾蒙加德！ | COINED phonetic |
+| Gum-Gum Dawn Pistol (split) | 橡膠橡膠……／……黎明……／……手槍！ | |
+| Cat Burglar (Nami) | 小賊貓 | |
+| 1159 title: Destroy the Miniature Garden - Escape Block Kingdom! | 破壞箱庭──逃離積木王國！ | |
