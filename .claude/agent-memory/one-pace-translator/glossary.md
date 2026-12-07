@@ -6135,3 +6135,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Saul card: Former Navy HQ Vice Admiral, saved Robin's life | 前海軍本部中將 羅賓的救命恩人 | |
 | 1163 insert song (On Top English lyrics, "Bearing the label of a demon") | translated in 1163 | |
 | 1164 title: Saul's Resolve - The Inherited Will of Ohara | 薩烏羅的決心──歐哈拉的遺志 | |
+| Vegapunk (Elbaf files) | 貝卡帕庫 | arc standard (708 uses in Shaved Egghead). 1156/1160/1163 corrected from 貝加龐克 in 1164 commit |
+| Ange (Saul's assistant, Owl Library) / Walrus School / Ripley (biology teacher) | 安琪 / 海象學校 / 莉普莉老師 | COINED, 1164 |
+| Snow Transponder Snail (cold-resistant voice-recognition type) | 雪電話蟲（耐寒聲紋辨識型） | |
+| King Harald (murdered former king of Elbaf) | 哈拉爾德國王 | COINED |
+| Shaggy (Loki's name for his snail-call friend) / Old Man Saul (Luffy) | 毛毛 / 薩烏羅大叔 | |
+| Puny Humans / Little Humans | 小不點人類 / 小人類 | |
+| 1165 title: A Welcome with Friends' Cups and Intruders Seeking Loki | 夥伴之杯的歡迎與覬覦洛基的入侵者 | |
