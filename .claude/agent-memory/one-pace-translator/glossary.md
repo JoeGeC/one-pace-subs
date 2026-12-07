@@ -6090,3 +6090,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Block Kingdom (1157 preview) | 積木王國 | COINED |
 | Episode title 1156: The Long-sought Elbaph! The Big Reunion Banquet! | 朝思暮想的艾爾巴夫！重逢的大宴會！ | |
 | Elbaf OP ("kakero todoku made") | English lyric lines translated; romaji On Top kept | reuse from 1156 tsv |
+| Bigstein Castle (card, 1157) | 比格斯坦城 | COINED |
+| Yggdrasil | 尤格德拉希爾 | COINED phonetic |
+| Stingmores (giant bees) / Ear God (giant rabbit) / Cat-Lion | 刺蜂 / 耳神 / 貓獅 | COINED, 1157 |
+| Me-Radar (Sanji) | 我雷達 | |
+| Black Rope Dragon Twister (Zoro) / Elephant Whip (Luffy) / Épaule Strike (Sanji) | 黑繩·大龍捲 / 象鞭 / 肩肉射擊 | split calls |
+| Elbaf ED (English lines, "Here I am straining both my eyes") | translated in 1157; romaji kept | |
+| Episode titles 1157/1158 preview: Nami in a Fix! An Adventure in Block Kingdom / A Quest in the Land of Mystery! The Secret of the Sun God | 娜美陷入危機！積木王國大冒險 / 神秘國度大探險！太陽神的秘密 | |
