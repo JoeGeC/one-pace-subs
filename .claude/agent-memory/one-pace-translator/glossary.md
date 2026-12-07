@@ -6109,3 +6109,9 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Special Attack Green Star: Skull Bomb-Grass (Usopp) | 必殺綠星 / 骷髏爆炸草 | L Skull Bombgrass |
 | Lightning Blast (Nami/Zeus) / Mini Gear Four / Gum-Gum Kong Gun | 雷電爆擊 / 迷你四檔 / 橡膠橡膠……猿王槍 | |
 | 1160 title: An Encounter on a Snowfield - Loki, the Accursed Prince | 雪原上的邂逅──被詛咒的王子洛基 | |
+| Rodo (= Road, New Giant navigator, Block Kingdom "Sun God") | 羅德 | L Road VERIFIED |
+| Piper / Chief Jarul / Gerd (ship doctor) / Goldberg (cook) | 派珀 / 亞魯爾族長 / 格爾德 / 戈柏 | Goldberg VERIFIED; rest COINED, 1160 |
+| Loki, the Accursed Prince / Shame of Elbaph | 被詛咒的王子洛基 / 艾爾巴夫之恥 | |
+| War-Land (Elbaf) | 戰士之國 | |
+| WEJ lackeys | 世界經濟新聞社的爪牙 | |
+| 1161 title: A Dangerous Deal! Loki of the Underworld and Luffy | 危險的交易！地下世界的洛基與魯夫 | |
