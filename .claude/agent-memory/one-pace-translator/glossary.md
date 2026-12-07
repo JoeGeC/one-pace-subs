@@ -6142,3 +6142,9 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Shaggy (Loki's name for his snail-call friend) / Old Man Saul (Luffy) | 毛毛 / 薩烏羅大叔 | |
 | Puny Humans / Little Humans | 小不點人類 / 小人類 | |
 | 1165 title: A Welcome with Friends' Cups and Intruders Seeking Loki | 夥伴之杯的歡迎與覬覦洛基的入侵者 | |
+| Biblo (Owl Library chief librarian) / Growth Owl / Grow-Grow Fruit | 比布羅 / 成長貓頭鷹 / 成長果實 | COINED, 1165 |
+| Beardhill Jarul (oldest in the world, 408) / Aurust Castle | 「鬍子山」亞魯爾 / 奧魯斯特城 | COINED |
+| Mato (villager) | 馬托 | COINED |
+| Friends' cups (toast) | 夥伴之杯 | |
+| Great Incident in the Land of Wano | 和之國大事件 | |
+| Gunko of the Knights of God (1166 title) | 神之騎士團的軍子 | 「邂逅洛基──神之騎士團的軍子」 |
