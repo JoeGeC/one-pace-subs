@@ -6119,6 +6119,13 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Jewel Tree Adam | 寶樹亞當 | |
 | Underworld (Elbaf's lowest level) / First World | 地下世界 / 最初的世界 | |
 | Special Government Bounty | 政府特別懸賞金 | Loki card 26億貝里 |
-| Painter (CR term, carrying aid; meaning unclear in 1161) | 畫家 | literal — recheck if it recurs |
+| Painter (Sunstone that draws rainbows to sail on) | 畫筆 / 太陽石「畫筆」 | 1161/1162 |
 | Masters (Chopper's term for Dorry/Brogy) | 師父們 | |
 | 1162 title: A Gargantuan Wave of Emotion - The Dreamlike Scenery of Elbaph | 巨大的感動浪潮──夢幻的艾爾巴夫風景 | |
+| Collun (Elbaf child) / Ripley / Louis Arnot (explorer) | 柯倫 / 莉普莉 / 路易·阿諾特 | COINED, 1162 |
+| Astral World / Sun World / Underworld (Elbaf's three levels) | 天上界 / 太陽界 / 地下世界 | card "ASTRAL SUN UNDER" = 天上　太陽　地下 |
+| Rainbow-Sailing Weather | 彩虹航行天氣 | |
+| Island Clouds | 島雲 | |
+| Weirdo Rodo | 怪人羅德 | |
+| Lingonberries | 越橘 | |
+| 1163 title: I Want You to Praise Me - The Reunion of Robin and Saul | 我想要你誇獎我──羅賓與薩烏羅的重逢 | |

@@ -1,0 +1,401 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.67,0:00:15.01,Default,,0,0,0,,{\i1}Run, until we reach{\i}
+Dialogue: 0,0:00:15.01,0:00:19.35,Default,,0,0,0,,{\i1}Until we reach you{\i}
+Dialogue: 0,0:00:24.39,0:00:27.61,Default,,0,0,0,,{\i1}The clear blue open sea{\i}
+Dialogue: 0,0:00:28.11,0:00:30.94,Default,,0,0,0,,{\i1}A sliver of a miracle{\i}
+Dialogue: 0,0:00:31.69,0:00:37.24,Default,,0,0,0,,{\i1}We've encountered more\NThan we could ever imagine{\i}
+Dialogue: 0,0:00:37.74,0:00:40.41,Default,,0,0,0,,{\i1}With every step we take on this journey{\i}
+Dialogue: 0,0:00:40.41,0:00:44.25,Default,,0,0,0,,{\i1}The goal is still out of sight{\i}
+Dialogue: 0,0:00:44.25,0:00:47.79,Default,,0,0,0,,{\i1}But we can overcome anything{\i}
+Dialogue: 0,0:00:47.79,0:00:51.21,Default,,0,0,0,,{\i1}Just to see your smile{\i}
+Dialogue: 0,0:00:51.21,0:00:55.43,Default,,0,0,0,,{\i1}If we wavered, we couldn't shine{\i}
+Dialogue: 0,0:00:55.43,0:00:59.01,Default,,0,0,0,,{\i1}We even strove to conquer our weaknesses{\i}
+Dialogue: 0,0:00:59.01,0:01:04.60,Default,,0,0,0,,{\i1}We, who were truly devoted{\i}
+Dialogue: 0,0:01:04.60,0:01:08.52,Default,,0,0,0,,{\i1}Have always been the same{\i}
+Dialogue: 0,0:01:08.52,0:01:09.65,Default,,0,0,0,,{\i1}Run{\i}
+Dialogue: 0,0:01:09.65,0:01:17.20,Default,,0,0,0,,{\i1}Until we reach\NUntil we reach you, hey{\i}
+Dialogue: 0,0:01:17.20,0:01:23.87,Default,,0,0,0,,{\i1}Less than legendary?\NNo problem! It's all good!{\i}
+Dialogue: 0,0:01:23.87,0:01:30.34,Default,,0,0,0,,{\i1}Until the day we can laugh\NFollow the shining map{\i}
+Dialogue: 0,0:01:30.34,0:01:36.55,Default,,0,0,0,,{\i1}So, no more hesitation, fighter\NIt's gonna be alright{\i}
+Dialogue: 0,0:01:42.43,0:01:48.69,Default,,0,0,0,,{\i1}"A Welcome with Friends' Cups\Nand Intruders Seeking Loki"{\i}
+Dialogue: 0,0:01:53.61,0:01:55.40,Default,,0,0,0,,The letters are huge!
+Dialogue: 0,0:01:55.49,0:01:57.32,Default,,0,0,0,,I can't read it!
+Dialogue: 0,0:01:57.32,0:01:59.57,Default,,0,0,0,,What does it say?
+Dialogue: 0,0:01:59.99,0:02:00.99,Default,,0,0,0,,I don't know!
+Dialogue: 0,0:02:01.07,0:02:04.24,Default,,0,0,0,,It has so much text\Nand an insane number of pages!
+Dialogue: 0,0:02:04.33,0:02:08.29,Default,,0,0,0,,People in the past had\Nso much they wanted to say!
+Dialogue: 0,0:02:08.37,0:02:11.59,Default,,0,0,0,,I can't tell\Nwhat they're trying to say though!
+Dialogue: 0,0:02:12.46,0:02:13.25,Default,,0,0,0,,Hey.
+Dialogue: 0,0:02:13.25,0:02:16.76,Default,,0,0,0,,Is that big owl alive?
+Dialogue: 0,0:02:16.84,0:02:18.18,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:02:18.18,0:02:20.80,Default,,0,0,0,,Biblo is the master of this library.
+Dialogue: 0,0:02:21.35,0:02:25.39,Default,,0,0,0,,It is said to have been here\Nfor hundreds of years.
+Dialogue: 0,0:02:28.85,0:02:30.35,Default,,0,0,0,,All we know...
+Dialogue: 0,0:02:30.35,0:02:37.74,Default,,0,0,0,,...is the owl enlarges every book\Nthat enters its territory.
+Dialogue: 0,0:02:38.53,0:02:43.08,Default,,0,0,0,,Elbaph is unaffiliated with the World Government,\Nso News Coo won't come,
+Dialogue: 0,0:02:43.87,0:02:48.96,Default,,0,0,0,,but here you can read the tiny newspapers\Nfishers bring back from the sea.
+Dialogue: 0,0:02:50.54,0:02:52.29,Default,,0,0,0,,You have newspapers, too?!
+Dialogue: 0,0:02:53.42,0:02:54.50,Default,,0,0,0,,Some over there, too!
+Dialogue: 0,0:02:54.59,0:03:00.13,Default,,0,0,0,,That owl is probably a Growth Owl\Nwho ate the Grow-Grow Fruit!
+Dialogue: 0,0:03:00.13,0:03:02.80,Default,,0,0,0,,It can make objects grow larger,\Nbut only inanimate ones.
+Dialogue: 0,0:03:03.35,0:03:06.22,Default,,0,0,0,,It's the perfect ability for this country!
+Dialogue: 0,0:03:06.72,0:03:10.27,Default,,0,0,0,,Anyway, what an impressive library this is!
+Dialogue: 0,0:03:10.27,0:03:12.44,Default,,0,0,0,,I can't believe it can hold this many books!
+Dialogue: 0,0:03:14.19,0:03:14.94,Default,,0,0,0,,Hup.
+Dialogue: 0,0:03:18.44,0:03:19.57,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:03:19.90,0:03:20.82,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:03:20.90,0:03:21.66,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:03:21.66,0:03:23.16,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:03:23.24,0:03:24.74,Default,,0,0,0,,Careful.
+Dialogue: 0,0:03:28.83,0:03:30.33,Default,,0,0,0,,Does this take you back?
+Dialogue: 0,0:03:31.42,0:03:32.29,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:03:36.71,0:03:38.26,Default,,0,0,0,,Hey, Robin!
+Dialogue: 0,0:03:38.26,0:03:40.38,Default,,0,0,0,,Are there any medical books?
+Dialogue: 0,0:03:40.47,0:03:43.76,Default,,0,0,0,,There are, but most of the books\Nare about archaeology and history.
+Dialogue: 0,0:03:43.84,0:03:45.80,Default,,0,0,0,,Medical books, huh?
+Dialogue: 0,0:03:45.80,0:03:48.64,Default,,0,0,0,,We have some\Nthat were originally from this country, but...
+Dialogue: 0,0:03:49.85,0:03:50.89,Default,,0,0,0,,I wanna read them!
+Dialogue: 0,0:03:50.98,0:03:55.36,Default,,0,0,0,,But books that were large from the start\Nwon't get smaller.
+Dialogue: 0,0:03:55.44,0:03:58.02,Default,,0,0,0,,Aw...
+Dialogue: 0,0:03:59.99,0:04:02.20,Default,,0,0,0,,Ya-hoo!
+Dialogue: 0,0:04:02.28,0:04:04.16,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:04:04.24,0:04:06.83,Default,,0,0,0,,Please!
+Dialogue: 0,0:04:07.49,0:04:09.33,Default,,0,0,0,,Let's go again!
+Dialogue: 0,0:04:18.67,0:04:21.59,Default,,0,0,0,,That's enough! That's enough!
+Dialogue: 0,0:04:23.63,0:04:25.30,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:04:25.39,0:04:26.97,Default,,0,0,0,,Please stop!
+Dialogue: 0,0:04:27.05,0:04:30.27,Default,,0,0,0,,Swing! Swing harder!
+Dialogue: 0,0:04:30.35,0:04:34.23,Default,,0,0,0,,Hey, Luffy! Stop!
+Dialogue: 0,0:04:36.77,0:04:39.40,Default,,0,0,0,,I... I'm gonna die!
+Dialogue: 0,0:04:39.48,0:04:41.90,Default,,0,0,0,,This feels good!
+Dialogue: 0,0:04:41.90,0:04:43.53,Default,,0,0,0,,This giant swing!
+Dialogue: 0,0:04:46.20,0:04:47.53,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,0:04:47.62,0:04:51.41,Default,,0,0,0,,Sorry doesn't cut it!\NDidn't you see how scared they were?!
+Dialogue: 0,0:04:51.50,0:04:54.29,Default,,0,0,0,,I tried to stop him...
+Dialogue: 0,0:04:54.71,0:04:58.34,Default,,0,0,0,,No excuses! Look at them!
+Dialogue: 0,0:04:59.75,0:05:01.80,Default,,0,0,0,,I was so scared, Gerd-{\i1}san{\i}!
+Dialogue: 0,0:05:01.88,0:05:05.47,Default,,0,0,0,,Oh dear, you poor things. It's okay now.
+Dialogue: 0,0:05:05.55,0:05:08.68,Default,,0,0,0,,Hey, warriors don't cry! It's pathetic!
+Dialogue: 0,0:05:09.85,0:05:11.01,Default,,0,0,0,,Cut it out, Luffy!
+Dialogue: 0,0:05:11.43,0:05:15.35,Default,,0,0,0,,The kids here are being raised\Nto be gentle and pure-hearted.
+Dialogue: 0,0:05:19.44,0:05:20.19,Default,,0,0,0,,Grin.
+Dialogue: 0,0:05:20.27,0:05:23.19,Default,,0,0,0,,So that's a universal thing!\NYou little rat!
+Dialogue: 0,0:05:25.24,0:05:27.45,Default,,0,0,0,,Emperor! Luffy!
+Dialogue: 0,0:05:27.45,0:05:29.66,Default,,0,0,0,,Emperor! Luffy!
+Dialogue: 0,0:05:29.66,0:05:31.03,Default,,0,0,0,,Emperor...
+Dialogue: 0,0:05:33.87,0:05:36.33,Default,,0,0,0,,This is amazing!
+Dialogue: 0,0:05:36.33,0:05:38.79,Default,,0,0,0,,Look at this! And that!
+Dialogue: 0,0:05:38.79,0:05:41.80,Default,,0,0,0,,Elbaph is awesome!
+Dialogue: 0,0:05:42.25,0:05:44.13,Default,,0,0,0,,It's a Human.
+Dialogue: 0,0:05:44.51,0:05:47.26,Default,,0,0,0,,Luffy must be nearby!
+Dialogue: 0,0:06:08.32,0:06:10.53,Default,,0,0,0,,I feel sad...
+Dialogue: 0,0:06:11.28,0:06:13.16,Default,,0,0,0,,Me, too...
+Dialogue: 0,0:06:13.54,0:06:17.75,Default,,0,0,0,,But Elbaph is moving toward peace.\NHow can we complain?
+Dialogue: 0,0:06:21.04,0:06:23.17,Default,,0,0,0,,There you are!
+Dialogue: 0,0:06:24.21,0:06:25.63,Default,,0,0,0,,Straw Hat...
+Dialogue: 0,0:06:26.17,0:06:27.59,Default,,0,0,0,,...Luffy!
+Dialogue: 0,0:06:32.85,0:06:34.89,Default,,0,0,0,,What?! I thought it was peaceful here!
+Dialogue: 0,0:06:35.31,0:06:38.14,Default,,0,0,0,,Okay, Luffy! I'll leave it to you!
+Dialogue: 0,0:06:38.81,0:06:41.15,Default,,0,0,0,,Gotcha!
+Dialogue: 0,0:06:48.53,0:06:49.82,Default,,0,0,0,,Gear Three!
+Dialogue: 0,0:06:50.24,0:06:52.41,Default,,0,0,0,,Gum-Gum...
+Dialogue: 0,0:06:53.62,0:06:57.08,Default,,0,0,0,,...Elephant Gun!
+Dialogue: 0,0:07:08.88,0:07:11.09,Default,,0,0,0,,This one's got backbone!
+Dialogue: 0,0:07:11.18,0:07:13.30,Default,,0,0,0,,Idiot! You went too far!
+Dialogue: 0,0:07:13.39,0:07:14.93,Default,,0,0,0,,I didn't hit him.
+Dialogue: 0,0:07:15.01,0:07:16.39,Default,,0,0,0,,Still!
+Dialogue: 0,0:07:19.56,0:07:21.39,Default,,0,0,0,,There's trouble!
+Dialogue: 0,0:07:21.48,0:07:23.27,Default,,0,0,0,,Luffy's scary!
+Dialogue: 0,0:07:23.36,0:07:24.86,Default,,0,0,0,,I hate violence!
+Dialogue: 0,0:07:24.94,0:07:26.19,Default,,0,0,0,,That's awful!
+Dialogue: 0,0:07:26.27,0:07:27.44,Default,,0,0,0,,So mean!
+Dialogue: 0,0:07:28.49,0:07:31.45,Default,,0,0,0,,What are you gonna do?\NYou've caused a scene!
+Dialogue: 0,0:07:32.41,0:07:34.12,Default,,0,0,0,,So cool!
+Dialogue: 0,0:07:34.12,0:07:35.91,Default,,0,0,0,,That's an Emperor of the Sea for you!
+Dialogue: 0,0:07:37.20,0:07:40.25,Default,,0,0,0,,It's Collun! The brute!
+Dialogue: 0,0:07:40.75,0:07:42.96,Default,,0,0,0,,You don't even come to school!
+Dialogue: 0,0:07:43.63,0:07:45.34,Default,,0,0,0,,Shut up, you fools!
+Dialogue: 0,0:07:45.34,0:07:48.80,Default,,0,0,0,,I hate cowards like you guys!
+Dialogue: 0,0:07:49.42,0:07:51.01,Default,,0,0,0,,He's so vicious!
+Dialogue: 0,0:07:51.09,0:07:52.47,Default,,0,0,0,,I hate Collun!
+Dialogue: 0,0:07:52.55,0:07:56.05,Default,,0,0,0,,Shut up, shut up!\NStupid, stupid, stoopid!
+Dialogue: 0,0:07:56.14,0:07:57.18,Default,,0,0,0,,Collun!
+Dialogue: 0,0:07:59.14,0:08:00.89,Default,,0,0,0,,You caused trouble again!
+Dialogue: 0,0:08:04.31,0:08:06.82,Default,,0,0,0,,But that slash wasn't so bad!
+Dialogue: 0,0:08:13.20,0:08:15.57,Default,,0,0,0,,Here's your favorite, Mom!
+Dialogue: 0,0:08:15.57,0:08:16.57,Default,,0,0,0,,It's from Mato-{\i1}san{\i}!
+Dialogue: 0,0:08:16.66,0:08:18.45,Default,,0,0,0,,Oh, lingonberries!
+Dialogue: 0,0:08:18.54,0:08:20.54,Default,,0,0,0,,--What?!\N--Nice!
+Dialogue: 0,0:08:20.62,0:08:22.00,Default,,0,0,0,,Mom?!
+Dialogue: 0,0:08:22.66,0:08:23.75,Default,,0,0,0,,Ripley-{\i1}chan{\i} is?!
+Dialogue: 0,0:08:23.83,0:08:27.96,Default,,0,0,0,,Your educational philosophy for your son\Nis the exact opposite of the school's!
+Dialogue: 0,0:08:28.04,0:08:30.42,Default,,0,0,0,,Luffy, you caused trouble again!
+Dialogue: 0,0:08:30.51,0:08:31.92,Default,,0,0,0,,I had no choice.
+Dialogue: 0,0:08:33.26,0:08:35.89,Default,,0,0,0,,What a lively child he is!
+Dialogue: 0,0:08:36.64,0:08:40.39,Default,,0,0,0,,He challenged you with that crappy sword.\NHe's got guts.
+Dialogue: 0,0:08:40.47,0:08:41.35,Default,,0,0,0,,Right?
+Dialogue: 0,0:08:41.43,0:08:45.56,Default,,0,0,0,,Anyway, let's make him apologize\Nat least for being sneaky!
+Dialogue: 0,0:08:46.10,0:08:47.27,Default,,0,0,0,,Hey, Luffy!
+Dialogue: 0,0:08:47.94,0:08:50.65,Default,,0,0,0,,My dad is a Human.
+Dialogue: 0,0:08:50.73,0:08:52.24,Default,,0,0,0,,What?!
+Dialogue: 0,0:08:52.32,0:08:55.61,Default,,0,0,0,,Huh?! Your dad is human?!
+Dialogue: 0,0:08:55.70,0:09:00.37,Default,,0,0,0,,He used to be a pirate.\NHe wouldn't lose to even Elbaph warriors!
+Dialogue: 0,0:09:00.45,0:09:02.95,Default,,0,0,0,,My husband is younger than me,
+Dialogue: 0,0:09:02.95,0:09:06.71,Default,,0,0,0,,but he pouts, saying that he's the only one\Ngetting older and won't marry me.
+Dialogue: 0,0:09:07.17,0:09:09.46,Default,,0,0,0,,So I've been his common-law wife\Nall this time.
+Dialogue: 0,0:09:10.67,0:09:14.30,Default,,0,0,0,,Who is that no-name bastard?!
+Dialogue: 0,0:09:14.38,0:09:16.43,Default,,0,0,0,,Whoa-whoa, calm down.
+Dialogue: 0,0:09:19.18,0:09:20.85,Default,,0,0,0,,I'm hungry.
+Dialogue: 0,0:09:20.93,0:09:24.77,Default,,0,0,0,,Me too! So hungry that my stomach and back\Nare about to stick together!
+Dialogue: 0,0:09:24.77,0:09:27.77,Default,,0,0,0,,But I'm just bones!
+Dialogue: 0,0:09:27.85,0:09:28.98,Default,,0,0,0,,Yes, yes...
+Dialogue: 0,0:09:29.48,0:09:32.69,Default,,0,0,0,,You're gonna have a banquet at the village, right?\NI'm coming, too!
+Dialogue: 0,0:09:32.78,0:09:34.86,Default,,0,0,0,,Oh yeah, the banquet!
+Dialogue: 0,0:09:34.86,0:09:37.11,Default,,0,0,0,,Meat!
+Dialogue: 0,0:09:37.20,0:09:39.82,Default,,0,0,0,,An Elbaph banquet!
+Dialogue: 0,0:09:40.62,0:09:43.45,Default,,0,0,0,,Then we've got to get Robin and the others.
+Dialogue: 0,0:09:43.54,0:09:44.37,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:09:49.83,0:09:52.92,Default,,0,0,0,,The library is also amazing!
+Dialogue: 0,0:09:54.76,0:09:56.88,Default,,0,0,0,,The books are huge!
+Dialogue: 0,0:09:56.97,0:10:01.60,Default,,0,0,0,,And there are so many! The scale is unreal,\Njust like everywhere else here!
+Dialogue: 0,0:10:02.06,0:10:05.02,Default,,0,0,0,,Robin, let's go back to the village.
+Dialogue: 0,0:10:05.10,0:10:07.81,Default,,0,0,0,,Yeah! To eat meat! Meat!
+Dialogue: 0,0:10:09.40,0:10:10.36,Default,,0,0,0,,Luffy.
+Dialogue: 0,0:10:10.36,0:10:15.40,Default,,0,0,0,,I want to catch up with Saul a bit more,\Nso I'll join the banquet later.
+Dialogue: 0,0:10:17.49,0:10:20.62,Default,,0,0,0,,Their banquets always last three days and nights,
+Dialogue: 0,0:10:20.62,0:10:21.99,Default,,0,0,0,,so there's plenty of time!
+Dialogue: 0,0:10:22.45,0:10:23.99,Default,,0,0,0,,I'll stay here, too.
+Dialogue: 0,0:10:24.08,0:10:25.33,Default,,0,0,0,,Okay, got it.
+Dialogue: 0,0:10:25.41,0:10:29.54,Default,,0,0,0,,I'm going to get my residence permit,\Nso don't worry about me.
+Dialogue: 0,0:10:29.62,0:10:30.75,Default,,0,0,0,,Me, too!
+Dialogue: 0,0:10:30.83,0:10:31.96,Default,,0,0,0,,I...
+Dialogue: 0,0:10:32.04,0:10:33.04,Default,,0,0,0,,Listen!
+Dialogue: 0,0:10:33.04,0:10:35.46,Default,,0,0,0,,I've found out something extraordinary.
+Dialogue: 0,0:10:35.46,0:10:37.17,Default,,0,0,0,,It turns out...
+Dialogue: 0,0:10:37.80,0:10:40.22,Default,,0,0,0,,...that this whole island...
+Dialogue: 0,0:10:40.22,0:10:42.93,Default,,0,0,0,,...is a Jewel Tree Adam!
+Dialogue: 0,0:10:42.93,0:10:46.39,Default,,0,0,0,,It's the strongest wood\Nthat was used to build the Sunny!
+Dialogue: 0,0:10:46.47,0:10:50.35,Default,,0,0,0,,Right. They say\Nthere are several Adam trees in the world,
+Dialogue: 0,0:10:50.35,0:10:53.36,Default,,0,0,0,,but this one's age\Nis on a whole different level.
+Dialogue: 0,0:10:53.86,0:10:57.57,Default,,0,0,0,,So I'm gonna go enjoy the Jewel Tree\Nto the fullest!
+Dialogue: 0,0:10:57.99,0:10:59.36,Default,,0,0,0,,All right, guys!
+Dialogue: 0,0:10:59.36,0:11:02.37,Default,,0,0,0,,I'm starving and can't take it anymore!
+Dialogue: 0,0:11:03.74,0:11:05.12,Default,,0,0,0,,I'll go on ahead!
+Dialogue: 0,0:11:05.20,0:11:06.62,Default,,0,0,0,,Oh, wait!
+Dialogue: 0,0:11:06.70,0:11:08.08,Default,,0,0,0,,What, Gerd?
+Dialogue: 0,0:11:08.16,0:11:09.46,Default,,0,0,0,,There's more?
+Dialogue: 0,0:11:09.54,0:11:10.83,Default,,0,0,0,,Um...
+Dialogue: 0,0:11:18.38,0:11:20.17,Default,,0,0,0,,I have a favor to ask you all!
+Dialogue: 0,0:11:25.60,0:11:27.10,Default,,0,0,0,,All right, I'm coming out.
+Dialogue: 0,0:11:35.48,0:11:37.73,Default,,0,0,0,,It fits me perfectly!
+Dialogue: 0,0:11:37.73,0:11:38.94,Default,,0,0,0,,I appreciate it!
+Dialogue: 0,0:11:40.99,0:11:42.99,Default,,0,0,0,,This is awesome!
+Dialogue: 0,0:11:44.07,0:11:46.16,Default,,0,0,0,,I've never worn something like this...
+Dialogue: 0,0:11:47.37,0:11:48.91,Default,,0,0,0,,Do I look okay?
+Dialogue: 0,0:11:54.46,0:11:58.84,Default,,0,0,0,,Looks good, guys!\NThis makes us proud members of Elbaph!
+Dialogue: 0,0:11:58.92,0:12:02.34,Default,,0,0,0,,How is it? Do I look like a warrior?!
+Dialogue: 0,0:12:02.43,0:12:04.84,Default,,0,0,0,,Yeah, you look great, Brook!
+Dialogue: 0,0:12:04.93,0:12:08.31,Default,,0,0,0,,Me too, right?! I must've become stronger!
+Dialogue: 0,0:12:08.39,0:12:11.89,Default,,0,0,0,,This is truly {\i1}super{\i}, Franky-{\i1}san{\i}!
+Dialogue: 0,0:12:16.73,0:12:18.27,Default,,0,0,0,,Hey, don't just ignore us like that!
+Dialogue: 0,0:12:18.36,0:12:21.28,Default,,0,0,0,,It's lovely. Thanks, Gerd.
+Dialogue: 0,0:12:21.36,0:12:23.53,Default,,0,0,0,,I'm glad that you like it!
+Dialogue: 0,0:12:25.24,0:12:26.78,Default,,0,0,0,,{\i1}So cute!{\i}
+Dialogue: 0,0:12:27.45,0:12:28.74,Default,,0,0,0,,I see.
+Dialogue: 0,0:12:28.74,0:12:31.41,Default,,0,0,0,,It's much more flexible than I expected.
+Dialogue: 0,0:12:31.50,0:12:35.83,Default,,0,0,0,,But why do you have clothes in our size?
+Dialogue: 0,0:12:35.92,0:12:38.17,Default,,0,0,0,,What? Um...
+Dialogue: 0,0:12:38.17,0:12:42.13,Default,,0,0,0,,I make Little Humans' clothes as a hobby...
+Dialogue: 0,0:12:42.22,0:12:45.22,Default,,0,0,0,,So you're just like that perv.
+Dialogue: 0,0:12:47.22,0:12:51.35,Default,,0,0,0,,No, no! I only make clothes!
+Dialogue: 0,0:12:51.35,0:12:53.02,Default,,0,0,0,,That's it! I mean it!
+Dialogue: 0,0:12:53.10,0:12:57.11,Default,,0,0,0,,You're being rude to Gerd-{\i1}chan{\i},\Nyou blind Mosshead!
+Dialogue: 0,0:12:57.19,0:13:00.02,Default,,0,0,0,,What did you say, you pervy cook?!
+Dialogue: 0,0:13:00.11,0:13:02.74,Default,,0,0,0,,Huh? Wanna fight?!
+Dialogue: 0,0:13:03.11,0:13:05.32,Default,,0,0,0,,--Bring it!\N--I wanna eat already!
+Dialogue: 0,0:13:05.41,0:13:07.78,Default,,0,0,0,,Oh, sorry, sorry.
+Dialogue: 0,0:13:07.78,0:13:09.03,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:13:17.08,0:13:20.21,Default,,0,0,0,,All right, see you at the village!
+Dialogue: 0,0:13:21.30,0:13:24.17,Default,,0,0,0,,Yeah, see you later!
+Dialogue: 0,0:13:51.08,0:13:56.04,Default,,0,0,0,,We've finally made it all the way\Nfrom the East Blue!
+Dialogue: 0,0:13:56.12,0:13:59.13,Default,,0,0,0,,To the land of Giants we always dreamed of!
+Dialogue: 0,0:13:59.21,0:14:03.96,Default,,0,0,0,,To the land of the world's strongest warriors!
+Dialogue: 0,0:14:06.05,0:14:08.68,Default,,0,0,0,,Yeah! Straw Hats!
+Dialogue: 0,0:14:14.18,0:14:16.81,Default,,0,0,0,,Glad you made it! We've been waiting for you!
+Dialogue: 0,0:14:18.31,0:14:24.90,Default,,0,0,0,,They're the Puny Humans\Nwho understood our pride and stood by it!
+Dialogue: 0,0:14:25.57,0:14:30.24,Default,,0,0,0,,They set us free.\NSuch fools we were for being deceived!
+Dialogue: 0,0:14:30.32,0:14:35.79,Default,,0,0,0,,They saved my life\Nwhen my existence was almost erased!
+Dialogue: 0,0:14:35.87,0:14:38.21,Default,,0,0,0,,We, Elbaph...
+Dialogue: 0,0:14:38.21,0:14:43.25,Default,,0,0,0,,...welcome these little friends of ours!
+Dialogue: 0,0:14:46.92,0:14:49.63,Default,,0,0,0,,They're small, but don't underestimate them!
+Dialogue: 0,0:14:49.72,0:14:54.85,Default,,0,0,0,,Straw Hat Luffy is a great pirate,\None of those known as the Four Emperors of the Sea!
+Dialogue: 0,0:14:59.52,0:15:02.56,Default,,0,0,0,,They don't just have big bodies,\Nbut big voices, too.
+Dialogue: 0,0:15:02.65,0:15:07.19,Default,,0,0,0,,He's the driving force\Nbehind the Great Incident in the Land of Wano,
+Dialogue: 0,0:15:07.19,0:15:10.28,Default,,0,0,0,,where the monstrous Kaido and Big Mom\Nwere taken down!
+Dialogue: 0,0:15:12.32,0:15:15.20,Default,,0,0,0,,To the Straw Hats!
+Dialogue: 0,0:15:15.28,0:15:20.50,Default,,0,0,0,,Raise your friends' cups!
+Dialogue: 0,0:15:25.46,0:15:28.09,Default,,0,0,0,,Cheers!
+Dialogue: 0,0:15:41.10,0:15:43.86,Default,,0,0,0,,Drinks flow endlessly!
+Dialogue: 0,0:15:43.86,0:15:46.44,Default,,0,0,0,,Am I in heaven?!
+Dialogue: 0,0:15:48.78,0:15:51.95,Default,,0,0,0,,Oh, this is excellent stuff!
+Dialogue: 0,0:15:52.03,0:15:54.24,Default,,0,0,0,,Yeah, it's good!
+Dialogue: 0,0:15:55.78,0:15:59.54,Default,,0,0,0,,You sure can drink! I like that!
+Dialogue: 0,0:16:00.16,0:16:01.87,Default,,0,0,0,,Have some more!
+Dialogue: 0,0:16:01.87,0:16:05.00,Default,,0,0,0,,Oh, sorry, that's all there is.
+Dialogue: 0,0:16:05.08,0:16:06.29,Default,,0,0,0,,That's plenty.
+Dialogue: 0,0:16:06.38,0:16:07.75,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:16:11.01,0:16:13.63,Default,,0,0,0,,It's big, but the seasoning is delicate.
+Dialogue: 0,0:16:13.63,0:16:15.76,Default,,0,0,0,,They must have a skilled cook.
+Dialogue: 0,0:16:16.18,0:16:17.85,Default,,0,0,0,,Are you having fun?
+Dialogue: 0,0:16:21.64,0:16:23.10,Default,,0,0,0,,Let's drink together!
+Dialogue: 0,0:16:25.27,0:16:26.56,Default,,0,0,0,,Okay!
+Dialogue: 0,0:16:33.53,0:16:35.32,Default,,0,0,0,,It's good!
+Dialogue: 0,0:16:35.32,0:16:37.33,Default,,0,0,0,,Moose is the best!
+Dialogue: 0,0:16:39.24,0:16:41.83,Default,,0,0,0,,Elbaph is the best!
+Dialogue: 0,0:16:50.51,0:16:53.01,Default,,0,0,0,,They're having a good time.
+Dialogue: 0,0:16:53.09,0:16:55.47,Default,,0,0,0,,Looks like the Straw Hats have returned.
+Dialogue: 0,0:16:56.30,0:17:00.18,Default,,0,0,0,,Unusual to have such little guests.
+Dialogue: 0,0:17:03.18,0:17:04.35,Default,,0,0,0,,What?!
+Dialogue: 0,0:17:05.77,0:17:09.82,Default,,0,0,0,,You're the Giant who was captured\Nat Sabaody back then?!
+Dialogue: 0,0:17:09.90,0:17:11.82,Default,,0,0,0,,Oh! I remember you!
+Dialogue: 0,0:17:12.28,0:17:13.74,Default,,0,0,0,,That's right!
+Dialogue: 0,0:17:13.74,0:17:16.32,Default,,0,0,0,,I'm Stansen. Nice to see you again!
+Dialogue: 0,0:17:16.41,0:17:21.29,Default,,0,0,0,,Oh, I didn't expect to meet again here!
+Dialogue: 0,0:17:21.29,0:17:23.16,Default,,0,0,0,,But you...
+Dialogue: 0,0:17:31.30,0:17:34.84,Default,,0,0,0,,{\i1}I will repay this favor if we ever meet again!\NThank you!{\i}
+Dialogue: 0,0:17:36.76,0:17:39.80,Default,,0,0,0,,But you have a longer beard now,\Nso I didn't recognize you!
+Dialogue: 0,0:17:42.10,0:17:45.02,Default,,0,0,0,,He's a childhood friend of mine!
+Dialogue: 0,0:17:45.02,0:17:47.19,Default,,0,0,0,,I can't thank you enough!
+Dialogue: 0,0:17:47.27,0:17:51.11,Default,,0,0,0,,When Hajrudin told me\Nthat he became your subordinate,
+Dialogue: 0,0:17:51.11,0:17:52.53,Default,,0,0,0,,it felt like fate!
+Dialogue: 0,0:17:52.61,0:17:56.28,Default,,0,0,0,,Good, good! I'm glad that you're okay!
+Dialogue: 0,0:18:05.79,0:18:08.46,Default,,0,0,0,,Looks like everyone's having a great time!
+Dialogue: 0,0:18:09.29,0:18:10.59,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:18:10.67,0:18:12.17,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:18:14.46,0:18:15.92,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:18:16.01,0:18:18.88,Default,,0,0,0,,Here comes a mountain-like Giant!
+Dialogue: 0,0:18:21.01,0:18:25.39,Default,,0,0,0,,Well, well, I heard you have little guests.
+Dialogue: 0,0:18:25.47,0:18:28.98,Default,,0,0,0,,Chief Jarul, thanks for coming all this way!
+Dialogue: 0,0:18:29.06,0:18:32.15,Default,,0,0,0,,I was told that Humans were here,
+Dialogue: 0,0:18:32.15,0:18:34.44,Default,,0,0,0,,so I came to say hello.
+Dialogue: 0,0:18:38.74,0:18:41.66,Default,,0,0,0,,Oh, there you are.
+Dialogue: 0,0:18:41.66,0:18:43.78,Default,,0,0,0,,You're very welcome here.
+Dialogue: 0,0:18:46.04,0:18:49.54,Default,,0,0,0,,Hey, Gramps!\NThere's a sword sticking out of your head!
+Dialogue: 0,0:18:52.50,0:18:55.09,Default,,0,0,0,,Oh, this?
+Dialogue: 0,0:18:55.92,0:18:59.55,Default,,0,0,0,,My helmet saved my life.
+Dialogue: 0,0:19:01.09,0:19:04.93,Default,,0,0,0,,But it went all the way through!
+Dialogue: 0,0:19:15.23,0:19:17.44,Default,,0,0,0,,Puny Humans!
+Dialogue: 0,0:19:21.20,0:19:24.45,Default,,0,0,0,,Gee, you've made it inside the castle.
+Dialogue: 0,0:19:24.45,0:19:25.83,Default,,0,0,0,,We're bad guards.
+Dialogue: 0,0:19:25.91,0:19:29.00,Default,,0,0,0,,You're in this country right now...
+Dialogue: 0,0:19:29.00,0:19:31.71,Default,,0,0,0,,So are you members of the Straw Hats?
+Dialogue: 0,0:19:34.21,0:19:36.88,Default,,0,0,0,,We're looking for a person named Loki.
+Dialogue: 0,0:19:40.76,0:19:42.55,Default,,0,0,0,,Loki?!
+Dialogue: 0,0:19:42.55,0:19:45.55,Default,,0,0,0,,What do you wanna do\Nwith a criminal like him?!
+Dialogue: 0,0:19:45.64,0:19:50.64,Default,,0,0,0,,He killed our nation's beloved King Harald!
+Dialogue: 0,0:19:50.64,0:19:52.65,Default,,0,0,0,,He's the scourge of Elbaph!
+Dialogue: 0,0:19:52.65,0:19:54.90,Default,,0,0,0,,But it's not just him.
+Dialogue: 0,0:19:54.90,0:19:57.48,Default,,0,0,0,,Nobody's in this castle!
+Dialogue: 0,0:19:57.98,0:20:00.07,Default,,0,0,0,,Then where is he? Answer me.
+Dialogue: 0,0:20:00.15,0:20:02.11,Default,,0,0,0,,We can't.
+Dialogue: 0,0:20:02.11,0:20:04.78,Default,,0,0,0,,Because if you freed him,\Nwe'd be in trouble.
+Dialogue: 0,0:20:05.24,0:20:06.78,Default,,0,0,0,,You're not going to tell us?
+Dialogue: 0,0:20:12.29,0:20:14.92,Default,,0,0,0,,Yeah, we can't. Sorry.
+Dialogue: 0,0:20:26.47,0:20:28.56,Default,,0,0,0,,Hey, what kind of joke is...
+Dialogue: 0,0:20:29.10,0:20:30.72,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:20:39.86,0:20:41.24,Default,,0,0,0,,It hurts!
+Dialogue: 0,0:20:41.32,0:20:43.45,Default,,0,0,0,,What?! What happened?!
+Dialogue: 0,0:20:46.03,0:20:47.70,Default,,0,0,0,,Ow!
+Dialogue: 0,0:20:48.66,0:20:51.54,Default,,0,0,0,,Ow, ow, ow, ow, ow!
+Dialogue: 0,0:21:02.01,0:21:05.93,Default,,0,0,0,,Hey, stay with me! What's going on?!
+Dialogue: 0,0:21:06.93,0:21:08.35,Default,,0,0,0,,Bow your head...
+Dialogue: 0,0:21:08.80,0:21:10.01,Default,,0,0,0,,You insolent fool.
+Dialogue: 0,0:21:10.81,0:21:13.48,Default,,0,0,0,,I didn't ask you a question.
+Dialogue: 0,0:21:18.81,0:21:20.27,Default,,0,0,0,,I was ordering you...
+Dialogue: 0,0:21:22.49,0:21:23.94,Default,,0,0,0,,...to answer me.
+Dialogue: 0,0:21:34.12,0:21:37.83,Default,,0,0,0,,{\i1}Here I am straining both my eyes{\i}
+Dialogue: 0,0:21:39.54,0:21:43.34,Default,,0,0,0,,{\i1}And checking where I am standing right now{\i}
+Dialogue: 0,0:21:44.76,0:21:49.35,Default,,0,0,0,,{\i1}With my brain consumed\NBy all the delusion and despair{\i}
+Dialogue: 0,0:21:49.35,0:21:52.64,Default,,0,0,0,,{\i1}I'm always bound to be a little off somehow{\i}
+Dialogue: 0,0:21:53.22,0:21:57.06,Default,,0,0,0,,{\i1}The things that come up vividly{\i}
+Dialogue: 0,0:21:58.40,0:22:02.11,Default,,0,0,0,,{\i1}Are always the cruel memories{\i}
+Dialogue: 0,0:22:03.78,0:22:08.24,Default,,0,0,0,,{\i1}I gather up the scraps\NOf the simple boredom of my life{\i}
+Dialogue: 0,0:22:08.24,0:22:11.83,Default,,0,0,0,,{\i1}I might turn into somebody else but me{\i}
+Dialogue: 0,0:22:13.37,0:22:16.50,Default,,0,0,0,,{\i1}I wonder which future\NWould fit someone like me now{\i}
+Dialogue: 0,0:22:16.50,0:22:20.42,Default,,0,0,0,,{\i1}From here on\NNo matter how hard I try to strain my eyes{\i}
+Dialogue: 0,0:22:20.42,0:22:22.88,Default,,0,0,0,,{\i1}I'll still see nothing anyhow{\i}
+Dialogue: 0,0:22:22.88,0:22:26.34,Default,,0,0,0,,{\i1}I'm riding the headwind{\i}
+Dialogue: 0,0:22:26.34,0:22:29.22,Default,,0,0,0,,{\i1}I pour it into the tear of destiny{\i}
+Dialogue: 0,0:22:29.22,0:22:33.68,Default,,0,0,0,,{\i1}As I split all the false fantasies apart{\i}
+Dialogue: 0,0:22:33.68,0:22:37.23,Default,,0,0,0,,{\i1}And everyone's{\i}
+Dialogue: 0,0:22:37.23,0:22:41.77,Default,,0,0,0,,{\i1}Piling up their own life-or-death reality\NAll the time just like that{\i}
+Dialogue: 0,0:22:41.77,0:22:44.36,Default,,0,0,0,,{\i1}Then tomorrow comes way too loud{\i}
+Dialogue: 0,0:22:44.36,0:22:48.90,Default,,0,0,0,,{\i1}Leaving no time even just to pray{\i}
+Dialogue: 0,0:22:48.90,0:22:53.74,Default,,0,0,0,,{\i1}And that future we see{\i}
+Dialogue: 0,0:22:53.74,0:22:57.91,Default,,0,0,0,,{\i1}It all belongs to me{\i}
+Dialogue: 0,0:23:05.13,0:23:08.88,Default,,0,0,0,,{\i1}Dangerous shadows move secretly\Nbehind the lively banquet.{\i}
+Dialogue: 0,0:23:08.88,0:23:13.26,Default,,0,0,0,,{\i1}Descending into the Underworld,\Nthe two finally confront Loki.{\i}
+Dialogue: 0,0:23:13.93,0:23:18.35,Default,,0,0,0,,{\i1}The identity of the woman,\Nwho silently lowers her hood with a sharp look,{\i}
+Dialogue: 0,0:23:18.35,0:23:19.31,Default,,0,0,0,,{\i1}comes to light.{\i}
+Dialogue: 0,0:23:19.39,0:23:21.19,Default,,0,0,0,,On the next episode of ONE PIECE!
+Dialogue: 0,0:23:21.19,0:23:24.69,Default,,0,0,0,,"Encountering Loki -\NGunko of the Knights of God"
+Dialogue: 0,0:00:11.67,0:00:15.01,On Top,,0,0,0,,{\i1}kakero todoku made{\i}
+Dialogue: 0,0:00:15.01,0:00:19.35,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i}
+Dialogue: 0,0:00:24.39,0:00:27.61,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i}
+Dialogue: 0,0:00:28.11,0:00:30.94,On Top,,0,0,0,,{\i1}kiseki no kakera{\i}
+Dialogue: 0,0:00:31.69,0:00:37.24,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i}
+Dialogue: 0,0:00:37.74,0:00:40.41,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i}
+Dialogue: 0,0:00:40.41,0:00:44.25,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i}
+Dialogue: 0,0:00:44.25,0:00:47.79,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i}
+Dialogue: 0,0:00:47.79,0:00:51.21,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i}
+Dialogue: 0,0:00:51.21,0:00:55.43,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i}
+Dialogue: 0,0:00:55.43,0:00:59.01,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i}
+Dialogue: 0,0:00:59.01,0:01:04.60,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i}
+Dialogue: 0,0:01:04.60,0:01:08.52,On Top,,0,0,0,,{\i1}kawaranai yo{\i}
+Dialogue: 0,0:01:08.52,0:01:09.65,On Top,,0,0,0,,{\i1}kakero{\i}
+Dialogue: 0,0:01:09.65,0:01:17.20,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i}
+Dialogue: 0,0:01:17.20,0:01:23.87,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i}
+Dialogue: 0,0:01:23.87,0:01:30.34,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i}
+Dialogue: 0,0:01:30.34,0:01:36.55,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i}
+Dialogue: 0,0:02:26.27,0:02:28.31,On Top,,0,0,0,,BIBLO, CHIEF LIBRARIAN, OWL LIBRARY
+Dialogue: 0,0:13:52.37,0:13:56.04,On Top,,0,0,0,,WESTERN VILLAGE, ELBAPH
+Dialogue: 0,0:18:20.18,0:18:25.39,On Top,,0,0,0,,BEARDHILL JARUL, A HERO OF THE GIANTS\NOLDEST IN THE WORLD, AGE 408
+Dialogue: 0,0:19:08.56,0:19:09.69,On Top,,0,0,0,,AURUST CASTLE, NEAR THE WESTERN VILLAGE, ELBAPH
+Dialogue: 0,0:21:34.12,0:21:37.83,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i}
+Dialogue: 0,0:21:39.54,0:21:43.34,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i}
+Dialogue: 0,0:21:44.76,0:21:49.35,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i}
+Dialogue: 0,0:21:49.35,0:21:52.64,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i}
+Dialogue: 0,0:21:53.22,0:21:57.06,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i}
+Dialogue: 0,0:21:58.40,0:22:02.11,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i}
+Dialogue: 0,0:22:03.78,0:22:08.24,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i}
+Dialogue: 0,0:22:08.24,0:22:11.83,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i}
+Dialogue: 0,0:22:13.37,0:22:16.50,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i}
+Dialogue: 0,0:22:16.50,0:22:20.42,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i}
+Dialogue: 0,0:22:20.42,0:22:22.88,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i}
+Dialogue: 0,0:22:22.88,0:22:26.34,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i}
+Dialogue: 0,0:22:26.34,0:22:29.22,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i}
+Dialogue: 0,0:22:29.22,0:22:33.68,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i}
+Dialogue: 0,0:22:33.68,0:22:37.23,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i}
+Dialogue: 0,0:22:37.23,0:22:41.77,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i}
+Dialogue: 0,0:22:41.77,0:22:44.36,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i}
+Dialogue: 0,0:22:44.36,0:22:48.90,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i}
+Dialogue: 0,0:22:48.90,0:22:53.74,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i}
+Dialogue: 0,0:22:53.74,0:22:57.91,On Top,,0,0,0,,{\i1}ore no mon da yo{\i}
+Dialogue: 0,0:23:24.69,0:23:30.65,Default,,0,0,0,,I'm gonna be King of the Pirates!
+
