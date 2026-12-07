@@ -6102,3 +6102,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Gum-Gum Dawn Pistol (split) | 橡膠橡膠……／……黎明……／……手槍！ | |
 | Cat Burglar (Nami) | 小賊貓 | |
 | 1159 title: Destroy the Miniature Garden - Escape Block Kingdom! | 破壞箱庭──逃離積木王國！ | |
+| Livedolls (Sun God's name for the Straw Hats) / "ultrarare X" / "my new fave" | 活人偶 / 超稀有X / 我的新推 | COINED, 1159 |
+| -gozaru (Sun God's samurai-ish speech) | dropped in Chinese | |
+| Glut-Bunny / Sleeping Mists | 暴食兔 / 沉睡之霧 | COINED |
+| New Giant Warrior Pirates | 新巨兵海賊團 | |
+| Special Attack Green Star: Skull Bomb-Grass (Usopp) | 必殺綠星 / 骷髏爆炸草 | L Skull Bombgrass |
+| Lightning Blast (Nami/Zeus) / Mini Gear Four / Gum-Gum Kong Gun | 雷電爆擊 / 迷你四檔 / 橡膠橡膠……猿王槍 | |
+| 1160 title: An Encounter on a Snowfield - Loki, the Accursed Prince | 雪原上的邂逅──被詛咒的王子洛基 | |
