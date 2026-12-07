@@ -6129,3 +6129,9 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Weirdo Rodo | 怪人羅德 | |
 | Lingonberries | 越橘 | |
 | 1163 title: I Want You to Praise Me - The Reunion of Robin and Saul | 我想要你誇獎我──羅賓與薩烏羅的重逢 | |
+| Svarr (Island-Cloud boat) / Western Village / Warrior's Spring / Owl Library | 斯瓦爾 / 西村 / 戰士之泉 / 貓頭鷹圖書館 | COINED, 1163 |
+| Demons of Ohara / Olvia / Professor (Clover) | 歐哈拉的惡魔 / 奧爾比亞 / 博士 | |
+| Saul's laugh "dereshishishi" | 嘚嘞嘻嘻嘻 | 1163 insert song |
+| Saul card: Former Navy HQ Vice Admiral, saved Robin's life | 前海軍本部中將 羅賓的救命恩人 | |
+| 1163 insert song (On Top English lyrics, "Bearing the label of a demon") | translated in 1163 | |
+| 1164 title: Saul's Resolve - The Inherited Will of Ohara | 薩烏羅的決心──歐哈拉的遺志 | |
