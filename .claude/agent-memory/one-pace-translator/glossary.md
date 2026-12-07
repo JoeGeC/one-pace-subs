@@ -6074,3 +6074,19 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Bjørn, Sig (giants) | 比約恩、席格 | COINED |
 | Emperor X's hideout / Red Force | 四皇X的根據地 / 紅色勢力號 | |
 | Mock Town (card) / Prodence / Sakura Kingdom / Birdie Kingdom / Orange Town | 嘲笑城鎮 / 普羅丹斯王國 / 櫻花王國 / 小鳥王國 / 橘子鎮 | |
+
+## 34 Elbaf - One Piece (Erai-raws CR releases, anime 1156+)
+| English | 繁體中文 | Notes |
+|---|---|---|
+| Elbaph (CR spelling) | 艾爾巴夫 | same as Elbaf |
+| Gartel Island, New World (Shanks' territory) | 新世界 加特爾島 | COINED phonetic, 1156 |
+| Man-Eating Bartolomeo (card) | 「食人族」巴特洛馬 | L2544 |
+| Luffy-senpai (Bartolomeo) | 魯夫前輩 | repo-established (35+ uses) |
+| Brave Warrior of the Sea | 勇敢的海上戰士 | |
+| Absinthe / the green fairy | 苦艾酒 / 綠仙子 | |
+| Commodore of the Blackbeard Pirates (Teach card) | 黑鬍子海賊團提督 | 提督 per Shaved Egghead usage |
+| Doc Q, Ship Doctor (card) | 船醫 毒Q | |
+| Umit Shipping HQ (card) | 海運公司 烏米特海運總部 | |
+| Block Kingdom (1157 preview) | 積木王國 | COINED |
+| Episode title 1156: The Long-sought Elbaph! The Big Reunion Banquet! | 朝思暮想的艾爾巴夫！重逢的大宴會！ | |
+| Elbaf OP ("kakero todoku made") | English lyric lines translated; romaji On Top kept | reuse from 1156 tsv |
