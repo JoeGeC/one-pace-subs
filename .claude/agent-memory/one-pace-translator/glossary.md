@@ -6148,3 +6148,9 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Friends' cups (toast) | 夥伴之杯 | |
 | Great Incident in the Land of Wano | 和之國大事件 | |
 | Gunko of the Knights of God (1166 title) | 神之騎士團的軍子 | 「邂逅洛基──神之騎士團的軍子」 |
+| Harley (Elbaf's ancient religious text) | 《哈雷》 | COINED, 1166 |
+| Lucky Horse (royal family) / Chief Jorul (great warrior killed by Linlin) | 幸運馬 / 約魯爾族長 | COINED |
+| What Am I Blues (Brook) | 「我是什麼東西」藍調 | |
+| Gunko, Knight of God (card) | 神之騎士團 軍子 | |
+| Shamrock, Commander of the Knights of God (1167 title) | 夏姆洛克 / 神之騎士團團長 | COINED phonetic — verify when it airs |
+| Mermaid Inlet / Neptunians | 人魚灣 / 海王類 | |
