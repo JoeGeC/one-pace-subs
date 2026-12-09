@@ -6208,3 +6208,12 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | great-great-granddaughter | 玄孫女 | 1173 |
 | sad berserker (Loki to Hajrudin) | 可悲的狂戰士 | 1173 |
 | 1174 preview title: Save the Children! The Elbaph Warriors Rise Up | 「拯救孩子們！艾爾巴夫的戰士們挺身而出」 | 1173 |
+| WHAT I FEAR MOST: LIGHTNING / DRAUGR / FENRIR / NIDHOGGR / GHOST (cards) | 我最害怕的東西：閃電／德勞格／芬里爾／尼德霍格／幽靈 | 1174 |
+| Fenrir | 芬里爾 | COINED (Norse std), 1174 |
+| Olav / Karin (schoolchildren) | 奧拉夫 / 卡琳 | COINED, 1174 |
+| Firefighting Svarr | 消防斯瓦爾 | 1174 |
+| Collun Pirates | 柯倫海賊團 | 1174 |
+| Hakoku (Dorry & Brogy) | 霸國 | established std, 1174 |
+| Great Erik, Svarr Edition | 大艾立克號……斯瓦爾版 | 1174 |
+| TDs (Gunko's music) | 音貝唱片 | 1174 |
+| 1175 preview title: Elbaph in Flames! Jinbe's Shoulder Throw Explodes! | 「燃燒的艾爾巴夫！吉貝爾的過肩摔炸裂！」 | 1174 |
