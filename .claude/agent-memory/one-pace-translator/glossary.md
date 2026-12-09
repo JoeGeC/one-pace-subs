@@ -6224,3 +6224,11 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Broccoli Moss (Sanji→Zoro) | 花椰菜綠藻頭 | 1175 |
 | Forest Sector 2 | 森林第2區 | COINED, 1175 |
 | 1176 preview title: The Threat of the Arrow-Arrow Fruit - Gunko vs. the Straw Hats | 「箭箭果實的威脅──軍子對決草帽一夥」 | 1175 |
+| Thunder Shark Tempo (Nami, split) | 雷鯊……／……節拍！ | COINED, 1176 |
+| Aloe! (Gunko, arrow pun) | 箭囉！ | COINED, 1176 |
+| Slumbertized | 「沉睡化」 | COINED, 1176 |
+| Franky Radical Beam (split ×3) | 佛朗基……／……激進……／……光束！ | 1176 |
+| Transmission Tools (Elbaph villages) | 傳訊工具 | COINED, 1176 |
+| Knight of God (individual) | 神之騎士 | 1176 |
+| Gavotte Bond en Avant (Brook) — standard | 加沃特舞步·前躍 | 1176: use this (shipped form), not the older 嘉禾舞·前方跳躍 rows |
+| 1177 preview title: A Despicable Hostage Game - Sommers's Brazen Demands | 「卑劣的人質遊戲──索馬斯的厚顏要求」 | 1176 |
