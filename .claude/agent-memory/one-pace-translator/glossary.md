@@ -6248,3 +6248,9 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Domi Reversi (Gunko) / Diabolical Covenant | 統治翻轉 / 惡魔的契約 | COINED, 1179 |
 | "the dominance of god" | 神的支配 | 1179 |
 | 1180 preview title | 「絕望的艾爾巴夫──惡魔的契約『統治翻轉』」 | 1179 |
+| Great One (address used by the Knights) | 偉大的大人 | COINED, 1180 |
+| Nightmare Holes | 惡夢之洞 | COINED, 1180 |
+| Aar Qwarl (Gunko) | 阿爾·克瓦爾 | COINED, 1180 |
+| whelps (the children) | 小鬼們 | 1180 |
+| rotten swordsman (Gerd → Zoro) | 爛劍士 | 1180 |
+| maggots (Dorry/Brogy after they turn into demons) | 蛆蟲 | 1180 |

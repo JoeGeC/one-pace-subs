@@ -1,0 +1,304 @@
+﻿[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+PlayResX: 640
+WrapStyle: 0
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.68,0:00:14.97,On Top,,0,0,0,,{\i1}kakero todoku made{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,On Top,,0,0,0,,{\i1}kiseki no kakera{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,On Top,,0,0,0,,{\i1}kawaranai yo{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,On Top,,0,0,0,,{\i1}kakero{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i0}
+Dialogue: 0,0:21:03.47,0:21:07.14,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i0}
+Dialogue: 0,0:21:08.89,0:21:12.65,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i0}
+Dialogue: 0,0:21:14.11,0:21:18.65,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i0}
+Dialogue: 0,0:21:18.69,0:21:21.95,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i0}
+Dialogue: 0,0:21:22.57,0:21:26.37,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i0}
+Dialogue: 0,0:21:27.75,0:21:31.42,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i0}
+Dialogue: 0,0:21:33.13,0:21:37.55,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i0}
+Dialogue: 0,0:21:37.59,0:21:41.13,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i0}
+Dialogue: 0,0:21:42.72,0:21:45.80,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i0}
+Dialogue: 0,0:21:45.85,0:21:49.73,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i0}
+Dialogue: 0,0:21:49.77,0:21:52.19,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i0}
+Dialogue: 0,0:21:52.23,0:21:55.65,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i0}
+Dialogue: 0,0:21:55.69,0:21:58.53,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i0}
+Dialogue: 0,0:21:58.57,0:22:02.99,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i0}
+Dialogue: 0,0:22:03.03,0:22:06.53,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i0}
+Dialogue: 0,0:22:06.58,0:22:11.08,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i0}
+Dialogue: 0,0:22:11.12,0:22:13.67,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i0}
+Dialogue: 0,0:22:13.71,0:22:18.21,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i0}
+Dialogue: 0,0:22:18.25,0:22:23.05,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i0}
+Dialogue: 0,0:22:23.09,0:22:27.22,On Top,,0,0,0,,{\i1}ore no mon da yo{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.97,Default,,0,0,0,,{\i1}奔跑吧，直到抵達{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default,,0,0,0,,{\i1}直到抵達你身邊{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default,,0,0,0,,{\i1}清澈湛藍的大海{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default,,0,0,0,,{\i1}奇蹟的碎片{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default,,0,0,0,,{\i1}我們邂逅的事物\N多得超乎想像{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default,,0,0,0,,{\i1}旅途中的每一步{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default,,0,0,0,,{\i1}終點依然遙不可見{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default,,0,0,0,,{\i1}但我們什麼都能跨越{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default,,0,0,0,,{\i1}只為了看見你的笑容{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default,,0,0,0,,{\i1}若是猶豫，我們便無法閃耀{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default,,0,0,0,,{\i1}我們甚至努力克服了自己的弱點{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default,,0,0,0,,{\i1}真心全力以赴的我們{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default,,0,0,0,,{\i1}始終都沒有改變{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default,,0,0,0,,{\i1}奔跑吧{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default,,0,0,0,,{\i1}直到抵達\N直到抵達你身邊，嘿{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default,,0,0,0,,{\i1}稱不上傳說？\N沒問題！這樣就好！{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default,,0,0,0,,{\i1}直到能歡笑的那一天\N追隨閃耀的地圖{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default,,0,0,0,,{\i1}所以，不再猶豫，戰士\N一切都會沒事的{\i0}
+Dialogue: 0,0:01:51.61,0:01:53.20,Default,,0,0,0,,{\i1}索馬斯。{\i0}
+Dialogue: 0,0:01:57.03,0:01:58.49,Default,,0,0,0,,{\i1}奇靈漢。{\i0}
+Dialogue: 0,0:02:01.87,0:02:04.29,Default,,0,0,0,,{\i1}我就讓你們見識……{\i0}
+Dialogue: 0,0:02:10.46,0:02:11.92,Default,,0,0,0,,……神的支配！
+Dialogue: 0,0:02:16.97,0:02:23.39,Default,,0,0,0,,{\i1}「絕望的艾爾巴夫──\N惡魔的契約『統治翻轉』」{\i0}
+Dialogue: 0,0:02:27.56,0:02:28.98,Default,,0,0,0,,等著我們……
+Dialogue: 0,0:02:29.36,0:02:31.19,Default,,0,0,0,,孩子們！
+Dialogue: 0,0:02:40.20,0:02:42.16,Default,,0,0,0,,在那裡！
+Dialogue: 0,0:02:42.29,0:02:43.75,Default,,0,0,0,,孩子們！
+Dialogue: 0,0:02:45.50,0:02:47.58,Default,,0,0,0,,柯倫！
+Dialogue: 0,0:02:49.13,0:02:51.80,Default,,0,0,0,,酒館的大叔！
+Dialogue: 0,0:02:51.92,0:02:54.09,Default,,0,0,0,,太好了！你們沒事！
+Dialogue: 0,0:02:54.22,0:02:55.13,Default,,0,0,0,,伊爾娃！
+Dialogue: 0,0:02:55.26,0:02:56.47,Default,,0,0,0,,媽咪！
+Dialogue: 0,0:02:56.59,0:02:57.80,Default,,0,0,0,,媽媽！
+Dialogue: 0,0:02:57.93,0:03:00.64,Default,,0,0,0,,我再也不想走了！
+Dialogue: 0,0:03:00.76,0:03:03.14,Default,,0,0,0,,我爸爸……
+Dialogue: 0,0:03:03.89,0:03:07.81,Default,,0,0,0,,……被打落到地下世界去了！
+Dialogue: 0,0:03:09.19,0:03:11.65,Default,,0,0,0,,什麼？！亞先生？！
+Dialogue: 0,0:03:11.69,0:03:14.15,Default,,0,0,0,,是誰幹的？！
+Dialogue: 0,0:03:16.11,0:03:17.91,Default,,0,0,0,,是她幹的！
+Dialogue: 0,0:03:18.03,0:03:19.83,Default,,0,0,0,,那個女人！
+Dialogue: 0,0:03:21.41,0:03:24.87,Default,,0,0,0,,她真的很強！要小心！
+Dialogue: 0,0:03:26.75,0:03:28.08,Default,,0,0,0,,她浮在空中……？
+Dialogue: 0,0:03:28.92,0:03:31.67,Default,,0,0,0,,先別管了！現在先顧孩子們！
+Dialogue: 0,0:03:32.88,0:03:33.96,Default,,0,0,0,,你們一定很害怕吧！
+Dialogue: 0,0:03:34.01,0:03:35.72,Default,,0,0,0,,我來幫你們……
+Dialogue: 0,0:03:46.18,0:03:46.94,Default,,0,0,0,,什麼？
+Dialogue: 0,0:03:46.98,0:03:48.81,Default,,0,0,0,,怎麼了，大叔？！
+Dialogue: 0,0:03:50.15,0:03:50.98,Default,,0,0,0,,讓我……！
+Dialogue: 0,0:03:51.11,0:03:52.48,Default,,0,0,0,,不准碰他們！
+Dialogue: 0,0:03:52.61,0:03:53.40,Default,,0,0,0,,什麼？！
+Dialogue: 0,0:03:54.48,0:03:55.99,Default,,0,0,0,,發生什麼事了？！
+Dialogue: 0,0:03:56.45,0:03:59.87,Default,,0,0,0,,孩子們身邊……圍著某種東西……
+Dialogue: 0,0:04:18.38,0:04:20.05,Default,,0,0,0,,安靜！
+Dialogue: 0,0:04:30.40,0:04:31.48,Default,,0,0,0,,這是……？！
+Dialogue: 0,0:04:32.44,0:04:33.73,Default,,0,0,0,,喂！
+Dialogue: 0,0:04:37.57,0:04:39.49,Default,,0,0,0,,亞魯爾族長，這是怎麼回事？
+Dialogue: 0,0:04:49.62,0:04:51.79,Default,,0,0,0,,可惡的傢伙！
+Dialogue: 0,0:05:17.90,0:05:20.45,Default,,0,0,0,,{\i1}不容反抗。{\i0}
+Dialogue: 0,0:05:22.61,0:05:24.03,Default,,0,0,0,,{\i1}奇靈漢。{\i0}
+Dialogue: 0,0:05:24.37,0:05:27.45,Default,,0,0,0,,{\i1}你們的幻獸就只有這點能耐嗎？{\i0}
+Dialogue: 0,0:05:27.99,0:05:30.12,Default,,0,0,0,,不、不是的，偉大的大人！
+Dialogue: 0,0:05:30.46,0:05:34.38,Default,,0,0,0,,有這麼多惡夢之洞\N敞開著……
+Dialogue: 0,0:05:37.75,0:05:41.17,Default,,0,0,0,,{\i1}那些沒有死亡概念的\N夢中怪物……{\i0}
+Dialogue: 0,0:05:41.76,0:05:45.97,Default,,0,0,0,,……只要我一聲令下，\N隨時都能全數復活！
+Dialogue: 0,0:05:50.48,0:05:51.89,Default,,0,0,0,,{\i1}索馬斯。{\i0}
+Dialogue: 0,0:05:52.44,0:05:55.11,Default,,0,0,0,,{\i1}把那群小鬼押成一列帶走。{\i0}
+Dialogue: 0,0:05:55.77,0:05:57.90,Default,,0,0,0,,{\i1}遵命！馬上辦！{\i0}
+Dialogue: 0,0:06:00.61,0:06:03.15,Default,,0,0,0,,他還活著？！
+Dialogue: 0,0:06:03.28,0:06:04.74,Default,,0,0,0,,不會吧！
+Dialogue: 0,0:06:08.58,0:06:12.41,Default,,0,0,0,,{\i1}可惡！痛死我了！賈巴那個混帳！{\i0}
+Dialogue: 0,0:06:12.54,0:06:14.29,Default,,0,0,0,,{\i1}問題是……{\i0}
+Dialogue: 0,0:06:15.00,0:06:19.13,Default,,0,0,0,,{\i1}……要拿這群小鬼當籌碼，\N跟誰談判。{\i0}
+Dialogue: 0,0:06:21.72,0:06:24.68,Default,,0,0,0,,正是如此，偉大的大人。
+Dialogue: 0,0:06:25.01,0:06:28.18,Default,,0,0,0,,沒有國王的國家簡直是瘋狂。
+Dialogue: 0,0:06:43.07,0:06:45.86,Default,,0,0,0,,空中那個\N一定是剛才那個女人。
+Dialogue: 0,0:06:45.91,0:06:48.20,Default,,0,0,0,,她好像變了個人似的。
+Dialogue: 0,0:06:48.33,0:06:50.79,Default,,0,0,0,,魯夫他們現在在哪裡？
+Dialogue: 0,0:06:50.91,0:06:54.75,Default,,0,0,0,,這個嘛，現在不管是魯夫、索隆，\N還是香吉士……
+Dialogue: 0,0:06:54.87,0:06:56.79,Default,,0,0,0,,……都不在這裡。
+Dialogue: 0,0:06:56.92,0:06:59.21,Default,,0,0,0,,哈爾汀他們也不在。
+Dialogue: 0,0:06:59.25,0:07:02.46,Default,,0,0,0,,偏偏在需要他們的時候，\N大家都在遙遠下方的地下世界。
+Dialogue: 0,0:07:19.69,0:07:23.28,Default,,0,0,0,,妳在做什麼，羅賓？！\N我不是叫妳住手了嗎！
+Dialogue: 0,0:07:23.40,0:07:24.74,Default,,0,0,0,,我得做點什麼才行……
+Dialogue: 0,0:07:25.36,0:07:27.61,Default,,0,0,0,,我受不了就這樣被困在這裡……
+Dialogue: 0,0:07:29.16,0:07:30.41,Default,,0,0,0,,……一點用也沒有！
+Dialogue: 0,0:07:36.58,0:07:38.25,Default,,0,0,0,,從旁邊的路跑上去！
+Dialogue: 0,0:07:39.38,0:07:40.88,Default,,0,0,0,,小不點人類？！
+Dialogue: 0,0:07:42.96,0:07:44.88,Default,,0,0,0,,「青鬼」多利。
+Dialogue: 0,0:07:45.01,0:07:45.84,Default,,0,0,0,,啊？！
+Dialogue: 0,0:07:46.38,0:07:48.05,Default,,0,0,0,,「赤鬼」布洛基。
+Dialogue: 0,0:07:49.72,0:07:52.93,Default,,0,0,0,,我命你們\N統治這個國家。
+Dialogue: 0,0:07:54.64,0:07:57.10,Default,,0,0,0,,你們將成為這片國度的王。
+Dialogue: 0,0:07:57.44,0:07:59.23,Default,,0,0,0,,什麼？！
+Dialogue: 0,0:07:59.81,0:08:03.07,Default,,0,0,0,,奇怪的小不點人類！
+Dialogue: 0,0:08:06.03,0:08:09.16,Default,,0,0,0,,原來妳是神之騎士團的人！
+Dialogue: 0,0:08:11.70,0:08:15.95,Default,,0,0,0,,就是在艾爾巴夫製造混亂的幕後黑手！
+Dialogue: 0,0:08:16.08,0:08:17.25,Default,,0,0,0,,老大！
+Dialogue: 0,0:08:17.37,0:08:18.42,Default,,0,0,0,,布洛基！
+Dialogue: 0,0:08:18.54,0:08:20.71,Default,,0,0,0,,多利！各位！
+Dialogue: 0,0:08:20.75,0:08:22.63,Default,,0,0,0,,快去柯倫他們那邊！
+Dialogue: 0,0:08:22.75,0:08:24.55,Default,,0,0,0,,小心點！
+Dialogue: 0,0:08:24.67,0:08:26.01,Default,,0,0,0,,交給我們吧！
+Dialogue: 0,0:08:28.97,0:08:31.01,Default,,0,0,0,,我們會把孩子們搶回來！
+Dialogue: 0,0:08:31.76,0:08:33.93,Default,,0,0,0,,你們到底來了幾個人？！
+Dialogue: 0,0:08:34.06,0:08:36.52,Default,,0,0,0,,聽好了，布洛基。
+Dialogue: 0,0:08:37.18,0:08:40.06,Default,,0,0,0,,到「鬍子山」亞魯爾面前，
+Dialogue: 0,0:08:41.90,0:08:44.52,Default,,0,0,0,,砍下他的頭，
+Dialogue: 0,0:08:45.78,0:08:47.86,Default,,0,0,0,,高高舉起……
+Dialogue: 0,0:08:54.20,0:08:57.37,Default,,0,0,0,,……向人民宣告……
+Dialogue: 0,0:08:59.33,0:09:02.50,Default,,0,0,0,,……「我們就是艾爾巴夫之王」。
+Dialogue: 0,0:09:03.63,0:09:05.55,Default,,0,0,0,,不會吧！
+Dialogue: 0,0:09:05.59,0:09:08.34,Default,,0,0,0,,這是我們的國家！
+Dialogue: 0,0:09:08.38,0:09:12.14,Default,,0,0,0,,少對我們指手畫腳！
+Dialogue: 0,0:09:47.13,0:09:50.30,Default,,0,0,0,,我並不是要現在的你們\N去做這件事。
+Dialogue: 0,0:10:20.08,0:10:22.58,Default,,0,0,0,,我將賜予你們神之力。
+Dialogue: 0,0:10:36.51,0:10:38.43,Default,,0,0,0,,老大的手臂！
+Dialogue: 0,0:10:39.06,0:10:41.10,Default,,0,0,0,,老大！
+Dialogue: 0,0:10:47.94,0:10:50.32,Default,,0,0,0,,在我的支配下，
+Dialogue: 0,0:10:50.90,0:10:54.49,Default,,0,0,0,,以你們一部分的壽命為代價，
+Dialogue: 0,0:10:55.91,0:11:01.04,Default,,0,0,0,,我將賜予你們不死之身\N與非凡的力量。
+Dialogue: 0,0:11:06.04,0:11:09.84,Default,,0,0,0,,妳這傢伙……！
+Dialogue: 0,0:11:12.92,0:11:16.72,Default,,0,0,0,,你們將不再受\N常識與理性束縛。
+Dialogue: 0,0:11:18.05,0:11:22.31,Default,,0,0,0,,惡魔才是生命\N唯一應有的樣貌。
+Dialogue: 0,0:11:27.65,0:11:30.23,Default,,0,0,0,,阿爾·克瓦爾！
+Dialogue: 0,0:11:38.03,0:11:39.91,Default,,0,0,0,,這到底是什麼？！
+Dialogue: 0,0:11:40.03,0:11:41.95,Default,,0,0,0,,她剛剛是說惡魔嗎？
+Dialogue: 0,0:11:41.99,0:11:43.41,Default,,0,0,0,,她想幹什麼？！
+Dialogue: 0,0:12:00.51,0:12:02.76,Default,,0,0,0,,怎、怎麼回事？！
+Dialogue: 0,0:12:02.81,0:12:05.56,Default,,0,0,0,,我、我在往下沉！
+Dialogue: 0,0:12:06.23,0:12:07.89,Default,,0,0,0,,老大！
+Dialogue: 0,0:12:21.78,0:12:24.37,Default,,0,0,0,,統治翻轉。
+Dialogue: 0,0:12:49.44,0:12:50.85,Default,,0,0,0,,老大！
+Dialogue: 0,0:13:00.32,0:13:05.54,Default,,0,0,0,,等、等一下！
+Dialogue: 0,0:13:18.55,0:13:19.17,Default,,0,0,0,,老……
+Dialogue: 0,0:13:21.68,0:13:23.14,Default,,0,0,0,,……大？！
+Dialogue: 0,0:14:02.47,0:14:03.97,Default,,0,0,0,,好……好……
+Dialogue: 0,0:14:04.01,0:14:06.51,Default,,0,0,0,,好巨大！
+Dialogue: 0,0:14:06.64,0:14:08.60,Default,,0,0,0,,喂、喂，你們看！
+Dialogue: 0,0:14:08.64,0:14:11.27,Default,,0,0,0,,他被砍斷的手臂就那樣浮著！
+Dialogue: 0,0:14:11.39,0:14:11.93,Default,,0,0,0,,啊？！
+Dialogue: 0,0:14:12.06,0:14:14.06,Default,,0,0,0,,他的臉也好恐怖。
+Dialogue: 0,0:14:14.10,0:14:17.02,Default,,0,0,0,,該不會他真的變成惡魔了吧！
+Dialogue: 0,0:14:17.77,0:14:20.74,Default,,0,0,0,,給我滾開，你們這些蛆蟲。
+Dialogue: 0,0:14:22.86,0:14:24.57,Default,,0,0,0,,布洛基老大！
+Dialogue: 0,0:14:24.61,0:14:27.28,Default,,0,0,0,,您從來沒對\N自己的手下動過手啊！
+Dialogue: 0,0:14:27.33,0:14:29.20,Default,,0,0,0,,您身為戰士的榮耀到哪去了？！
+Dialogue: 0,0:14:45.76,0:14:47.97,Default,,0,0,0,,我覺得我什麼都做得到！
+Dialogue: 0,0:14:48.01,0:14:51.10,Default,,0,0,0,,真是太痛快了！
+Dialogue: 0,0:14:53.77,0:14:55.81,Default,,0,0,0,,布洛基！
+Dialogue: 0,0:15:00.19,0:15:03.44,Default,,0,0,0,,你也將回歸惡魔之姿。
+Dialogue: 0,0:15:03.57,0:15:05.03,Default,,0,0,0,,少廢話！
+Dialogue: 0,0:15:07.16,0:15:09.03,Default,,0,0,0,,阿爾·克瓦爾。
+Dialogue: 0,0:15:11.99,0:15:14.83,Default,,0,0,0,,連多利老大也被她弄了！
+Dialogue: 0,0:15:15.67,0:15:16.83,Default,,0,0,0,,多利！
+Dialogue: 0,0:15:20.04,0:15:22.51,Default,,0,0,0,,我們要去取亞魯爾的首級！
+Dialogue: 0,0:15:22.55,0:15:25.26,Default,,0,0,0,,跟我來，你們！
+Dialogue: 0,0:15:25.76,0:15:27.51,Default,,0,0,0,,等一下，老大！
+Dialogue: 0,0:15:27.55,0:15:29.93,Default,,0,0,0,,快清醒過來！
+Dialogue: 0,0:15:30.35,0:15:33.27,Default,,0,0,0,,要是做了那種事，就再也回不了頭了！
+Dialogue: 0,0:15:33.31,0:15:35.60,Default,,0,0,0,,救孩子們的事怎麼辦？！
+Dialogue: 0,0:15:44.11,0:15:47.49,Default,,0,0,0,,可惡！連你們也是？！
+Dialogue: 0,0:15:53.20,0:15:55.25,Default,,0,0,0,,喂喂喂……
+Dialogue: 0,0:15:55.37,0:15:58.25,Default,,0,0,0,,是因為他們站在\N那兩個人之間嗎？！
+Dialogue: 0,0:15:58.37,0:16:00.33,Default,,0,0,0,,不會吧！怎麼可能……
+Dialogue: 0,0:16:00.46,0:16:01.84,Default,,0,0,0,,快離開他們！
+Dialogue: 0,0:16:18.73,0:16:20.56,Default,,0,0,0,,還不錯嘛……
+Dialogue: 0,0:16:22.27,0:16:23.27,Default,,0,0,0,,原來這就是……
+Dialogue: 0,0:16:27.78,0:16:29.99,Default,,0,0,0,,……艾爾巴夫的力量。
+Dialogue: 0,0:16:31.53,0:16:33.37,Default,,0,0,0,,我不會讓它被毀掉的。
+Dialogue: 0,0:16:33.74,0:16:35.58,Default,,0,0,0,,這是我打算統治的國度。
+Dialogue: 0,0:16:35.62,0:16:37.12,Default,,0,0,0,,{\i1}不過，{\i0}
+Dialogue: 0,0:16:37.66,0:16:43.00,Default,,0,0,0,,就讓我們好好看看\N他們究竟能派上多少用場吧。
+Dialogue: 0,0:16:51.30,0:16:53.97,Default,,0,0,0,,多利布洛基老大們的樣子不對勁。
+Dialogue: 0,0:16:54.01,0:16:55.81,Default,,0,0,0,,讓大家去避難！
+Dialogue: 0,0:16:55.93,0:16:57.35,Default,,0,0,0,,知道了！
+Dialogue: 0,0:16:59.14,0:17:01.81,Default,,0,0,0,,大家快逃！逃得越遠越好！
+Dialogue: 0,0:17:01.85,0:17:03.36,Default,,0,0,0,,快點！
+Dialogue: 0,0:17:04.27,0:17:05.36,Default,,0,0,0,,你們都聽到了吧？
+Dialogue: 0,0:17:05.40,0:17:07.53,Default,,0,0,0,,亞魯爾族長，您也得快逃！
+Dialogue: 0,0:17:09.90,0:17:11.28,Default,,0,0,0,,亞魯爾族長！
+Dialogue: 0,0:17:13.78,0:17:18.91,Default,,0,0,0,,絕不准叫戰士逃跑！
+Dialogue: 0,0:17:20.75,0:17:22.88,Default,,0,0,0,,殺了他們……
+Dialogue: 0,0:17:23.46,0:17:28.30,Default,,0,0,0,,別逃啊，你們這些蛆蟲……
+Dialogue: 0,0:17:28.42,0:17:30.59,Default,,0,0,0,,等等，老大們！
+Dialogue: 0,0:17:30.63,0:17:33.51,Default,,0,0,0,,亞魯爾族長\N可是世界上最年長的戰士啊！
+Dialogue: 0,0:17:33.55,0:17:35.43,Default,,0,0,0,,而且還是傳說中的英雄！
+Dialogue: 0,0:17:35.47,0:17:38.56,Default,,0,0,0,,他是我們\N一直以來都崇拜的人啊！
+Dialogue: 0,0:17:38.68,0:17:41.10,Default,,0,0,0,,說得沒錯，卡西！
+Dialogue: 0,0:17:41.23,0:17:42.14,Default,,0,0,0,,那麼……
+Dialogue: 0,0:17:42.27,0:17:46.73,Default,,0,0,0,,我們曾經崇拜的戰士\N如今只不過是個老糊塗的空殼。
+Dialogue: 0,0:17:46.77,0:17:49.53,Default,,0,0,0,,所以我們要讓他解脫！
+Dialogue: 0,0:17:49.57,0:17:50.61,Default,,0,0,0,,然後……
+Dialogue: 0,0:17:50.74,0:17:55.16,Default,,0,0,0,,……我們要成為艾爾巴夫之王！
+Dialogue: 0,0:17:55.20,0:17:57.49,Default,,0,0,0,,艾爾巴夫的神已經過時了！
+Dialogue: 0,0:17:57.54,0:18:00.45,Default,,0,0,0,,讓我們的戰爭時代重新回來！
+Dialogue: 0,0:18:00.50,0:18:04.17,Default,,0,0,0,,我們要打造一個強者統治的時代！
+Dialogue: 0,0:18:11.76,0:18:12.88,Default,,0,0,0,,他們是不是變得更多了？！
+Dialogue: 0,0:18:13.01,0:18:16.47,Default,,0,0,0,,事情完全失控了。
+Dialogue: 0,0:18:43.21,0:18:44.92,Default,,0,0,0,,開什麼玩笑……
+Dialogue: 0,0:18:45.96,0:18:47.21,Default,,0,0,0,,看看……
+Dialogue: 0,0:18:48.50,0:18:50.42,Default,,0,0,0,,看看你們……
+Dialogue: 0,0:18:51.42,0:18:54.13,Default,,0,0,0,,你們最後的一點尊嚴到哪去了？！
+Dialogue: 0,0:18:57.97,0:18:59.31,Default,,0,0,0,,你們在……
+Dialogue: 0,0:18:59.81,0:19:02.06,Default,,0,0,0,,你們在對……
+Dialogue: 0,0:19:02.52,0:19:05.85,Default,,0,0,0,,……自己的故鄉做什麼啊？！
+Dialogue: 0,0:19:09.90,0:19:11.82,Default,,0,0,0,,快醒醒！
+Dialogue: 0,0:19:12.28,0:19:14.49,Default,,0,0,0,,多利師父！
+Dialogue: 0,0:19:14.99,0:19:17.91,Default,,0,0,0,,布洛基師父！
+Dialogue: 0,0:19:29.29,0:19:30.46,Default,,0,0,0,,{\i1}偉大的大人。{\i0}
+Dialogue: 0,0:19:31.00,0:19:32.51,Default,,0,0,0,,這場遊戲……
+Dialogue: 0,0:19:32.84,0:19:34.34,Default,,0,0,0,,……我們要玩到什麼地步？
+Dialogue: 0,0:19:40.68,0:19:43.47,Default,,0,0,0,,{\i1}棋盤幾乎全變成我們的顏色了。{\i0}
+Dialogue: 0,0:19:45.06,0:19:49.90,Default,,0,0,0,,{\i1}若放任他們懷著惡意深陷惡夢，\N他們很可能會自取滅亡。{\i0}
+Dialogue: 0,0:19:52.53,0:19:54.44,Default,,0,0,0,,一直玩到它崩壞為止。
+Dialogue: 0,0:19:58.95,0:20:01.53,Default,,0,0,0,,{\i1}到什麼崩壞？{\i0}
+Dialogue: 0,0:20:09.04,0:20:11.63,Default,,0,0,0,,艾爾巴夫的心。
+Dialogue: 0,0:20:14.96,0:20:16.26,Default,,0,0,0,,{\i1}要是……{\i0}
+Dialogue: 0,0:20:17.17,0:20:20.14,Default,,0,0,0,,……當年哈拉爾德沒有搞砸的話……
+Dialogue: 0,0:20:41.45,0:20:44.91,Default,,0,0,0,,我們早就統治這片國度了。
+Dialogue: 0,0:21:03.47,0:21:07.14,Default,,0,0,0,,{\i1}我在這裡瞪大雙眼{\i0}
+Dialogue: 0,0:21:08.89,0:21:12.65,Default,,0,0,0,,{\i1}確認自己現在站在哪裡{\i0}
+Dialogue: 0,0:21:14.11,0:21:18.65,Default,,0,0,0,,{\i1}被妄想與絕望\N侵蝕的大腦{\i0}
+Dialogue: 0,0:21:18.69,0:21:21.95,Default,,0,0,0,,{\i1}總是會有那麼一點偏差{\i0}
+Dialogue: 0,0:21:22.57,0:21:26.37,Default,,0,0,0,,{\i1}鮮明浮現的{\i0}
+Dialogue: 0,0:21:27.75,0:21:31.42,Default,,0,0,0,,{\i1}總是那些殘酷的回憶{\i0}
+Dialogue: 0,0:21:33.13,0:21:37.55,Default,,0,0,0,,{\i1}我拾起生活中\N那些簡單無聊的碎片{\i0}
+Dialogue: 0,0:21:37.59,0:21:41.13,Default,,0,0,0,,{\i1}我可能會變成別人而不是我自己{\i0}
+Dialogue: 0,0:21:42.72,0:21:45.80,Default,,0,0,0,,{\i1}不知道哪一種未來\N才適合現在的我{\i0}
+Dialogue: 0,0:21:45.85,0:21:49.73,Default,,0,0,0,,{\i1}從這裡開始\N無論我再怎麼瞪大雙眼{\i0}
+Dialogue: 0,0:21:49.77,0:21:52.19,Default,,0,0,0,,{\i1}還是什麼都看不見{\i0}
+Dialogue: 0,0:21:52.23,0:21:55.65,Default,,0,0,0,,{\i1}我乘著逆風{\i0}
+Dialogue: 0,0:21:55.69,0:21:58.53,Default,,0,0,0,,{\i1}把它灌進命運的裂縫{\i0}
+Dialogue: 0,0:21:58.57,0:22:02.99,Default,,0,0,0,,{\i1}將所有錯誤的幻想劈開{\i0}
+Dialogue: 0,0:22:03.03,0:22:06.53,Default,,0,0,0,,{\i1}每個人{\i0}
+Dialogue: 0,0:22:06.58,0:22:11.08,Default,,0,0,0,,{\i1}都一直這樣\N堆疊著賭上性命的現實{\i0}
+Dialogue: 0,0:22:11.12,0:22:13.67,Default,,0,0,0,,{\i1}然後喧囂的明天到來{\i0}
+Dialogue: 0,0:22:13.71,0:22:18.21,Default,,0,0,0,,{\i1}連祈禱的時間都沒有{\i0}
+Dialogue: 0,0:22:18.25,0:22:23.05,Default,,0,0,0,,{\i1}而我們看見的那個未來{\i0}
+Dialogue: 0,0:22:23.09,0:22:27.22,Default,,0,0,0,,{\i1}全都屬於我{\i0}
+Dialogue: 0,0:22:36.81,0:22:38.40,Default,,0,0,0,,下一批好了！
+Dialogue: 0,0:22:39.53,0:22:41.15,Default,,0,0,0,,我等到天荒地老了……
+Dialogue: 0,0:22:41.28,0:22:44.24,Default,,0,0,0,,等一下，你這個爛劍士！\N格爾德要先吃！
+Dialogue: 0,0:22:44.36,0:22:47.24,Default,,0,0,0,,別在意那些小事。\N會掉頭髮的。
+Dialogue: 0,0:22:47.37,0:22:48.49,Default,,0,0,0,,你說什麼？！
+Dialogue: 0,0:22:48.62,0:22:51.37,Default,,0,0,0,,喂！快點拿來給我！
+Dialogue: 0,0:22:51.41,0:22:53.16,Default,,0,0,0,,我動不了！
+Dialogue: 0,0:22:53.29,0:22:55.54,Default,,0,0,0,,真是的，你真麻煩。
+Dialogue: 0,0:23:03.59,0:23:04.59,Default,,0,0,0,,咦？
+

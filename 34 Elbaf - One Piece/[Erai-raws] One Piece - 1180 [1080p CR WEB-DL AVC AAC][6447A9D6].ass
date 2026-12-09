@@ -1,0 +1,304 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+PlayResX: 640
+WrapStyle: 0
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.68,0:00:14.97,On Top,,0,0,0,,{\i1}kakero todoku made{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,On Top,,0,0,0,,{\i1}kiseki no kakera{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,On Top,,0,0,0,,{\i1}kawaranai yo{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,On Top,,0,0,0,,{\i1}kakero{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i0}
+Dialogue: 0,0:21:03.47,0:21:07.14,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i0}
+Dialogue: 0,0:21:08.89,0:21:12.65,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i0}
+Dialogue: 0,0:21:14.11,0:21:18.65,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i0}
+Dialogue: 0,0:21:18.69,0:21:21.95,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i0}
+Dialogue: 0,0:21:22.57,0:21:26.37,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i0}
+Dialogue: 0,0:21:27.75,0:21:31.42,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i0}
+Dialogue: 0,0:21:33.13,0:21:37.55,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i0}
+Dialogue: 0,0:21:37.59,0:21:41.13,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i0}
+Dialogue: 0,0:21:42.72,0:21:45.80,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i0}
+Dialogue: 0,0:21:45.85,0:21:49.73,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i0}
+Dialogue: 0,0:21:49.77,0:21:52.19,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i0}
+Dialogue: 0,0:21:52.23,0:21:55.65,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i0}
+Dialogue: 0,0:21:55.69,0:21:58.53,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i0}
+Dialogue: 0,0:21:58.57,0:22:02.99,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i0}
+Dialogue: 0,0:22:03.03,0:22:06.53,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i0}
+Dialogue: 0,0:22:06.58,0:22:11.08,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i0}
+Dialogue: 0,0:22:11.12,0:22:13.67,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i0}
+Dialogue: 0,0:22:13.71,0:22:18.21,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i0}
+Dialogue: 0,0:22:18.25,0:22:23.05,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i0}
+Dialogue: 0,0:22:23.09,0:22:27.22,On Top,,0,0,0,,{\i1}ore no mon da yo{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.97,Default,,0,0,0,,{\i1}Run, until we reach{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default,,0,0,0,,{\i1}Until we reach you{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default,,0,0,0,,{\i1}The clear blue open sea{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default,,0,0,0,,{\i1}A sliver of a miracle{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default,,0,0,0,,{\i1}We've encountered more\NThan we could ever imagine{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default,,0,0,0,,{\i1}With every step we take on this journey{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default,,0,0,0,,{\i1}The goal is still out of sight{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default,,0,0,0,,{\i1}But we can overcome anything{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default,,0,0,0,,{\i1}Just to see your smile{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default,,0,0,0,,{\i1}If we wavered, we couldn't shine{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default,,0,0,0,,{\i1}We even strove to conquer our weaknesses{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default,,0,0,0,,{\i1}We, who were truly devoted{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default,,0,0,0,,{\i1}Have always been the same{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default,,0,0,0,,{\i1}Run{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default,,0,0,0,,{\i1}Until we reach\NUntil we reach you, hey{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default,,0,0,0,,{\i1}Less than legendary?\NNo problem! It's all good!{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default,,0,0,0,,{\i1}Until the day we can laugh\NFollow the shining map{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default,,0,0,0,,{\i1}So, no more hesitation, fighter\NIt's gonna be alright{\i0}
+Dialogue: 0,0:01:51.61,0:01:53.20,Default,,0,0,0,,{\i1}Sommers.{\i0}
+Dialogue: 0,0:01:57.03,0:01:58.49,Default,,0,0,0,,{\i1}Killingham.{\i0}
+Dialogue: 0,0:02:01.87,0:02:04.29,Default,,0,0,0,,{\i1}I'll show you...{\i0}
+Dialogue: 0,0:02:10.46,0:02:11.92,Default,,0,0,0,,...the dominance of god!
+Dialogue: 0,0:02:16.97,0:02:23.39,Default,,0,0,0,,{\i1}"Elbaph in Despair -\NDiabolical Covenant, 'Domi Reversi'"{\i0}
+Dialogue: 0,0:02:27.56,0:02:28.98,Default,,0,0,0,,Wait for us...
+Dialogue: 0,0:02:29.36,0:02:31.19,Default,,0,0,0,,Kids!
+Dialogue: 0,0:02:40.20,0:02:42.16,Default,,0,0,0,,There they are!
+Dialogue: 0,0:02:42.29,0:02:43.75,Default,,0,0,0,,Kids!
+Dialogue: 0,0:02:45.50,0:02:47.58,Default,,0,0,0,,Collun!
+Dialogue: 0,0:02:49.13,0:02:51.80,Default,,0,0,0,,Old man from the bar!
+Dialogue: 0,0:02:51.92,0:02:54.09,Default,,0,0,0,,Thank goodness! You're okay!
+Dialogue: 0,0:02:54.22,0:02:55.13,Default,,0,0,0,,Ylva!
+Dialogue: 0,0:02:55.26,0:02:56.47,Default,,0,0,0,,Mommy!
+Dialogue: 0,0:02:56.59,0:02:57.80,Default,,0,0,0,,Mom!
+Dialogue: 0,0:02:57.93,0:03:00.64,Default,,0,0,0,,I don't wanna walk anymore!
+Dialogue: 0,0:03:00.76,0:03:03.14,Default,,0,0,0,,My dad...
+Dialogue: 0,0:03:03.89,0:03:07.81,Default,,0,0,0,,...was sent falling into the Underworld!
+Dialogue: 0,0:03:09.19,0:03:11.65,Default,,0,0,0,,What?! Mr. Ya?!
+Dialogue: 0,0:03:11.69,0:03:14.15,Default,,0,0,0,,Who did that?!
+Dialogue: 0,0:03:16.11,0:03:17.91,Default,,0,0,0,,She did it!
+Dialogue: 0,0:03:18.03,0:03:19.83,Default,,0,0,0,,That woman!
+Dialogue: 0,0:03:21.41,0:03:24.87,Default,,0,0,0,,She's really strong! Be careful!
+Dialogue: 0,0:03:26.75,0:03:28.08,Default,,0,0,0,,She's floating...?
+Dialogue: 0,0:03:28.92,0:03:31.67,Default,,0,0,0,,Forget it! Let's focus on the kids now!
+Dialogue: 0,0:03:32.88,0:03:33.96,Default,,0,0,0,,You must've been scared!
+Dialogue: 0,0:03:34.01,0:03:35.72,Default,,0,0,0,,Let me help you...
+Dialogue: 0,0:03:46.18,0:03:46.94,Default,,0,0,0,,What?
+Dialogue: 0,0:03:46.98,0:03:48.81,Default,,0,0,0,,What's wrong, old man?!
+Dialogue: 0,0:03:50.15,0:03:50.98,Default,,0,0,0,,Let me...!
+Dialogue: 0,0:03:51.11,0:03:52.48,Default,,0,0,0,,Don't touch them!
+Dialogue: 0,0:03:52.61,0:03:53.40,Default,,0,0,0,,What?!
+Dialogue: 0,0:03:54.48,0:03:55.99,Default,,0,0,0,,What happened?!
+Dialogue: 0,0:03:56.45,0:03:59.87,Default,,0,0,0,,There's something... surrounding the kids...
+Dialogue: 0,0:04:18.38,0:04:20.05,Default,,0,0,0,,Silence!
+Dialogue: 0,0:04:30.40,0:04:31.48,Default,,0,0,0,,Is this...?!
+Dialogue: 0,0:04:32.44,0:04:33.73,Default,,0,0,0,,Hey!
+Dialogue: 0,0:04:37.57,0:04:39.49,Default,,0,0,0,,Chief Jarul, what's going on?
+Dialogue: 0,0:04:49.62,0:04:51.79,Default,,0,0,0,,Damn you!
+Dialogue: 0,0:05:17.90,0:05:20.45,Default,,0,0,0,,{\i1}Brook no resistance.{\i0}
+Dialogue: 0,0:05:22.61,0:05:24.03,Default,,0,0,0,,{\i1}Killingham.{\i0}
+Dialogue: 0,0:05:24.37,0:05:27.45,Default,,0,0,0,,{\i1}Is this the utmost your MMAs can bring forth?{\i0}
+Dialogue: 0,0:05:27.99,0:05:30.12,Default,,0,0,0,,N-No, Great One!
+Dialogue: 0,0:05:30.46,0:05:34.38,Default,,0,0,0,,With so many Nightmare Holes\Nleft wide open...
+Dialogue: 0,0:05:37.75,0:05:41.17,Default,,0,0,0,,{\i1}the monsters from dreams\Nwith no concept of death...{\i0}
+Dialogue: 0,0:05:41.76,0:05:45.97,Default,,0,0,0,,...can all be resurrected at any moment\Non my command!
+Dialogue: 0,0:05:50.48,0:05:51.89,Default,,0,0,0,,{\i1}Sommers.{\i0}
+Dialogue: 0,0:05:52.44,0:05:55.11,Default,,0,0,0,,{\i1}Lead the line of the whelps.{\i0}
+Dialogue: 0,0:05:55.77,0:05:57.90,Default,,0,0,0,,{\i1}As you command! Immediately!{\i0}
+Dialogue: 0,0:06:00.61,0:06:03.15,Default,,0,0,0,,He's still alive?!
+Dialogue: 0,0:06:03.28,0:06:04.74,Default,,0,0,0,,No way!
+Dialogue: 0,0:06:08.58,0:06:12.41,Default,,0,0,0,,{\i1}Dammit! It hurts like hell! Gaban, that bastard!{\i0}
+Dialogue: 0,0:06:12.54,0:06:14.29,Default,,0,0,0,,{\i1}The question is...{\i0}
+Dialogue: 0,0:06:15.00,0:06:19.13,Default,,0,0,0,,{\i1}...with whom we should negotiate\Nusing the whelps as leverage.{\i0}
+Dialogue: 0,0:06:21.72,0:06:24.68,Default,,0,0,0,,Precisely, Great One.
+Dialogue: 0,0:06:25.01,0:06:28.18,Default,,0,0,0,,A country without a king is sheer madness.
+Dialogue: 0,0:06:43.07,0:06:45.86,Default,,0,0,0,,The one in the air\Nmust be the woman from earlier.
+Dialogue: 0,0:06:45.91,0:06:48.20,Default,,0,0,0,,She seems like a different person.
+Dialogue: 0,0:06:48.33,0:06:50.79,Default,,0,0,0,,Where are Luffy and the others now?
+Dialogue: 0,0:06:50.91,0:06:54.75,Default,,0,0,0,,Well, at the moment,\Nneither Luffy, Zoro, nor Sanji-{\i1}kun{\i0}...
+Dialogue: 0,0:06:54.87,0:06:56.79,Default,,0,0,0,,...is here.
+Dialogue: 0,0:06:56.92,0:06:59.21,Default,,0,0,0,,Nor are Hajrudin-{\i1}san{\i0} and the others.
+Dialogue: 0,0:06:59.25,0:07:02.46,Default,,0,0,0,,Just when we need them,\Nthey're all in the Underworld far below.
+Dialogue: 0,0:07:19.69,0:07:23.28,Default,,0,0,0,,What are you doing, Robin?!\NI told you to stop!
+Dialogue: 0,0:07:23.40,0:07:24.74,Default,,0,0,0,,I have to do something...
+Dialogue: 0,0:07:25.36,0:07:27.61,Default,,0,0,0,,I can't bear being stuck here...
+Dialogue: 0,0:07:29.16,0:07:30.41,Default,,0,0,0,,...completely useless!
+Dialogue: 0,0:07:36.58,0:07:38.25,Default,,0,0,0,,Run up the side road!
+Dialogue: 0,0:07:39.38,0:07:40.88,Default,,0,0,0,,A Puny Human?!
+Dialogue: 0,0:07:42.96,0:07:44.88,Default,,0,0,0,,Dorry the Blue Ogre.
+Dialogue: 0,0:07:45.01,0:07:45.84,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:07:46.38,0:07:48.05,Default,,0,0,0,,Brogy the Red Ogre.
+Dialogue: 0,0:07:49.72,0:07:52.93,Default,,0,0,0,,I charge you to hold dominion\Nover this nation.
+Dialogue: 0,0:07:54.64,0:07:57.10,Default,,0,0,0,,You will be the kings of this realm.
+Dialogue: 0,0:07:57.44,0:07:59.23,Default,,0,0,0,,What?!
+Dialogue: 0,0:07:59.81,0:08:03.07,Default,,0,0,0,,You strange Puny Human!
+Dialogue: 0,0:08:06.03,0:08:09.16,Default,,0,0,0,,So you're one of the Knights of God!
+Dialogue: 0,0:08:11.70,0:08:15.95,Default,,0,0,0,,The masterminds behind the chaos in Elbaph!
+Dialogue: 0,0:08:16.08,0:08:17.25,Default,,0,0,0,,Boss!
+Dialogue: 0,0:08:17.37,0:08:18.42,Default,,0,0,0,,Brogy!
+Dialogue: 0,0:08:18.54,0:08:20.71,Default,,0,0,0,,Dorry! Guys!
+Dialogue: 0,0:08:20.75,0:08:22.63,Default,,0,0,0,,Hurry to Collun and the others!
+Dialogue: 0,0:08:22.75,0:08:24.55,Default,,0,0,0,,Be careful!
+Dialogue: 0,0:08:24.67,0:08:26.01,Default,,0,0,0,,Leave it to us!
+Dialogue: 0,0:08:28.97,0:08:31.01,Default,,0,0,0,,We'll get our children back!
+Dialogue: 0,0:08:31.76,0:08:33.93,Default,,0,0,0,,How many of you are here?!
+Dialogue: 0,0:08:34.06,0:08:36.52,Default,,0,0,0,,Heed me, Brogy.
+Dialogue: 0,0:08:37.18,0:08:40.06,Default,,0,0,0,,Go before Beardhill Jarul,
+Dialogue: 0,0:08:41.90,0:08:44.52,Default,,0,0,0,,sever his head,
+Dialogue: 0,0:08:45.78,0:08:47.86,Default,,0,0,0,,hold it aloft...
+Dialogue: 0,0:08:54.20,0:08:57.37,Default,,0,0,0,,...and proclaim to the people...
+Dialogue: 0,0:08:59.33,0:09:02.50,Default,,0,0,0,,..."We are the kings of Elbaph."
+Dialogue: 0,0:09:03.63,0:09:05.55,Default,,0,0,0,,No way!
+Dialogue: 0,0:09:05.59,0:09:08.34,Default,,0,0,0,,It's our country!
+Dialogue: 0,0:09:08.38,0:09:12.14,Default,,0,0,0,,Don't tell us what to do!
+Dialogue: 0,0:09:47.13,0:09:50.30,Default,,0,0,0,,I do not ask you to conduct this deed\Nas you are now.
+Dialogue: 0,0:10:20.08,0:10:22.58,Default,,0,0,0,,I shall grant you the power of god.
+Dialogue: 0,0:10:36.51,0:10:38.43,Default,,0,0,0,,The Boss's arm!
+Dialogue: 0,0:10:39.06,0:10:41.10,Default,,0,0,0,,Boss!
+Dialogue: 0,0:10:47.94,0:10:50.32,Default,,0,0,0,,Under my dominion,
+Dialogue: 0,0:10:50.90,0:10:54.49,Default,,0,0,0,,in exchange for a portion of your lifespan,
+Dialogue: 0,0:10:55.91,0:11:01.04,Default,,0,0,0,,I shall grant you an immortal body\Nand extraordinary strength.
+Dialogue: 0,0:11:06.04,0:11:09.84,Default,,0,0,0,,You little...!
+Dialogue: 0,0:11:12.92,0:11:16.72,Default,,0,0,0,,You are bound no longer\Nby common sense and reason.
+Dialogue: 0,0:11:18.05,0:11:22.31,Default,,0,0,0,,Demons are the only proper form\Nfor life to take.
+Dialogue: 0,0:11:27.65,0:11:30.23,Default,,0,0,0,,Aar Qwarl!
+Dialogue: 0,0:11:38.03,0:11:39.91,Default,,0,0,0,,What the hell is this?!
+Dialogue: 0,0:11:40.03,0:11:41.95,Default,,0,0,0,,Did she say demons?
+Dialogue: 0,0:11:41.99,0:11:43.41,Default,,0,0,0,,What is she up to?!
+Dialogue: 0,0:12:00.51,0:12:02.76,Default,,0,0,0,,W-What's going on?!
+Dialogue: 0,0:12:02.81,0:12:05.56,Default,,0,0,0,,I-I'm sinking!
+Dialogue: 0,0:12:06.23,0:12:07.89,Default,,0,0,0,,Boss!
+Dialogue: 0,0:12:21.78,0:12:24.37,Default,,0,0,0,,Domi Reversi.
+Dialogue: 0,0:12:49.44,0:12:50.85,Default,,0,0,0,,Boss!
+Dialogue: 0,0:13:00.32,0:13:05.54,Default,,0,0,0,,W-Wait!
+Dialogue: 0,0:13:18.55,0:13:19.17,Default,,0,0,0,,Bo...
+Dialogue: 0,0:13:21.68,0:13:23.14,Default,,0,0,0,,...ss?!
+Dialogue: 0,0:14:02.47,0:14:03.97,Default,,0,0,0,,H... H...
+Dialogue: 0,0:14:04.01,0:14:06.51,Default,,0,0,0,,He's huge!
+Dialogue: 0,0:14:06.64,0:14:08.60,Default,,0,0,0,,H-Hey, look!
+Dialogue: 0,0:14:08.64,0:14:11.27,Default,,0,0,0,,His severed arm is just floating there!
+Dialogue: 0,0:14:11.39,0:14:11.93,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:14:12.06,0:14:14.06,Default,,0,0,0,,His face looks terrifying, too.
+Dialogue: 0,0:14:14.10,0:14:17.02,Default,,0,0,0,,Don't tell me he really turned into a demon!
+Dialogue: 0,0:14:17.77,0:14:20.74,Default,,0,0,0,,Get out of my way, you maggots.
+Dialogue: 0,0:14:22.86,0:14:24.57,Default,,0,0,0,,Boss Brogy!
+Dialogue: 0,0:14:24.61,0:14:27.28,Default,,0,0,0,,You've never raised a hand\Nagainst your own men!
+Dialogue: 0,0:14:27.33,0:14:29.20,Default,,0,0,0,,What happened to your warrior's honor?!
+Dialogue: 0,0:14:45.76,0:14:47.97,Default,,0,0,0,,I feel like I can do anything!
+Dialogue: 0,0:14:48.01,0:14:51.10,Default,,0,0,0,,What an absolute rush!
+Dialogue: 0,0:14:53.77,0:14:55.81,Default,,0,0,0,,Brogy!
+Dialogue: 0,0:15:00.19,0:15:03.44,Default,,0,0,0,,You, too, shall return to your demon form.
+Dialogue: 0,0:15:03.57,0:15:05.03,Default,,0,0,0,,Cut the crap!
+Dialogue: 0,0:15:07.16,0:15:09.03,Default,,0,0,0,,Aar Qwarl.
+Dialogue: 0,0:15:11.99,0:15:14.83,Default,,0,0,0,,She got Boss Dorry, too!
+Dialogue: 0,0:15:15.67,0:15:16.83,Default,,0,0,0,,Dorry-{\i1}san{\i0}!
+Dialogue: 0,0:15:20.04,0:15:22.51,Default,,0,0,0,,We're taking Jarul's head!
+Dialogue: 0,0:15:22.55,0:15:25.26,Default,,0,0,0,,Follow me, guys!
+Dialogue: 0,0:15:25.76,0:15:27.51,Default,,0,0,0,,Wait a minute, Boss!
+Dialogue: 0,0:15:27.55,0:15:29.93,Default,,0,0,0,,Come back to your senses!
+Dialogue: 0,0:15:30.35,0:15:33.27,Default,,0,0,0,,If you do that, there's no turning back!
+Dialogue: 0,0:15:33.31,0:15:35.60,Default,,0,0,0,,What about rescuing the kids?!
+Dialogue: 0,0:15:44.11,0:15:47.49,Default,,0,0,0,,Damn! You guys, too?!
+Dialogue: 0,0:15:53.20,0:15:55.25,Default,,0,0,0,,Whoa-whoa-whoa...
+Dialogue: 0,0:15:55.37,0:15:58.25,Default,,0,0,0,,Was it because they were standing\Nbetween the two of them?!
+Dialogue: 0,0:15:58.37,0:16:00.33,Default,,0,0,0,,No way! It can't be...
+Dialogue: 0,0:16:00.46,0:16:01.84,Default,,0,0,0,,Get away from them!
+Dialogue: 0,0:16:18.73,0:16:20.56,Default,,0,0,0,,Not bad...
+Dialogue: 0,0:16:22.27,0:16:23.27,Default,,0,0,0,,So this is...
+Dialogue: 0,0:16:27.78,0:16:29.99,Default,,0,0,0,,...the power of Elbaph.
+Dialogue: 0,0:16:31.53,0:16:33.37,Default,,0,0,0,,I will not let it be destroyed.
+Dialogue: 0,0:16:33.74,0:16:35.58,Default,,0,0,0,,It is a realm I intend to rule.
+Dialogue: 0,0:16:35.62,0:16:37.12,Default,,0,0,0,,{\i1}However,{\i0}
+Dialogue: 0,0:16:37.66,0:16:43.00,Default,,0,0,0,,let us observe precisely how much use\Nthey may afford us.
+Dialogue: 0,0:16:51.30,0:16:53.97,Default,,0,0,0,,Bosses Dorry-Brogy are acting strange.
+Dialogue: 0,0:16:54.01,0:16:55.81,Default,,0,0,0,,Evacuate everyone!
+Dialogue: 0,0:16:55.93,0:16:57.35,Default,,0,0,0,,Got it!
+Dialogue: 0,0:16:59.14,0:17:01.81,Default,,0,0,0,,Everyone, run! Get as far away as you can!
+Dialogue: 0,0:17:01.85,0:17:03.36,Default,,0,0,0,,Hurry up!
+Dialogue: 0,0:17:04.27,0:17:05.36,Default,,0,0,0,,You heard him, right?
+Dialogue: 0,0:17:05.40,0:17:07.53,Default,,0,0,0,,You must run too, Chief Jarul!
+Dialogue: 0,0:17:09.90,0:17:11.28,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:17:13.78,0:17:18.91,Default,,0,0,0,,Never tell a warrior to run!
+Dialogue: 0,0:17:20.75,0:17:22.88,Default,,0,0,0,,Kill them...
+Dialogue: 0,0:17:23.46,0:17:28.30,Default,,0,0,0,,Stop running, you maggots...
+Dialogue: 0,0:17:28.42,0:17:30.59,Default,,0,0,0,,Wait, Bosses!
+Dialogue: 0,0:17:30.63,0:17:33.51,Default,,0,0,0,,Chief Jarul\Nis the oldest warrior in the world!
+Dialogue: 0,0:17:33.55,0:17:35.43,Default,,0,0,0,,And a legendary hero!
+Dialogue: 0,0:17:35.47,0:17:38.56,Default,,0,0,0,,He's someone\Nwho we've admired all our lives!
+Dialogue: 0,0:17:38.68,0:17:41.10,Default,,0,0,0,,That's right, Kashii!
+Dialogue: 0,0:17:41.23,0:17:42.14,Default,,0,0,0,,Then...
+Dialogue: 0,0:17:42.27,0:17:46.73,Default,,0,0,0,,The warrior we once admired\Nis nothing more than a senile husk now.
+Dialogue: 0,0:17:46.77,0:17:49.53,Default,,0,0,0,,That's why we'll put him out of his misery!
+Dialogue: 0,0:17:49.57,0:17:50.61,Default,,0,0,0,,And...
+Dialogue: 0,0:17:50.74,0:17:55.16,Default,,0,0,0,,...we'll become the kings of Elbaph!
+Dialogue: 0,0:17:55.20,0:17:57.49,Default,,0,0,0,,The god of Elbaph is obsolete now!
+Dialogue: 0,0:17:57.54,0:18:00.45,Default,,0,0,0,,Bring back our era of war!
+Dialogue: 0,0:18:00.50,0:18:04.17,Default,,0,0,0,,We'll build an age ruled by the mighty!
+Dialogue: 0,0:18:11.76,0:18:12.88,Default,,0,0,0,,Aren't there even more of them now?!
+Dialogue: 0,0:18:13.01,0:18:16.47,Default,,0,0,0,,Things are getting completely out of hand.
+Dialogue: 0,0:18:43.21,0:18:44.92,Default,,0,0,0,,You've got to be kidding...
+Dialogue: 0,0:18:45.96,0:18:47.21,Default,,0,0,0,,Look...
+Dialogue: 0,0:18:48.50,0:18:50.42,Default,,0,0,0,,Look at you...
+Dialogue: 0,0:18:51.42,0:18:54.13,Default,,0,0,0,,Where is the last shred of your pride?!
+Dialogue: 0,0:18:57.97,0:18:59.31,Default,,0,0,0,,What are you...
+Dialogue: 0,0:18:59.81,0:19:02.06,Default,,0,0,0,,What are you doing...
+Dialogue: 0,0:19:02.52,0:19:05.85,Default,,0,0,0,,...to your homeland?!
+Dialogue: 0,0:19:09.90,0:19:11.82,Default,,0,0,0,,Wake up!
+Dialogue: 0,0:19:12.28,0:19:14.49,Default,,0,0,0,,Master Dorry!
+Dialogue: 0,0:19:14.99,0:19:17.91,Default,,0,0,0,,Master Brogy!
+Dialogue: 0,0:19:29.29,0:19:30.46,Default,,0,0,0,,{\i1}Great One.{\i0}
+Dialogue: 0,0:19:31.00,0:19:32.51,Default,,0,0,0,,How far...
+Dialogue: 0,0:19:32.84,0:19:34.34,Default,,0,0,0,,...are we going with this game?
+Dialogue: 0,0:19:40.68,0:19:43.47,Default,,0,0,0,,{\i1}The board is practically all our color now.{\i0}
+Dialogue: 0,0:19:45.06,0:19:49.90,Default,,0,0,0,,{\i1}If we leave them to suffer their nightmares\Nin malice, they may very well destroy themselves.{\i0}
+Dialogue: 0,0:19:52.53,0:19:54.44,Default,,0,0,0,,We'll continue until it breaks.
+Dialogue: 0,0:19:58.95,0:20:01.53,Default,,0,0,0,,{\i1}Until what breaks?{\i0}
+Dialogue: 0,0:20:09.04,0:20:11.63,Default,,0,0,0,,The heart of Elbaph.
+Dialogue: 0,0:20:14.96,0:20:16.26,Default,,0,0,0,,{\i1}If...{\i0}
+Dialogue: 0,0:20:17.17,0:20:20.14,Default,,0,0,0,,...Harald hadn't screwed up back then...
+Dialogue: 0,0:20:41.45,0:20:44.91,Default,,0,0,0,,we would have ruled this realm long ago.
+Dialogue: 0,0:21:03.47,0:21:07.14,Default,,0,0,0,,{\i1}Here I am straining both my eyes{\i0}
+Dialogue: 0,0:21:08.89,0:21:12.65,Default,,0,0,0,,{\i1}And checking where I am standing right now{\i0}
+Dialogue: 0,0:21:14.11,0:21:18.65,Default,,0,0,0,,{\i1}With my brain consumed\NBy all the delusion and despair{\i0}
+Dialogue: 0,0:21:18.69,0:21:21.95,Default,,0,0,0,,{\i1}I'm always bound to be a little off somehow{\i0}
+Dialogue: 0,0:21:22.57,0:21:26.37,Default,,0,0,0,,{\i1}The things that come up vividly{\i0}
+Dialogue: 0,0:21:27.75,0:21:31.42,Default,,0,0,0,,{\i1}Are always the cruel memories{\i0}
+Dialogue: 0,0:21:33.13,0:21:37.55,Default,,0,0,0,,{\i1}I gather up the scraps\NOf the simple boredom of my life{\i0}
+Dialogue: 0,0:21:37.59,0:21:41.13,Default,,0,0,0,,{\i1}I might turn into somebody else but me{\i0}
+Dialogue: 0,0:21:42.72,0:21:45.80,Default,,0,0,0,,{\i1}I wonder which future\NWould fit someone like me now{\i0}
+Dialogue: 0,0:21:45.85,0:21:49.73,Default,,0,0,0,,{\i1}From here on\NNo matter how hard I try to strain my eyes{\i0}
+Dialogue: 0,0:21:49.77,0:21:52.19,Default,,0,0,0,,{\i1}I'll still see nothing anyhow{\i0}
+Dialogue: 0,0:21:52.23,0:21:55.65,Default,,0,0,0,,{\i1}I'm riding the headwind{\i0}
+Dialogue: 0,0:21:55.69,0:21:58.53,Default,,0,0,0,,{\i1}I pour it into the tear of destiny{\i0}
+Dialogue: 0,0:21:58.57,0:22:02.99,Default,,0,0,0,,{\i1}As I split all the false fantasies apart{\i0}
+Dialogue: 0,0:22:03.03,0:22:06.53,Default,,0,0,0,,{\i1}And everyone's{\i0}
+Dialogue: 0,0:22:06.58,0:22:11.08,Default,,0,0,0,,{\i1}Piling up their own life-or-death reality\NAll the time just like that{\i0}
+Dialogue: 0,0:22:11.12,0:22:13.67,Default,,0,0,0,,{\i1}Then tomorrow comes way too loud{\i0}
+Dialogue: 0,0:22:13.71,0:22:18.21,Default,,0,0,0,,{\i1}Leaving no time even just to pray{\i0}
+Dialogue: 0,0:22:18.25,0:22:23.05,Default,,0,0,0,,{\i1}And that future we see{\i0}
+Dialogue: 0,0:22:23.09,0:22:27.22,Default,,0,0,0,,{\i1}It all belongs to me{\i0}
+Dialogue: 0,0:22:36.81,0:22:38.40,Default,,0,0,0,,The next batch is ready!
+Dialogue: 0,0:22:39.53,0:22:41.15,Default,,0,0,0,,I've been waiting forever...
+Dialogue: 0,0:22:41.28,0:22:44.24,Default,,0,0,0,,Wait, you rotten swordsman!\NGerd-{\i1}chan{\i0} goes first!
+Dialogue: 0,0:22:44.36,0:22:47.24,Default,,0,0,0,,Don't sweat the small stuff.\NYou'll lose your hair.
+Dialogue: 0,0:22:47.37,0:22:48.49,Default,,0,0,0,,What did you say?!
+Dialogue: 0,0:22:48.62,0:22:51.37,Default,,0,0,0,,Hey! Bring it to me already!
+Dialogue: 0,0:22:51.41,0:22:53.16,Default,,0,0,0,,I can't move!
+Dialogue: 0,0:22:53.29,0:22:55.54,Default,,0,0,0,,Man, you're such a pain.
+Dialogue: 0,0:23:03.59,0:23:04.59,Default,,0,0,0,,Huh?
+
