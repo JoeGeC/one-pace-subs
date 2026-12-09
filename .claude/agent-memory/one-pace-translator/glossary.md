@@ -6217,3 +6217,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Great Erik, Svarr Edition | 大艾立克號……斯瓦爾版 | 1174 |
 | TDs (Gunko's music) | 音貝唱片 | 1174 |
 | 1175 preview title: Elbaph in Flames! Jinbe's Shoulder Throw Explodes! | 「燃燒的艾爾巴夫！吉貝爾的過肩摔炸裂！」 | 1174 |
+| Groggysaurus | 酒醉龍 | COINED, 1175 |
+| Armée De L'air Assault (Zoro+Sanji, split) | 空軍……／……強襲！ | COINED, 1175 |
+| Sea Cloud Shoulder Throw (Jinbe, split) | 海雲……／……過肩摔！ | 1175 |
+| Sea Cloud line (fire hoses) | 海雲管線 | COINED, 1175 |
+| Broccoli Moss (Sanji→Zoro) | 花椰菜綠藻頭 | 1175 |
+| Forest Sector 2 | 森林第2區 | COINED, 1175 |
+| 1176 preview title: The Threat of the Arrow-Arrow Fruit - Gunko vs. the Straw Hats | 「箭箭果實的威脅──軍子對決草帽一夥」 | 1175 |
