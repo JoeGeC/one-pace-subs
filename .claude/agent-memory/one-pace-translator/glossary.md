@@ -6197,3 +6197,14 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Midterm Ex-Slam (Kiba attack, split) | 期中……／……考砸！ | COINED pun, 1172 |
 | weak-end / weekend pun | 末日 / 週末 | 1172 |
 | 1173 preview title: A Nightmarish Game - The Dark Plot of the Knights of God | 「惡夢般的遊戲──神之騎士團的黑暗陰謀」 | 1172 |
+| Thorn-Thorn Fruit / Thorn-Man (Sommers card) | 荊棘果實 / 荊棘人 | COINED, 1173; resolver gave 還原果實 (mismatch) |
+| Transponder Pill Bug (Elbaf-only) | 電話鼠婦 | COINED, 1173 |
+| Ronja (schoolchild) | 羅妮雅 | COINED, 1173 (NOT_FOUND) |
+| Elbaph Fire Brigade | 艾爾巴夫消防隊 | 1173 |
+| Branch Route 8 | 第8支道 | COINED, 1173 |
+| Aspatch Rock Salt | 阿斯帕奇岩鹽 | COINED, 1173 |
+| Gum-Gum Arm Balloon (split) | 橡膠橡膠……／……手臂氣球！ | 1173 |
+| Snow Mosshead / Twirlybrows | 雪綠藻頭 / 捲眉毛 | 1173 (綠藻頭 as in Egghead Shaved) |
+| great-great-granddaughter | 玄孫女 | 1173 |
+| sad berserker (Loki to Hajrudin) | 可悲的狂戰士 | 1173 |
+| 1174 preview title: Save the Children! The Elbaph Warriors Rise Up | 「拯救孩子們！艾爾巴夫的戰士們挺身而出」 | 1173 |

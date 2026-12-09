@@ -1,0 +1,326 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.67,0:00:14.96,BottomCenter,,0000,0000,0000,,{\i1}Run, until we reach{\i0}
+Dialogue: 0,0:00:15.04,0:00:19.29,BottomCenter,,0000,0000,0000,,{\i1}Until we reach you{\i0}
+Dialogue: 0,0:00:24.42,0:00:27.58,BottomCenter,,0000,0000,0000,,{\i1}The clear blue open sea{\i0}
+Dialogue: 0,0:00:28.13,0:00:30.92,BottomCenter,,0000,0000,0000,,{\i1}A sliver of a miracle{\i0}
+Dialogue: 0,0:00:31.71,0:00:37.21,BottomCenter,,0000,0000,0000,,{\i1}We've encountered more{\i0}\N{\i1}Than we could ever imagine{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.38,BottomCenter,,0000,0000,0000,,{\i1}With every step we take on this journey{\i0}
+Dialogue: 0,0:00:40.46,0:00:44.21,BottomCenter,,0000,0000,0000,,{\i1}The goal is still out of sight{\i0}
+Dialogue: 0,0:00:44.29,0:00:47.75,BottomCenter,,0000,0000,0000,,{\i1}But we can overcome anything{\i0}
+Dialogue: 0,0:00:47.83,0:00:51.17,BottomCenter,,0000,0000,0000,,{\i1}Just to see your smile{\i0}
+Dialogue: 0,0:00:51.25,0:00:55.38,BottomCenter,,0000,0000,0000,,{\i1}If we wavered, we couldn't shine{\i0}
+Dialogue: 0,0:00:55.46,0:00:58.96,BottomCenter,,0000,0000,0000,,{\i1}We even strove to conquer our weaknesses{\i0}
+Dialogue: 0,0:00:59.04,0:01:04.54,BottomCenter,,0000,0000,0000,,{\i1}We, who were truly devoted{\i0}
+Dialogue: 0,0:01:04.63,0:01:08.50,BottomCenter,,0000,0000,0000,,{\i1}Have always been the same{\i0}
+Dialogue: 0,0:01:08.58,0:01:09.63,BottomCenter,,0000,0000,0000,,{\i1}Run{\i0}
+Dialogue: 0,0:01:09.71,0:01:16.71,BottomCenter,,0000,0000,0000,,{\i1}Until we reach{\i0}\N{\i1}Until we reach you, hey{\i0}
+Dialogue: 0,0:01:17.21,0:01:23.83,BottomCenter,,0000,0000,0000,,{\i1}Less than legendary?{\i0}\N{\i1}No problem! It's all good!{\i0}
+Dialogue: 0,0:01:23.92,0:01:30.29,BottomCenter,,0000,0000,0000,,{\i1}Until the day we can laugh{\i0}\N{\i1}Follow the shining map{\i0}
+Dialogue: 0,0:01:30.38,0:01:36.50,BottomCenter,,0000,0000,0000,,{\i1}So, no more hesitation, fighter{\i0}\N{\i1}It's gonna be alright{\i0}
+Dialogue: 0,0:01:45.46,0:01:47.08,BottomCenter,,0000,0000,0000,,The children...!
+Dialogue: 0,0:01:48.21,0:01:50.63,BottomCenter,,0000,0000,0000,,Where are you going?!
+Dialogue: 0,0:01:50.71,0:01:52.79,BottomCenter,,0000,0000,0000,,Come back here!
+Dialogue: 0,0:01:59.38,0:02:00.67,BottomCenter,,0000,0000,0000,,What is it?
+Dialogue: 0,0:02:01.08,0:02:02.21,BottomCenter,,0000,0000,0000,,I...
+Dialogue: 0,0:02:02.67,0:02:06.96,BottomCenter,,0000,0000,0000,,I think I recognize those monsters...
+Dialogue: 0,0:02:08.33,0:02:09.67,BottomCenter,,0000,0000,0000,,Those are all...
+Dialogue: 0,0:02:16.33,0:02:20.75,BottomCenter,,0000,0000,0000,,...the "scary things"\Nthe children imagined in their minds.
+Dialogue: 0,0:02:30.04,0:02:31.08,BottomCenter,,0000,0000,0000,,This is...
+Dialogue: 0,0:02:33.25,0:02:34.71,BottomCenter,,0000,0000,0000,,...the world...
+Dialogue: 0,0:02:34.79,0:02:37.33,BottomCenter,,0000,0000,0000,,...that the children fear most!
+Dialogue: 0,0:02:53.92,0:03:00.50,BottomCenter,,0000,0000,0000,,{\i1}"A Nightmarish Game -{\i0}\N{\i1}The Dark Plot of the Knights of God"{\i0}
+Dialogue: 0,0:03:02.33,0:03:06.17,BottomCenter,,0000,0000,0000,,Things that the children fear...
+Dialogue: 0,0:03:06.25,0:03:08.46,BottomCenter,,0000,0000,0000,,How did they come to life?
+Dialogue: 0,0:03:08.54,0:03:10.58,BottomCenter,,0000,0000,0000,,I have no idea...
+Dialogue: 0,0:03:23.33,0:03:25.08,BottomCenter,,0000,0000,0000,,It's dangerous out here!
+Dialogue: 0,0:03:25.17,0:03:27.42,BottomCenter,,0000,0000,0000,,Yeah, get the children inside!
+Dialogue: 0,0:03:37.00,0:03:39.83,BottomCenter,,0000,0000,0000,,Hey, stop! Where are you going?!
+Dialogue: 0,0:03:40.58,0:03:44.25,BottomCenter,,0000,0000,0000,,I'm gonna go stop those kids!\NTake care of things here!
+Dialogue: 0,0:03:44.33,0:03:45.33,BottomCenter,,0000,0000,0000,,Got it!
+Dialogue: 0,0:03:45.42,0:03:46.50,BottomCenter,,0000,0000,0000,,Saul!
+Dialogue: 0,0:03:47.38,0:03:49.17,BottomCenter,,0000,0000,0000,,We're coming with you!
+Dialogue: 0,0:03:49.58,0:03:50.75,BottomCenter,,0000,0000,0000,,Okay!
+Dialogue: 0,0:04:10.88,0:04:13.29,BottomCenter,,0000,0000,0000,,Stop, you all!
+Dialogue: 0,0:04:13.38,0:04:15.46,BottomCenter,,0000,0000,0000,,Ylva! Mag!
+Dialogue: 0,0:04:15.54,0:04:16.54,BottomCenter,,0000,0000,0000,,Ronja!
+Dialogue: 0,0:04:17.00,0:04:19.13,BottomCenter,,0000,0000,0000,,Where do you think you're going?!
+Dialogue: 0,0:04:20.33,0:04:23.13,BottomCenter,,0000,0000,0000,,They're really sleepwalking...
+Dialogue: 0,0:04:23.21,0:04:25.25,BottomCenter,,0000,0000,0000,,There is a disorder like that,
+Dialogue: 0,0:04:25.33,0:04:27.75,BottomCenter,,0000,0000,0000,,but I've never heard of it\Nhappening to a whole group like this.
+Dialogue: 0,0:04:33.71,0:04:34.83,BottomCenter,,0000,0000,0000,,{\i1}What's that?{\i0}
+Dialogue: 0,0:04:34.92,0:04:36.79,BottomCenter,,0000,0000,0000,,{\i1}A white cloth?{\i0}
+Dialogue: 0,0:04:44.92,0:04:46.13,BottomCenter,,0000,0000,0000,,Wait!
+Dialogue: 0,0:04:47.46,0:04:49.54,BottomCenter,,0000,0000,0000,,Okay, let's go back!
+Dialogue: 0,0:04:50.00,0:04:51.38,BottomCenter,,0000,0000,0000,,Be careful, Saul!
+Dialogue: 0,0:04:51.46,0:04:54.96,BottomCenter,,0000,0000,0000,,That wounded teacher told you\Nnot to touch the children.
+Dialogue: 0,0:04:55.04,0:04:57.00,BottomCenter,,0000,0000,0000,,Yeah, he was all bloody!
+Dialogue: 0,0:04:58.04,0:05:00.29,BottomCenter,,0000,0000,0000,,I know he did but...
+Dialogue: 0,0:05:00.38,0:05:02.50,BottomCenter,,0000,0000,0000,,...I don't see anything wrong with them.
+Dialogue: 0,0:05:03.04,0:05:05.71,BottomCenter,,0000,0000,0000,,And it's dangerous\Nto let them keep walking like this.
+Dialogue: 0,0:05:07.29,0:05:08.29,BottomCenter,,0000,0000,0000,,Kids...
+Dialogue: 0,0:05:20.08,0:05:21.42,BottomCenter,,0000,0000,0000,,Ow, that hurt!
+Dialogue: 0,0:05:24.71,0:05:26.21,BottomCenter,,0000,0000,0000,,No!
+Dialogue: 0,0:05:28.04,0:05:28.96,BottomCenter,,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:05:29.04,0:05:30.29,BottomCenter,,0000,0000,0000,,Thanks...
+Dialogue: 0,0:05:31.63,0:05:32.58,BottomCenter,,0000,0000,0000,,Saul!
+Dialogue: 0,0:05:32.67,0:05:33.96,BottomCenter,,0000,0000,0000,,What happened?!
+Dialogue: 0,0:05:35.42,0:05:37.50,BottomCenter,,0000,0000,0000,,Something stabbed me!
+Dialogue: 0,0:05:37.58,0:05:39.17,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:05:45.71,0:05:47.50,BottomCenter,,0000,0000,0000,,Is this everyone?
+Dialogue: 0,0:05:47.58,0:05:48.67,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:05:48.75,0:05:50.46,BottomCenter,,0000,0000,0000,,Call the Bosses!
+Dialogue: 0,0:05:50.54,0:05:51.54,BottomCenter,,0000,0000,0000,,Okay!
+Dialogue: 0,0:05:52.50,0:05:54.54,BottomCenter,,0000,0000,0000,,{\i1}This is the Walrus School!{\i0}
+Dialogue: 0,0:05:54.63,0:05:58.00,BottomCenter,,0000,0000,0000,,{\i1}Can you hear me?!{\i0}\N{\i1}This is the Walrus School!{\i0}
+Dialogue: 0,0:05:58.08,0:06:00.17,BottomCenter,,0000,0000,0000,,{\i1}This is the Walrus School!{\i0}
+Dialogue: 0,0:06:00.25,0:06:01.13,BottomCenter,,0000,0000,0000,,What is it?
+Dialogue: 0,0:06:01.21,0:06:02.58,BottomCenter,,0000,0000,0000,,A Transponder Snail?
+Dialogue: 0,0:06:02.67,0:06:05.71,BottomCenter,,0000,0000,0000,,No, this is a Transponder Pill Bug.
+Dialogue: 0,0:06:05.79,0:06:09.21,BottomCenter,,0000,0000,0000,,You can only use them in Elbaph...
+Dialogue: 0,0:06:09.29,0:06:11.42,BottomCenter,,0000,0000,0000,,Is that Ange?
+Dialogue: 0,0:06:11.50,0:06:13.83,BottomCenter,,0000,0000,0000,,{\i1}We have an unknown emergency!{\i0}
+Dialogue: 0,0:06:13.92,0:06:15.08,BottomCenter,,0000,0000,0000,,{\i1}All the children...{\i0}
+Dialogue: 0,0:06:15.17,0:06:17.42,BottomCenter,,0000,0000,0000,,...suddenly fell asleep!
+Dialogue: 0,0:06:17.50,0:06:19.88,BottomCenter,,0000,0000,0000,,And nine of them started...
+Dialogue: 0,0:06:19.96,0:06:22.54,BottomCenter,,0000,0000,0000,,{\i1}...walking off somewhere!{\i0}
+Dialogue: 0,0:06:22.63,0:06:24.92,BottomCenter,,0000,0000,0000,,{\i1}It's unclear what's happening and why!{\i0}
+Dialogue: 0,0:06:25.00,0:06:26.46,BottomCenter,,0000,0000,0000,,The children?!
+Dialogue: 0,0:06:26.54,0:06:28.79,BottomCenter,,0000,0000,0000,,My kid goes to that school!
+Dialogue: 0,0:06:28.88,0:06:31.25,BottomCenter,,0000,0000,0000,,Sleepwalking?
+Dialogue: 0,0:06:31.33,0:06:32.88,BottomCenter,,0000,0000,0000,,What's going on?
+Dialogue: 0,0:06:32.96,0:06:36.71,BottomCenter,,0000,0000,0000,,{\i1}On top of that, strange monsters{\i0}\N{\i1}are pouring out of the forest!{\i0}
+Dialogue: 0,0:06:36.79,0:06:37.88,BottomCenter,,0000,0000,0000,,Monsters?!
+Dialogue: 0,0:06:37.96,0:06:39.88,BottomCenter,,0000,0000,0000,,This makes no sense!
+Dialogue: 0,0:06:39.96,0:06:42.08,BottomCenter,,0000,0000,0000,,Are the children okay?!
+Dialogue: 0,0:06:42.17,0:06:45.21,BottomCenter,,0000,0000,0000,,What are Principal Kiba\Nand the other teachers doing?!
+Dialogue: 0,0:06:45.29,0:06:49.21,BottomCenter,,0000,0000,0000,,{\i1}Right now, the children{\i0}\N{\i1}are heading toward Branch Route 8,{\i0}
+Dialogue: 0,0:06:49.29,0:06:52.63,BottomCenter,,0000,0000,0000,,{\i1}and Mr. Saul is trying to stop them!{\i0}
+Dialogue: 0,0:06:52.71,0:06:56.75,BottomCenter,,0000,0000,0000,,Isn't that the school we visited earlier?
+Dialogue: 0,0:06:56.83,0:06:58.04,BottomCenter,,0000,0000,0000,,There is a fire too, right?!
+Dialogue: 0,0:06:58.63,0:07:00.96,BottomCenter,,0000,0000,0000,,Suddenly, all hell broke loose.
+Dialogue: 0,0:07:01.04,0:07:02.71,BottomCenter,,0000,0000,0000,,Did she say Branch 8?!
+Dialogue: 0,0:07:03.38,0:07:04.25,BottomCenter,,0000,0000,0000,,Route 8?
+Dialogue: 0,0:07:04.33,0:07:05.92,BottomCenter,,0000,0000,0000,,Branch 8?!
+Dialogue: 0,0:07:06.00,0:07:09.88,BottomCenter,,0000,0000,0000,,That's where the fire is!\NAre they gonna be okay?!
+Dialogue: 0,0:07:11.42,0:07:13.92,BottomCenter,,0000,0000,0000,,That's not good!
+Dialogue: 0,0:07:14.00,0:07:18.08,BottomCenter,,0000,0000,0000,,My great-great-granddaughter Ylva\Nis at that school!
+Dialogue: 0,0:07:18.17,0:07:20.38,BottomCenter,,0000,0000,0000,,What'z a great-great-granddaughter?
+Dialogue: 0,0:07:20.46,0:07:22.54,BottomCenter,,0000,0000,0000,,You guys are too drunk!
+Dialogue: 0,0:07:22.63,0:07:26.83,BottomCenter,,0000,0000,0000,,C'mooon, getcha act together!\NWe're in an emergencee...
+Dialogue: 0,0:07:26.92,0:07:28.08,BottomCenter,,0000,0000,0000,,You, too!
+Dialogue: 0,0:07:31.83,0:07:32.83,BottomCenter,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:07:34.13,0:07:36.67,BottomCenter,,0000,0000,0000,,Oh, they're as quick as always!
+Dialogue: 0,0:07:36.75,0:07:37.75,BottomCenter,,0000,0000,0000,,What's that?
+Dialogue: 0,0:07:38.17,0:07:40.08,BottomCenter,,0000,0000,0000,,The Elbaph Fire Brigade!
+Dialogue: 0,0:07:40.17,0:07:42.46,BottomCenter,,0000,0000,0000,,They're brave and fearless!
+Dialogue: 0,0:07:42.54,0:07:45.29,BottomCenter,,0000,0000,0000,,Now that they're here,\Nwe're in good hands!
+Dialogue: 0,0:07:47.38,0:07:51.17,BottomCenter,,0000,0000,0000,,Elbaph Fire Brigade, move out!
+Dialogue: 0,0:07:53.29,0:07:55.17,BottomCenter,,0000,0000,0000,,Go, Fire Brigade!
+Dialogue: 0,0:07:55.25,0:07:57.29,BottomCenter,,0000,0000,0000,,We're counting on you!
+Dialogue: 0,0:07:57.96,0:08:00.21,BottomCenter,,0000,0000,0000,,Arriving on scene shortly!
+Dialogue: 0,0:08:00.29,0:08:01.67,BottomCenter,,0000,0000,0000,,Ready the hoses!
+Dialogue: 0,0:08:01.75,0:08:03.13,BottomCenter,,0000,0000,0000,,Good to go!
+Dialogue: 0,0:08:12.63,0:08:13.96,BottomCenter,,0000,0000,0000,,What's that?!
+Dialogue: 0,0:08:25.21,0:08:26.21,BottomCenter,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:08:39.38,0:08:41.42,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:08:41.50,0:08:42.67,BottomCenter,,0000,0000,0000,,It's massive!
+Dialogue: 0,0:08:42.75,0:08:44.38,BottomCenter,,0000,0000,0000,,What on earth is that?!
+Dialogue: 0,0:08:45.13,0:08:46.21,BottomCenter,,0000,0000,0000,,It...
+Dialogue: 0,0:08:46.29,0:08:47.38,BottomCenter,,0000,0000,0000,,It...
+Dialogue: 0,0:08:47.46,0:08:50.50,BottomCenter,,0000,0000,0000,,It's a monster!
+Dialogue: 0,0:08:55.29,0:08:59.50,BottomCenter,,0000,0000,0000,,Did you see how shocked those Giants were\Nwhen they got stabbed by the thorns?!
+Dialogue: 0,0:08:59.58,0:09:02.21,BottomCenter,,0000,0000,0000,,"Every love has its thorns."
+Dialogue: 0,0:09:02.29,0:09:04.25,BottomCenter,,0000,0000,0000,,That's how it is, right?!
+Dialogue: 0,0:09:04.71,0:09:05.71,BottomCenter,,0000,0000,0000,,I don't know.
+Dialogue: 0,0:09:07.25,0:09:09.54,BottomCenter,,0000,0000,0000,,You're a sad woman, Gunko!
+Dialogue: 0,0:09:09.63,0:09:14.33,BottomCenter,,0000,0000,0000,,Love is a passion that embraces\Neven the thorns you see as you draw close!
+Dialogue: 0,0:09:17.96,0:09:21.71,BottomCenter,,0000,0000,0000,,This is a great game\Nwhen parents and children play together!
+Dialogue: 0,0:09:22.00,0:09:25.17,BottomCenter,,0000,0000,0000,,Parents embrace their children\Nalong with the thorns.
+Dialogue: 0,0:09:26.13,0:09:30.13,BottomCenter,,0000,0000,0000,,Children watch their parents die,\Nwhich is the last thing they want to see,
+Dialogue: 0,0:09:30.21,0:09:32.21,BottomCenter,,0000,0000,0000,,as they scream and weep!
+Dialogue: 0,0:09:33.63,0:09:36.67,BottomCenter,,0000,0000,0000,,There is something deeply moving\Nabout murder!
+Dialogue: 0,0:09:36.75,0:09:39.04,TopCenter,,0000,0000,0000,,SAINT SOMMERS, THORN-THORN FRUIT,\NTHORN-MAN
+Dialogue: 0,0:09:39.13,0:09:41.54,BottomCenter,,0000,0000,0000,,Dying for love!
+Dialogue: 0,0:09:41.63,0:09:43.67,BottomCenter,,0000,0000,0000,,Can't wait, huh?!
+Dialogue: 0,0:09:46.21,0:09:47.42,BottomCenter,,0000,0000,0000,,Right?
+Dialogue: 0,0:09:54.17,0:09:56.25,BottomCenter,,0000,0000,0000,,She's not interested at all!
+Dialogue: 0,0:09:56.33,0:09:59.54,BottomCenter,,0000,0000,0000,,You zero-compassion woman!
+Dialogue: 0,0:09:59.63,0:10:03.63,BottomCenter,,0000,0000,0000,,Gunko, which route did you choose?
+Dialogue: 0,0:10:03.71,0:10:07.50,BottomCenter,,0000,0000,0000,,There is a thick branch\Nrunning through the center of the island.
+Dialogue: 0,0:10:07.58,0:10:13.08,BottomCenter,,0000,0000,0000,,I'm going to let those kids walk there until\Nthey reach the Sea Clouds by the village.
+Dialogue: 0,0:10:13.17,0:10:16.04,BottomCenter,,0000,0000,0000,,The center is where all eyes will be,\Nso that's good.
+Dialogue: 0,0:10:16.13,0:10:19.46,BottomCenter,,0000,0000,0000,,That'll highlight the fact that\Nthere is literally nothing they can do.
+Dialogue: 0,0:10:19.54,0:10:22.13,BottomCenter,,0000,0000,0000,,Let's hit them with a boom!
+Dialogue: 0,0:10:23.29,0:10:25.38,BottomCenter,,0000,0000,0000,,Sommers, it needs more salt.
+Dialogue: 0,0:10:25.46,0:10:26.79,BottomCenter,,0000,0000,0000,,Salt?
+Dialogue: 0,0:10:43.25,0:10:47.25,BottomCenter,,0000,0000,0000,,Aspatch Rock Salt!\NYou really are a foodie!
+Dialogue: 0,0:10:48.75,0:10:50.33,BottomCenter,,0000,0000,0000,,You can wake up now.
+Dialogue: 0,0:10:52.96,0:10:55.71,BottomCenter,,0000,0000,0000,,Oh, you plucked it right out of my dream.
+Dialogue: 0,0:10:57.88,0:11:01.00,BottomCenter,,0000,0000,0000,,What about the MMA you pulled out of\Nthose brats' dreams?
+Dialogue: 0,0:11:01.08,0:11:03.33,BottomCenter,,0000,0000,0000,,Of course,\NI'll have them run alongside the kids.
+Dialogue: 0,0:11:03.42,0:11:05.25,BottomCenter,,0000,0000,0000,,And then a ship after that...
+Dialogue: 0,0:11:05.33,0:11:08.21,BottomCenter,,0000,0000,0000,,Hey, this salt goes perfectly\Nwith this dish!
+Dialogue: 0,0:11:08.29,0:11:09.46,BottomCenter,,0000,0000,0000,,Give me some.
+Dialogue: 0,0:11:09.54,0:11:14.58,BottomCenter,,0000,0000,0000,,But how can we set out to the sea?\NWe're so high up.
+Dialogue: 0,0:11:14.67,0:11:18.17,BottomCenter,,0000,0000,0000,,We'll take a Giant ship\Nthat is docked at the village...
+Dialogue: 0,0:11:18.25,0:11:22.17,BottomCenter,,0000,0000,0000,,But apparently, we need to draw a rainbow\Nwith a tool called a Painter.
+Dialogue: 0,0:11:22.25,0:11:23.88,BottomCenter,,0000,0000,0000,,What?! A rainbow?!
+Dialogue: 0,0:11:23.96,0:11:27.58,BottomCenter,,0000,0000,0000,,Yeah, we'll ride a rainbow\Nback to the Holy Land.
+Dialogue: 0,0:11:29.25,0:11:31.08,BottomCenter,,0000,0000,0000,,They've got quite a unique culture...
+Dialogue: 0,0:11:31.17,0:11:32.54,BottomCenter,,0000,0000,0000,,It's delicious!
+Dialogue: 0,0:11:48.46,0:11:51.79,BottomCenter,,0000,0000,0000,,Then we'll win the game! It's too easy!
+Dialogue: 0,0:11:51.88,0:11:55.63,BottomCenter,,0000,0000,0000,,I'm stuffed...\NIs this all really zero calories?
+Dialogue: 0,0:11:55.71,0:11:57.46,BottomCenter,,0000,0000,0000,,Yeah, since it's from a dream.
+Dialogue: 0,0:11:58.21,0:11:59.58,BottomCenter,,0000,0000,0000,,You get zero energy too, though.
+Dialogue: 0,0:12:00.63,0:12:02.92,BottomCenter,,0000,0000,0000,,Sommers, don't worry.
+Dialogue: 0,0:12:04.67,0:12:06.50,BottomCenter,,0000,0000,0000,,There will be trouble!
+Dialogue: 0,0:12:06.58,0:12:10.63,BottomCenter,,0000,0000,0000,,I saw a pirate ship\Nmoored on the Sea Clouds by the village.
+Dialogue: 0,0:12:11.00,0:12:14.88,BottomCenter,,0000,0000,0000,,An Emperor, Straw Hat,\Nand his crew are here!
+Dialogue: 0,0:12:14.96,0:12:16.79,BottomCenter,,0000,0000,0000,,Straw Hat?
+Dialogue: 0,0:12:17.46,0:12:18.75,BottomCenter,,0000,0000,0000,,Besides...
+Dialogue: 0,0:12:19.13,0:12:20.13,BottomCenter,,0000,0000,0000,,look.
+Dialogue: 0,0:12:20.42,0:12:22.83,BottomCenter,,0000,0000,0000,,The unexpected is happening already.
+Dialogue: 0,0:12:32.00,0:12:33.50,BottomCenter,,0000,0000,0000,,Whoa-whoa...
+Dialogue: 0,0:12:33.83,0:12:37.25,BottomCenter,,0000,0000,0000,,Are those brats\Nwalking right toward the fire?!
+Dialogue: 0,0:12:37.33,0:12:39.04,BottomCenter,,0000,0000,0000,,Oh no!
+Dialogue: 0,0:12:39.13,0:12:41.83,BottomCenter,,0000,0000,0000,,They're all gonna get roasted alive.
+Dialogue: 0,0:12:41.92,0:12:43.13,BottomCenter,,0000,0000,0000,,That's fine.
+Dialogue: 0,0:12:43.21,0:12:45.54,BottomCenter,,0000,0000,0000,,If they die,\NI'll have the next group walk.
+Dialogue: 0,0:12:47.79,0:12:49.46,BottomCenter,,0000,0000,0000,,You're right!
+Dialogue: 0,0:12:49.54,0:12:52.88,BottomCenter,,0000,0000,0000,,We've still got plenty of kids left.
+Dialogue: 0,0:12:55.38,0:12:57.83,BottomCenter,,0000,0000,0000,,Saul! You need medical attention!
+Dialogue: 0,0:12:57.92,0:12:59.96,BottomCenter,,0000,0000,0000,,I don't have time for that...
+Dialogue: 0,0:13:02.33,0:13:04.79,BottomCenter,,0000,0000,0000,,I've got to stop the kids...
+Dialogue: 0,0:13:56.54,0:13:58.67,BottomCenter,,0000,0000,0000,,Loki, you...!
+Dialogue: 0,0:13:58.75,0:14:02.04,BottomCenter,,0000,0000,0000,,Try and stop me, Hajrudin!
+Dialogue: 0,0:14:08.08,0:14:10.25,BottomCenter,,0000,0000,0000,,There's no way you can stop me...
+Dialogue: 0,0:14:10.75,0:14:15.50,BottomCenter,,0000,0000,0000,,You guys can't even lift Ragnir.
+Dialogue: 0,0:14:17.08,0:14:21.21,BottomCenter,,0000,0000,0000,,Hey, Luffy! Who's this humongous Giant?!
+Dialogue: 0,0:14:21.29,0:14:22.67,BottomCenter,,0000,0000,0000,,His name is Loki!
+Dialogue: 0,0:14:23.04,0:14:25.96,BottomCenter,,0000,0000,0000,,He's badly hurt, so we tried to help...
+Dialogue: 0,0:14:26.96,0:14:28.96,BottomCenter,,0000,0000,0000,,The lightning strike earlier...
+Dialogue: 0,0:14:29.04,0:14:31.50,BottomCenter,,0000,0000,0000,,I hope there were no victims\Nin the Sun World because of it.
+Dialogue: 0,0:14:31.92,0:14:33.58,BottomCenter,,0000,0000,0000,,Oh, there will be!
+Dialogue: 0,0:14:33.67,0:14:36.04,BottomCenter,,0000,0000,0000,,Lightning will spark a fire,
+Dialogue: 0,0:14:36.13,0:14:39.00,BottomCenter,,0000,0000,0000,,and the fire will spread\Nall across Elbaph!
+Dialogue: 0,0:14:39.63,0:14:41.00,BottomCenter,,0000,0000,0000,,Choose...!
+Dialogue: 0,0:14:41.08,0:14:43.92,BottomCenter,,0000,0000,0000,,Uncuff me and let me go, or...
+Dialogue: 0,0:14:48.75,0:14:51.54,BottomCenter,,0000,0000,0000,,...or you all die together!
+Dialogue: 0,0:14:51.92,0:14:57.38,BottomCenter,,0000,0000,0000,,I'll keep killing the weak\Nin the Sun World!
+Dialogue: 0,0:14:59.21,0:15:01.79,BottomCenter,,0000,0000,0000,,If you don't answer...
+Dialogue: 0,0:15:05.63,0:15:07.46,BottomCenter,,0000,0000,0000,,Wait! All right!
+Dialogue: 0,0:15:09.08,0:15:10.58,BottomCenter,,0000,0000,0000,,Don't fall for it, Hajrudin!
+Dialogue: 0,0:15:11.92,0:15:13.33,BottomCenter,,0000,0000,0000,,Roronoa Zoro!
+Dialogue: 0,0:15:15.29,0:15:18.29,BottomCenter,,0000,0000,0000,,I've got no choice!\NIf he can move, I'll stop him!
+Dialogue: 0,0:15:18.38,0:15:20.08,BottomCenter,,0000,0000,0000,,That was the deal!
+Dialogue: 0,0:15:20.17,0:15:21.83,BottomCenter,,0000,0000,0000,,Wait, Straw Hat!
+Dialogue: 0,0:15:21.92,0:15:24.21,BottomCenter,,0000,0000,0000,,You'll get electrocuted\Nif you get too close!
+Dialogue: 0,0:15:25.08,0:15:26.54,BottomCenter,,0000,0000,0000,,Okay...
+Dialogue: 0,0:15:27.29,0:15:29.29,BottomCenter,,0000,0000,0000,,So that's your answer!
+Dialogue: 0,0:15:31.38,0:15:33.29,BottomCenter,,0000,0000,0000,,Stop it, Loki!
+Dialogue: 0,0:15:33.38,0:15:37.29,BottomCenter,,0000,0000,0000,,If it hits someone in the Sun World,\Nthere's no going back!
+Dialogue: 0,0:15:48.17,0:15:50.25,BottomCenter,,0000,0000,0000,,Luffy! Go easy on him!
+Dialogue: 0,0:15:50.33,0:15:52.17,BottomCenter,,0000,0000,0000,,Otherwise, you'll hurt him even more!
+Dialogue: 0,0:15:54.38,0:15:56.50,BottomCenter,,0000,0000,0000,,Gum-Gum...
+Dialogue: 0,0:16:09.50,0:16:11.92,BottomCenter,,0000,0000,0000,,Damn, I've lost this one.
+Dialogue: 0,0:16:12.00,0:16:14.04,BottomCenter,,0000,0000,0000,,...Arm Balloon!
+Dialogue: 0,0:16:18.21,0:16:19.25,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:16:56.63,0:16:59.79,BottomCenter,,0000,0000,0000,,It was true that he was dying.
+Dialogue: 0,0:16:59.88,0:17:04.67,BottomCenter,,0000,0000,0000,,He squeezed out every last bit of his\Nstrength and took a gamble, sink or swim.
+Dialogue: 0,0:17:04.75,0:17:07.17,BottomCenter,,0000,0000,0000,,If he'd managed to fool us,
+Dialogue: 0,0:17:07.25,0:17:10.88,BottomCenter,,0000,0000,0000,,he was probably gonna get out of here\Nand collapse somewhere.
+Dialogue: 0,0:17:11.67,0:17:15.25,BottomCenter,,0000,0000,0000,,I can't believe he did that\Nwhile bleeding this much...
+Dialogue: 0,0:17:15.63,0:17:17.92,BottomCenter,,0000,0000,0000,,He really is a monster.
+Dialogue: 0,0:17:18.00,0:17:21.71,BottomCenter,,0000,0000,0000,,Whether to treat him or leave him to die\Nis up to us, but...
+Dialogue: 0,0:17:21.79,0:17:24.13,BottomCenter,,0000,0000,0000,,I needed to talk to Loki,
+Dialogue: 0,0:17:24.21,0:17:26.04,BottomCenter,,0000,0000,0000,,but I couldn't bring it up!
+Dialogue: 0,0:17:26.13,0:17:27.38,BottomCenter,,0000,0000,0000,,He was covered in blood!
+Dialogue: 0,0:17:27.46,0:17:31.96,BottomCenter,,0000,0000,0000,,Come to think of it, the fact that\NLoki was almost killed by someone...
+Dialogue: 0,0:17:32.04,0:17:35.29,BottomCenter,,0000,0000,0000,,...is its own mystery,\Nunrelated to his own crimes.
+Dialogue: 0,0:17:35.88,0:17:38.67,BottomCenter,,0000,0000,0000,,{\i1}And I think I might know{\i0}\N{\i1}who is responsible...{\i0}
+Dialogue: 0,0:17:38.75,0:17:40.58,BottomCenter,,0000,0000,0000,,Hajrudin, please!
+Dialogue: 0,0:17:41.71,0:17:44.29,BottomCenter,,0000,0000,0000,,Can we save him for now?!
+Dialogue: 0,0:17:46.42,0:17:48.33,BottomCenter,,0000,0000,0000,,No matter what kind of guy he might be,
+Dialogue: 0,0:17:48.42,0:17:50.46,BottomCenter,,0000,0000,0000,,I don't wanna just leave him to die!
+Dialogue: 0,0:17:59.50,0:18:02.13,BottomCenter,,0000,0000,0000,,What are we gonna hunt? A wolf?
+Dialogue: 0,0:18:02.21,0:18:07.71,BottomCenter,,0000,0000,0000,,If we want to satisfy Loki's appetite,\Nwe're going to need much bigger prey.
+Dialogue: 0,0:18:07.79,0:18:10.46,BottomCenter,,0000,0000,0000,,Yeah, look at the size of him.
+Dialogue: 0,0:18:11.00,0:18:14.00,BottomCenter,,0000,0000,0000,,Let's hunt something quick and head back,\NTwirlybrows.
+Dialogue: 0,0:18:14.54,0:18:17.42,BottomCenter,,0000,0000,0000,,Yeah, just don't drag us down,\NSnow Mosshead.
+Dialogue: 0,0:18:18.54,0:18:19.50,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:18:19.58,0:18:22.63,BottomCenter,,0000,0000,0000,,I can hunt you first\Nif that's what you want!
+Dialogue: 0,0:18:22.71,0:18:23.67,BottomCenter,,0000,0000,0000,,Go ahead and try.
+Dialogue: 0,0:18:23.75,0:18:27.67,BottomCenter,,0000,0000,0000,,Can you stop fighting on my shoulders?
+Dialogue: 0,0:18:42.42,0:18:44.67,BottomCenter,,0000,0000,0000,,How is it? Will he recover?
+Dialogue: 0,0:18:44.75,0:18:49.08,BottomCenter,,0000,0000,0000,,It'll probably take a few months\Nfor him to fully recover.
+Dialogue: 0,0:18:50.96,0:18:55.42,BottomCenter,,0000,0000,0000,,If we really want him to get better,\Nhe shouldn't be resting in a place like this...
+Dialogue: 0,0:18:56.79,0:19:01.96,BottomCenter,,0000,0000,0000,,If we take him back to the village,\Neveryone will call for his execution.
+Dialogue: 0,0:19:02.04,0:19:03.54,BottomCenter,,0000,0000,0000,,He'll probably be killed.
+Dialogue: 0,0:19:03.63,0:19:05.67,BottomCenter,,0000,0000,0000,,People hate him that much?
+Dialogue: 0,0:19:05.75,0:19:08.54,BottomCenter,,0000,0000,0000,,Yes, because\Nhe's a hopeless piece of trash.
+Dialogue: 0,0:19:08.63,0:19:12.33,BottomCenter,,0000,0000,0000,,If it weren't for your request,\Nwe probably would've...
+Dialogue: 0,0:19:14.67,0:19:16.96,BottomCenter,,0000,0000,0000,,So these horns turned out to be real.
+Dialogue: 0,0:19:17.04,0:19:19.54,BottomCenter,,0000,0000,0000,,Those are a vestige of\Nhis Ancient Giant bloodline.
+Dialogue: 0,0:19:20.25,0:19:22.63,BottomCenter,,0000,0000,0000,,Just like his father, Harald...
+Dialogue: 0,0:19:30.83,0:19:32.08,BottomCenter,,0000,0000,0000,,Hajrudin.
+Dialogue: 0,0:19:32.58,0:19:33.58,BottomCenter,,0000,0000,0000,,Loki.
+Dialogue: 0,0:19:36.08,0:19:41.00,BottomCenter,,0000,0000,0000,,You are both my precious sons.
+Dialogue: 0,0:19:41.08,0:19:46.38,BottomCenter,,0000,0000,0000,,After I'm gone, I want the two of you\Nto work together and support Elbaph.
+Dialogue: 0,0:20:00.04,0:20:04.25,BottomCenter,,0000,0000,0000,,I don't want this weak shrimp\Nfor a brother!
+Dialogue: 0,0:20:04.71,0:20:09.17,BottomCenter,,0000,0000,0000,,You're a bastard!\NYou're not my father's legitimate child!
+Dialogue: 0,0:20:09.83,0:20:11.46,BottomCenter,,0000,0000,0000,,Hajrudin!
+Dialogue: 0,0:20:11.54,0:20:14.79,BottomCenter,,0000,0000,0000,,Your mother's blood is tainted!
+Dialogue: 0,0:20:41.88,0:20:43.29,BottomCenter,,0000,0000,0000,,No-{\i1}gozaru{\i0}!
+Dialogue: 0,0:20:43.38,0:20:46.42,BottomCenter,,0000,0000,0000,,Don't act on impulse, Hajrudin!\NI know how you feel, but...!
+Dialogue: 0,0:20:46.50,0:20:50.46,BottomCenter,,0000,0000,0000,,I have never, not even for a moment,\Nforgiven this scumbag!
+Dialogue: 0,0:20:50.54,0:20:54.33,BottomCenter,,0000,0000,0000,,He insulted my mother and\Nkilled my father!
+Dialogue: 0,0:20:59.88,0:21:03.83,BottomCenter,,0000,0000,0000,,Go on, do it, you sad berserker...
+Dialogue: 0,0:21:05.79,0:21:09.88,BottomCenter,,0000,0000,0000,,If you have time enough\Nto indulge in your petty dramas,
+Dialogue: 0,0:21:09.96,0:21:11.75,BottomCenter,,0000,0000,0000,,why not look at the bigger picture?
+Dialogue: 0,0:21:12.50,0:21:14.50,BottomCenter,,0000,0000,0000,,Don't tell me...
+Dialogue: 0,0:21:15.17,0:21:20.04,BottomCenter,,0000,0000,0000,,...even you think\NI killed our father on purpose...
+Dialogue: 0,0:21:21.50,0:21:24.08,BottomCenter,,0000,0000,0000,,Do you?
+Dialogue: 0,0:21:34.17,0:21:37.83,BottomCenter,,0000,0000,0000,,{\i1}Here I am straining both my eyes{\i0}
+Dialogue: 0,0:21:39.58,0:21:43.33,BottomCenter,,0000,0000,0000,,{\i1}And checking where I am standing right now{\i0}
+Dialogue: 0,0:21:44.79,0:21:49.33,BottomCenter,,0000,0000,0000,,{\i1}With my brain consumed{\i0}\N{\i1}By all the delusion and despair{\i0}
+Dialogue: 0,0:21:49.42,0:21:52.67,BottomCenter,,0000,0000,0000,,{\i1}I'm always bound to be{\i0}\N{\i1}a little off somehow{\i0}
+Dialogue: 0,0:21:53.25,0:21:57.08,BottomCenter,,0000,0000,0000,,{\i1}The things that come up vividly{\i0}
+Dialogue: 0,0:21:58.46,0:22:02.13,BottomCenter,,0000,0000,0000,,{\i1}Are always the cruel memories{\i0}
+Dialogue: 0,0:22:03.83,0:22:08.21,BottomCenter,,0000,0000,0000,,{\i1}I gather up the scraps{\i0}\N{\i1}Of the simple boredom of my life{\i0}
+Dialogue: 0,0:22:08.29,0:22:11.83,BottomCenter,,0000,0000,0000,,{\i1}I might turn into somebody else but me{\i0}
+Dialogue: 0,0:22:13.42,0:22:16.50,BottomCenter,,0000,0000,0000,,{\i1}I wonder which future{\i0}\N{\i1}Would fit someone like me now{\i0}
+Dialogue: 0,0:22:16.58,0:22:20.42,BottomCenter,,0000,0000,0000,,{\i1}From here on{\i0}\N{\i1}No matter how hard I try to strain my eyes{\i0}
+Dialogue: 0,0:22:20.50,0:22:22.88,BottomCenter,,0000,0000,0000,,{\i1}I'll still see nothing anyhow{\i0}
+Dialogue: 0,0:22:22.96,0:22:26.33,BottomCenter,,0000,0000,0000,,{\i1}I'm riding the headwind{\i0}
+Dialogue: 0,0:22:26.42,0:22:29.21,BottomCenter,,0000,0000,0000,,{\i1}I pour it into the tear of destiny{\i0}
+Dialogue: 0,0:22:29.29,0:22:33.67,BottomCenter,,0000,0000,0000,,{\i1}As I split all the false fantasies apart{\i0}
+Dialogue: 0,0:22:33.75,0:22:37.21,BottomCenter,,0000,0000,0000,,{\i1}And everyone's{\i0}
+Dialogue: 0,0:22:37.29,0:22:41.79,BottomCenter,,0000,0000,0000,,{\i1}Piling up their own life-or-death reality{\i0}\N{\i1}All the time just like that{\i0}
+Dialogue: 0,0:22:41.88,0:22:44.33,BottomCenter,,0000,0000,0000,,{\i1}Then tomorrow comes way too loud{\i0}
+Dialogue: 0,0:22:44.42,0:22:48.88,BottomCenter,,0000,0000,0000,,{\i1}Leaving no time even just to pray{\i0}
+Dialogue: 0,0:22:48.96,0:22:53.75,BottomCenter,,0000,0000,0000,,{\i1}And that future we see{\i0}
+Dialogue: 0,0:22:53.83,0:22:57.92,BottomCenter,,0000,0000,0000,,{\i1}It all belongs to me{\i0}
+Dialogue: 0,0:23:04.71,0:23:07.83,BottomCenter,,0000,0000,0000,,{\i1}The monsters{\i0}\N{\i1}finally attack the Giants' village!{\i0}
+Dialogue: 0,0:23:08.42,0:23:12.08,BottomCenter,,0000,0000,0000,,{\i1}Nami and the others watch the scene{\i0}\N{\i1}unfold in utter shock!{\i0}
+Dialogue: 0,0:23:12.88,0:23:16.08,BottomCenter,,0000,0000,0000,,{\i1}And the marching children{\i0}\N{\i1}get closer and closer to the flames!{\i0}
+Dialogue: 0,0:23:16.58,0:23:19.92,BottomCenter,,0000,0000,0000,,{\i1}How will the Giants{\i0}\N{\i1}confront this situation?!{\i0}
+Dialogue: 0,0:23:20.00,0:23:21.46,BottomCenter,,0000,0000,0000,,On the next episode of ONE PIECE!
+Dialogue: 0,0:23:21.54,0:23:25.38,BottomCenter,,0000,0000,0000,,"Save the Children!\NThe Elbaph Warriors Rise Up"
+Dialogue: 0,0:23:25.46,0:23:30.63,BottomCenter,,0000,0000,0000,,I'm gonna be King of the Pirates!
+
