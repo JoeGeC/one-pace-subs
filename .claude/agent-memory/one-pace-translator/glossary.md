@@ -6232,3 +6232,9 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Knight of God (individual) | 神之騎士 | 1176 |
 | Gavotte Bond en Avant (Brook) — standard | 加沃特舞步·前躍 | 1176: use this (shipped form), not the older 嘉禾舞·前方跳躍 rows |
 | 1177 preview title: A Despicable Hostage Game - Sommers's Brazen Demands | 「卑劣的人質遊戲──索馬斯的厚顏要求」 | 1176 |
+| Johanna (schoolchild) | 約翰娜 | COINED, 1177 |
+| Bjorn (schoolchild) | 比約恩 | COINED, 1177 |
+| Craftsmen Village, Southeast / Huntsmen Village, Northwest | 東南 工匠村 / 西北 獵人村 | COINED, 1177 |
+| zombie woman (Gunko) | 殭屍女 | 1177 |
+| MMA / mystical creatures | 幻獸 | COINED, 1177 |
+| 1178 preview title: Protect History and the Future - Robin and Gaban Go on the Attack | 「守護歷史與未來──羅賓與賈巴展開攻勢」 | 1177 |

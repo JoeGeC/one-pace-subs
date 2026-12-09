@@ -1,0 +1,390 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+PlayResX: 640
+WrapStyle: 0
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.68,0:00:14.97,On Top,,0,0,0,,{\i1}kakero todoku made{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,On Top,,0,0,0,,{\i1}kiseki no kakera{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,On Top,,0,0,0,,{\i1}kawaranai yo{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,On Top,,0,0,0,,{\i1}kakero{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i0}
+Dialogue: 0,0:08:49.74,0:08:53.70,On Top,,0,0,0,,CRAFTSMEN VILLAGE, SOUTHEAST
+Dialogue: 0,0:08:56.16,0:08:58.50,On Top,,0,0,0,,HUNTSMEN VILLAGE, NORTHWEST
+Dialogue: 0,0:21:34.13,0:21:37.80,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,On Top,,0,0,0,,{\i1}ore no mon da yo{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.97,Default,,0,0,0,,{\i1}Run, until we reach{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default,,0,0,0,,{\i1}Until we reach you{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default,,0,0,0,,{\i1}The clear blue open sea{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default,,0,0,0,,{\i1}A sliver of a miracle{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default,,0,0,0,,{\i1}We've encountered more\NThan we could ever imagine{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default,,0,0,0,,{\i1}With every step we take on this journey{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default,,0,0,0,,{\i1}The goal is still out of sight{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default,,0,0,0,,{\i1}But we can overcome anything{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default,,0,0,0,,{\i1}Just to see your smile{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default,,0,0,0,,{\i1}If we wavered, we couldn't shine{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default,,0,0,0,,{\i1}We even strove to conquer our weaknesses{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default,,0,0,0,,{\i1}We, who were truly devoted{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default,,0,0,0,,{\i1}Have always been the same{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default,,0,0,0,,{\i1}Run{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default,,0,0,0,,{\i1}Until we reach\NUntil we reach you, hey{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default,,0,0,0,,{\i1}Less than legendary?\NNo problem! It's all good!{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default,,0,0,0,,{\i1}Until the day we can laugh\NFollow the shining map{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default,,0,0,0,,{\i1}So, no more hesitation, fighter\NIt's gonna be alright{\i0}
+Dialogue: 0,0:01:43.56,0:01:49.53,Default,,0,0,0,,{\i1}"A Despicable Hostage Game -\NSommers's Brazen Demands"{\i0}
+Dialogue: 0,0:02:06.38,0:02:09.09,Default,,0,0,0,,Great! The fire has been put out!
+Dialogue: 0,0:02:09.13,0:02:11.55,Default,,0,0,0,,Wait for me, kids!
+Dialogue: 0,0:02:16.97,0:02:17.89,Default,,0,0,0,,Saul!
+Dialogue: 0,0:02:26.31,0:02:29.90,Default,,0,0,0,,Just when it was getting good...
+Dialogue: 0,0:02:33.40,0:02:34.28,Default,,0,0,0,,Sau...
+Dialogue: 0,0:02:34.82,0:02:37.62,Default,,0,0,0,,Hide, Robin, Chopper.
+Dialogue: 0,0:02:37.66,0:02:40.79,Default,,0,0,0,,I've seen him before. He is...
+Dialogue: 0,0:02:41.37,0:02:43.08,Default,,0,0,0,,...a Knight of God!
+Dialogue: 0,0:02:46.38,0:02:49.46,Default,,0,0,0,,They're immortal. We can't beat them!
+Dialogue: 0,0:02:49.50,0:02:53.34,Default,,0,0,0,,Stay hidden and wait for a chance\Nto save the kids.
+Dialogue: 0,0:02:55.34,0:02:58.51,Default,,0,0,0,,This is a big surprise!
+Dialogue: 0,0:03:02.39,0:03:02.97,Default,,0,0,0,,Now...
+Dialogue: 0,0:03:05.27,0:03:08.44,Default,,0,0,0,,...why are you here?
+Dialogue: 0,0:03:19.66,0:03:20.87,Default,,0,0,0,,Man!
+Dialogue: 0,0:03:23.37,0:03:28.04,Default,,0,0,0,,That means there were two survivors\Nfrom Ohara.
+Dialogue: 0,0:03:28.54,0:03:31.38,Default,,0,0,0,,The Navy sure is sloppy.
+Dialogue: 0,0:03:32.00,0:03:32.96,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:03:36.68,0:03:39.14,Default,,0,0,0,,Be a little gentler! Gee!
+Dialogue: 0,0:03:39.26,0:03:41.43,Default,,0,0,0,,Oh, Gunko!
+Dialogue: 0,0:03:42.72,0:03:45.56,Default,,0,0,0,,So you captured some Straw Hats.
+Dialogue: 0,0:03:47.06,0:03:49.02,Default,,0,0,0,,Now this is interesting.
+Dialogue: 0,0:03:49.44,0:03:53.02,Default,,0,0,0,,Killingham, should we take them with us?\NWhat do you think?
+Dialogue: 0,0:03:53.15,0:03:55.32,Default,,0,0,0,,{\i1}Don't be a fool, Sommers.{\i0}
+Dialogue: 0,0:03:55.36,0:03:59.57,Default,,0,0,0,,Do you guys want to make\NStraw Hat Luffy angry?
+Dialogue: 0,0:03:59.61,0:04:02.95,Default,,0,0,0,,{\i1}We should just complete our mission\Nand go home.{\i0}
+Dialogue: 0,0:04:05.29,0:04:08.54,Default,,0,0,0,,Saul has been beaten bloody!\NAnd Collun has been kidnapped!
+Dialogue: 0,0:04:08.58,0:04:12.04,Default,,0,0,0,,What the hell, Jinbe?!\NHow could this happen with you around?!
+Dialogue: 0,0:04:12.09,0:04:13.96,Default,,0,0,0,,Do something already!
+Dialogue: 0,0:04:14.09,0:04:18.13,Default,,0,0,0,,You're being too loud. I'm thinking.
+Dialogue: 0,0:04:19.47,0:04:24.43,Default,,0,0,0,,Anyway, what kind of power is this?
+Dialogue: 0,0:04:24.97,0:04:29.64,Default,,0,0,0,,That woman's scary.\NI thought I was gonna die!
+Dialogue: 0,0:04:30.65,0:04:32.69,Default,,0,0,0,,But she is...
+Dialogue: 0,0:04:34.77,0:04:35.48,Default,,0,0,0,,What?
+Dialogue: 0,0:04:35.98,0:04:39.24,Default,,0,0,0,,No, that's impossible.
+Dialogue: 0,0:04:42.12,0:04:45.20,Default,,0,0,0,,She's here! The zombie woman!
+Dialogue: 0,0:04:47.75,0:04:49.50,Default,,0,0,0,,L-Lady...
+Dialogue: 0,0:04:49.54,0:04:50.71,Default,,0,0,0,,You...
+Dialogue: 0,0:04:54.75,0:04:55.75,Default,,0,0,0,,Brook!
+Dialogue: 0,0:04:58.26,0:04:59.59,Default,,0,0,0,,Hey, you.
+Dialogue: 0,0:05:00.68,0:05:04.01,Default,,0,0,0,,Write songs for me for the rest of your life.
+Dialogue: 0,0:05:05.01,0:05:06.97,Default,,0,0,0,,Be my slave.
+Dialogue: 0,0:05:07.10,0:05:08.18,Default,,0,0,0,,What?!
+Dialogue: 0,0:05:08.31,0:05:12.90,Default,,0,0,0,,Don't tell me she knows\NBrook's Soul King music?!
+Dialogue: 0,0:05:13.02,0:05:16.44,Default,,0,0,0,,A-A Celestial Dragon is a Soul King fan?!
+Dialogue: 0,0:05:16.57,0:05:20.20,Default,,0,0,0,,Well, you have quite a troublesome fan.
+Dialogue: 0,0:05:20.32,0:05:23.24,Default,,0,0,0,,Hey, Gunko. Stop it.
+Dialogue: 0,0:05:23.28,0:05:27.41,Default,,0,0,0,,I don't want the trouble of\Nhaving to fight an Emperor either.
+Dialogue: 0,0:05:28.37,0:05:30.25,Default,,0,0,0,,Let's just do our job.
+Dialogue: 0,0:05:36.88,0:05:39.97,Default,,0,0,0,,I see. So you like Soul King...
+Dialogue: 0,0:05:41.63,0:05:44.18,Default,,0,0,0,,I'm truly sorry, lady.
+Dialogue: 0,0:05:45.80,0:05:47.39,Default,,0,0,0,,I...
+Dialogue: 0,0:05:47.72,0:05:54.27,Default,,0,0,0,,...have been granted a second life\Nby Captain Straw Hat Luffy, and from that day...
+Dialogue: 0,0:05:54.69,0:05:57.65,Default,,0,0,0,,I have offered my allegiance to him alone.
+Dialogue: 0,0:06:10.16,0:06:12.62,Default,,0,0,0,,What if I said I'd kill you if you refuse?
+Dialogue: 0,0:06:14.71,0:06:16.38,Default,,0,0,0,,Then I'll die.
+Dialogue: 0,0:06:17.00,0:06:19.75,Default,,0,0,0,,It's better than living without\Nhonor or loyalty.
+Dialogue: 0,0:06:20.84,0:06:22.22,Default,,0,0,0,,Hey, Brook!
+Dialogue: 0,0:06:52.83,0:06:53.87,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:06:54.00,0:06:55.12,Default,,0,0,0,,Brook!
+Dialogue: 0,0:07:01.42,0:07:03.42,Default,,0,0,0,,You ready, Killingham?
+Dialogue: 0,0:07:03.55,0:07:05.59,Default,,0,0,0,,{\i1}Yeah, go ahead.{\i0}
+Dialogue: 0,0:07:12.81,0:07:14.81,Default,,0,0,0,,{\i1}Can you hear me, Elbaph?{\i0}
+Dialogue: 0,0:07:15.31,0:07:17.73,Default,,0,0,0,,{\i1}Listen, Elbaph warriors!{\i0}
+Dialogue: 0,0:07:29.20,0:07:30.37,Default,,0,0,0,,Who is this?
+Dialogue: 0,0:07:30.49,0:07:32.16,Default,,0,0,0,,What is this about?
+Dialogue: 0,0:07:32.91,0:07:36.37,Default,,0,0,0,,{\i1}Right now, you Elbaph warriors...{\i0}
+Dialogue: 0,0:07:36.41,0:07:41.42,Default,,0,0,0,,{\i1}...must all be busy dealing with\Nthe unusual events unfolding around you.{\i0}
+Dialogue: 0,0:07:42.80,0:07:45.09,Default,,0,0,0,,{\i1}That's all our...{\i0}
+Dialogue: 0,0:07:45.13,0:07:46.55,Default,,0,0,0,,...handiwork.
+Dialogue: 0,0:08:08.49,0:08:10.45,Default,,0,0,0,,Bosses!
+Dialogue: 0,0:08:11.07,0:08:12.20,Default,,0,0,0,,What's wrong?!
+Dialogue: 0,0:08:12.33,0:08:13.49,Default,,0,0,0,,Bosses!
+Dialogue: 0,0:08:13.54,0:08:16.12,Default,,0,0,0,,Someone's broadcasting across Elbaph!
+Dialogue: 0,0:08:17.37,0:08:18.96,Default,,0,0,0,,What happened to Ange?!
+Dialogue: 0,0:08:21.79,0:08:22.79,Default,,0,0,0,,{\i1}Are you listening?{\i0}
+Dialogue: 0,0:08:23.80,0:08:28.51,Default,,0,0,0,,{\i1}We're playing a little game in Elbaph\Nright now...{\i0}
+Dialogue: 0,0:08:29.01,0:08:29.93,Default,,0,0,0,,{\i1}Oops.{\i0}
+Dialogue: 0,0:08:29.97,0:08:32.35,Default,,0,0,0,,{\i1}I haven't introduced myself yet.{\i0}
+Dialogue: 0,0:08:35.85,0:08:39.44,Default,,0,0,0,,{\i1}I'm a dagger\Nfrom the Holy Land Mary Geoise...{\i0}
+Dialogue: 0,0:08:40.81,0:08:42.36,Default,,0,0,0,,A Knight of God.
+Dialogue: 0,0:08:42.73,0:08:43.90,Default,,0,0,0,,Sommers!
+Dialogue: 0,0:08:44.48,0:08:45.90,Default,,0,0,0,,A Knight of God?!
+Dialogue: 0,0:08:47.07,0:08:49.61,Default,,0,0,0,,He revealed his own identity.
+Dialogue: 0,0:08:49.74,0:08:53.70,Default,,0,0,0,,Mary Geoise?!\NThat means he's from the World Government?!
+Dialogue: 0,0:08:53.83,0:08:56.04,Default,,0,0,0,,Why are they doing this?!
+Dialogue: 0,0:08:58.62,0:09:01.54,Default,,0,0,0,,Are the children okay?!
+Dialogue: 0,0:09:01.67,0:09:03.92,Default,,0,0,0,,{\i1}As you're likely already aware,{\i0}
+Dialogue: 0,0:09:03.96,0:09:08.76,Default,,0,0,0,,we're currently in the middle of\Nkidnapping ten kids.
+Dialogue: 0,0:09:10.30,0:09:11.76,Default,,0,0,0,,Along with that,
+Dialogue: 0,0:09:11.80,0:09:18.27,Default,,0,0,0,,the man with an orange beard who doggedly\Nfollowed the kids from the school to free them...
+Dialogue: 0,0:09:20.94,0:09:23.52,Default,,0,0,0,,...is already lying in a pool of blood.
+Dialogue: 0,0:09:23.65,0:09:25.48,Default,,0,0,0,,Does he mean Saul?!
+Dialogue: 0,0:09:26.98,0:09:28.03,Default,,0,0,0,,In other words,
+Dialogue: 0,0:09:28.07,0:09:33.95,Default,,0,0,0,,those kids you casually assumed\Nsomeone would come save...
+Dialogue: 0,0:09:35.53,0:09:39.91,Default,,0,0,0,,{\i1}...are still simply marching towards the goal.{\i0}
+Dialogue: 0,0:09:40.87,0:09:42.96,Default,,0,0,0,,How boring.
+Dialogue: 0,0:09:46.29,0:09:47.42,Default,,0,0,0,,Everyone...
+Dialogue: 0,0:09:47.55,0:09:50.05,Default,,0,0,0,,This is where the real game begins.
+Dialogue: 0,0:09:51.13,0:09:54.34,Default,,0,0,0,,How annoying\Nthat you can't broadcast video.
+Dialogue: 0,0:09:57.43,0:10:00.14,Default,,0,0,0,,Do you know the names of all the kids...
+Dialogue: 0,0:10:01.18,0:10:02.85,Default,,0,0,0,,...who are marching now?
+Dialogue: 0,0:10:02.98,0:10:05.11,Default,,0,0,0,,O-Of course!
+Dialogue: 0,0:10:06.86,0:10:09.36,Default,,0,0,0,,Then let's tell their parents.
+Dialogue: 0,0:10:10.94,0:10:15.45,Default,,0,0,0,,It's about time for the kids\Nto wake up from their dreams.
+Dialogue: 0,0:10:24.21,0:10:28.29,Default,,0,0,0,,Hey! Why are we walking on our own?
+Dialogue: 0,0:10:28.42,0:10:29.71,Default,,0,0,0,,Where are we going?
+Dialogue: 0,0:10:30.42,0:10:32.92,Default,,0,0,0,,I don't know, but it's somewhere far away!
+Dialogue: 0,0:10:33.05,0:10:35.64,Default,,0,0,0,,You're lying! This is Branch 8.
+Dialogue: 0,0:10:35.68,0:10:37.05,Default,,0,0,0,,It's my way home!
+Dialogue: 0,0:10:37.18,0:10:40.68,Default,,0,0,0,,That's right,\Nbut you can't move as you like, right?!
+Dialogue: 0,0:10:40.72,0:10:42.39,Default,,0,0,0,,So we have no choice but to keep walking!
+Dialogue: 0,0:10:43.14,0:10:45.14,Default,,0,0,0,,It must be some kind of spell...
+Dialogue: 0,0:10:45.73,0:10:48.44,Default,,0,0,0,,I'm tired!
+Dialogue: 0,0:10:48.57,0:10:50.82,Default,,0,0,0,,Screaming isn't going to help.
+Dialogue: 0,0:10:50.94,0:10:53.70,Default,,0,0,0,,Does this mean we can't go home?!
+Dialogue: 0,0:10:53.74,0:10:55.91,Default,,0,0,0,,I don't want that!
+Dialogue: 0,0:10:59.70,0:11:00.66,Default,,0,0,0,,Collun...
+Dialogue: 0,0:11:01.41,0:11:03.12,Default,,0,0,0,,We can go home, right?
+Dialogue: 0,0:11:05.62,0:11:06.79,Default,,0,0,0,,Collun?
+Dialogue: 0,0:11:11.50,0:11:13.34,Default,,0,0,0,,No!
+Dialogue: 0,0:11:13.38,0:11:16.76,Default,,0,0,0,,I wanna see my dad! I wanna see my mom!
+Dialogue: 0,0:11:16.80,0:11:17.68,Default,,0,0,0,,No!
+Dialogue: 0,0:11:18.76,0:11:20.14,Default,,0,0,0,,Dad! Mom!
+Dialogue: 0,0:11:20.26,0:11:22.22,Default,,0,0,0,,You can't see them!
+Dialogue: 0,0:11:28.15,0:11:29.86,Default,,0,0,0,,You can't see them!
+Dialogue: 0,0:11:30.36,0:11:31.57,Default,,0,0,0,,That's what a kidnapping is!
+Dialogue: 0,0:11:37.49,0:11:39.41,Default,,0,0,0,,What?!
+Dialogue: 0,0:11:39.53,0:11:41.49,Default,,0,0,0,,A kidnapping?!
+Dialogue: 0,0:11:41.99,0:11:44.20,Default,,0,0,0,,Don't panic! I'm here with you!
+Dialogue: 0,0:11:44.25,0:11:47.71,Default,,0,0,0,,Unlike you cowards, I'm a warrior!
+Dialogue: 0,0:11:47.83,0:11:48.96,Default,,0,0,0,,A warrior?
+Dialogue: 0,0:11:49.08,0:11:52.09,Default,,0,0,0,,That's right! I'm gonna protect you...
+Dialogue: 0,0:11:58.51,0:12:01.80,Default,,0,0,0,,--It's a ghost!\N--A monster!
+Dialogue: 0,0:12:01.93,0:12:03.89,Default,,0,0,0,,Collun! Help us!
+Dialogue: 0,0:12:04.02,0:12:05.68,Default,,0,0,0,,Yeah! You're a warrior, right?!
+Dialogue: 0,0:12:12.44,0:12:14.90,Default,,0,0,0,,Monsters!
+Dialogue: 0,0:12:17.28,0:12:19.49,Default,,0,0,0,,Collun!
+Dialogue: 0,0:12:24.87,0:12:26.70,Default,,0,0,0,,It seems like Saul got taken down!
+Dialogue: 0,0:12:27.75,0:12:29.00,Default,,0,0,0,,Turn her around!
+Dialogue: 0,0:12:29.04,0:12:31.42,Default,,0,0,0,,We're gonna go rescue the kids!
+Dialogue: 0,0:12:31.92,0:12:33.38,Default,,0,0,0,,Bosses! But...
+Dialogue: 0,0:12:33.42,0:12:35.51,Default,,0,0,0,,...there's a hole in the hull!
+Dialogue: 0,0:12:35.63,0:12:36.63,Default,,0,0,0,,What?!
+Dialogue: 0,0:12:39.13,0:12:41.39,Default,,0,0,0,,And this time, they broke the oars!
+Dialogue: 0,0:12:44.31,0:12:46.60,Default,,0,0,0,,Damn! What power!
+Dialogue: 0,0:12:47.10,0:12:49.02,Default,,0,0,0,,What kind of mystical creatures are they?!
+Dialogue: 0,0:12:49.14,0:12:51.56,Default,,0,0,0,,I don't know, but they're female monsters!
+Dialogue: 0,0:12:54.11,0:12:56.86,Default,,0,0,0,,That one kind of looks like my wife...
+Dialogue: 0,0:12:56.99,0:12:58.57,Default,,0,0,0,,She'll beat you up!
+Dialogue: 0,0:12:58.70,0:13:02.20,Default,,0,0,0,,Bosses! The other one looks like my wife!
+Dialogue: 0,0:13:02.32,0:13:03.41,Default,,0,0,0,,What?!
+Dialogue: 0,0:13:03.53,0:13:04.87,Default,,0,0,0,,Wait a minute...
+Dialogue: 0,0:13:05.79,0:13:07.37,Default,,0,0,0,,These monsters...
+Dialogue: 0,0:13:10.25,0:13:13.96,Default,,0,0,0,,...are what the children fear most, right?
+Dialogue: 0,0:13:14.50,0:13:17.34,Default,,0,0,0,,Yeah, I think that's what Ange said.
+Dialogue: 0,0:13:17.46,0:13:20.43,Default,,0,0,0,,Your wife is...
+Dialogue: 0,0:13:21.38,0:13:23.89,Default,,0,0,0,,...Bent's mother, right?
+Dialogue: 0,0:13:24.01,0:13:25.89,Default,,0,0,0,,Yeah, obviously.
+Dialogue: 0,0:13:26.47,0:13:29.64,Default,,0,0,0,,If that monster is what Bent imagined...
+Dialogue: 0,0:13:30.06,0:13:33.77,Default,,0,0,0,,...as his worst fear...
+Dialogue: 0,0:13:37.86,0:13:40.32,Default,,0,0,0,,...then that must be...
+Dialogue: 0,0:13:50.71,0:13:53.71,Default,,0,0,0,,"Mommy"!
+Dialogue: 0,0:13:58.59,0:14:01.38,Default,,0,0,0,,We're pretty scared of them, too!
+Dialogue: 0,0:14:01.51,0:14:02.97,Default,,0,0,0,,We're no match for them!
+Dialogue: 0,0:14:03.09,0:14:05.47,Default,,0,0,0,,It's demoralizing!
+Dialogue: 0,0:14:07.89,0:14:08.93,Default,,0,0,0,,I'm sorry, hon...
+Dialogue: 0,0:14:23.95,0:14:26.49,Default,,0,0,0,,We can never win against our wives!
+Dialogue: 0,0:14:47.47,0:14:49.85,Default,,0,0,0,,Is that the Great Erik?!
+Dialogue: 0,0:14:51.22,0:14:53.43,Default,,0,0,0,,Darling, stop!
+Dialogue: 0,0:14:54.89,0:14:57.94,Default,,0,0,0,,I'm sorry I forgot to take out the trash,\Ndear!
+Dialogue: 0,0:14:58.06,0:15:01.23,Default,,0,0,0,,I'm sorry for always going out drinking,\Nhoney!
+Dialogue: 0,0:15:01.36,0:15:04.32,Default,,0,0,0,,I'm sorry I ate the honey cake\Nyou saved for the guests!
+Dialogue: 0,0:15:04.45,0:15:06.95,Default,,0,0,0,,Oh, no!\NWe're gonna lose the Island Clouds!
+Dialogue: 0,0:15:07.07,0:15:08.70,Default,,0,0,0,,Bosses!
+Dialogue: 0,0:15:08.74,0:15:10.37,Default,,0,0,0,,We're gonna fall!
+Dialogue: 0,0:15:10.49,0:15:13.16,Default,,0,0,0,,I'm sorry!
+Dialogue: 0,0:15:16.42,0:15:20.46,Default,,0,0,0,,The Giant Pirate Crew's boat, once so fierce,\Nhas crashed!
+Dialogue: 0,0:15:20.92,0:15:23.21,Default,,0,0,0,,{\i1}It seems like there were strong MMAs.{\i0}
+Dialogue: 0,0:15:23.34,0:15:26.26,Default,,0,0,0,,No... Dorry and Brogy's group?!
+Dialogue: 0,0:15:28.34,0:15:30.10,Default,,0,0,0,,Hey, it crashed!
+Dialogue: 0,0:15:30.22,0:15:34.18,Default,,0,0,0,,No way?! The Giant Pirate Crew's Svarr?!
+Dialogue: 0,0:15:34.31,0:15:35.23,Default,,0,0,0,,Let's hurry!
+Dialogue: 0,0:15:35.35,0:15:37.35,Default,,0,0,0,,I wonder if the Bosses are okay.
+Dialogue: 0,0:15:37.48,0:15:38.94,Default,,0,0,0,,We'll see when we get there!
+Dialogue: 0,0:15:41.44,0:15:42.48,Default,,0,0,0,,Now,
+Dialogue: 0,0:15:42.53,0:15:45.49,Default,,0,0,0,,I'll keep this quick.
+Dialogue: 0,0:15:45.53,0:15:48.82,Default,,0,0,0,,{\i1}Beardhill Jarul, the legendary warrior!{\i0}
+Dialogue: 0,0:15:49.41,0:15:52.70,Default,,0,0,0,,{\i1}Since Elbaph currently has no king,{\i0}
+Dialogue: 0,0:15:52.74,0:15:55.00,Default,,0,0,0,,{\i1}you represent this realm!{\i0}
+Dialogue: 0,0:15:56.08,0:15:59.42,Default,,0,0,0,,Our goal is simple and clear.
+Dialogue: 0,0:15:59.79,0:16:03.71,Default,,0,0,0,,{\i1}To make you Giants our slaves in battle.{\i0}
+Dialogue: 0,0:16:05.30,0:16:09.05,Default,,0,0,0,,So we want to see\Nhow effective it will be...
+Dialogue: 0,0:16:10.64,0:16:13.01,Default,,0,0,0,,...to take those brats hostage.
+Dialogue: 0,0:16:13.72,0:16:15.89,Default,,0,0,0,,{\i1}The ten kids we're kidnapping...{\i0}
+Dialogue: 0,0:16:15.93,0:16:18.44,Default,,0,0,0,,{\i1}I bet you're wondering who they are.{\i0}
+Dialogue: 0,0:16:19.31,0:16:20.15,Default,,0,0,0,,Name them.
+Dialogue: 0,0:16:23.11,0:16:25.44,Default,,0,0,0,,Th-These are...
+Dialogue: 0,0:16:26.19,0:16:27.95,Default,,0,0,0,,...the names of...
+Dialogue: 0,0:16:28.70,0:16:30.66,Default,,0,0,0,,...the children who were taken away...
+Dialogue: 0,0:16:36.08,0:16:37.00,Default,,0,0,0,,{\i1}First...{\i0}
+Dialogue: 0,0:16:38.00,0:16:39.00,Default,,0,0,0,,{\i1}Ylva.{\i0}
+Dialogue: 0,0:16:40.25,0:16:41.46,Default,,0,0,0,,Mom!
+Dialogue: 0,0:16:41.58,0:16:42.79,Default,,0,0,0,,Ylva!
+Dialogue: 0,0:16:42.92,0:16:46.63,Default,,0,0,0,,No! Not my great-great-granddaughter, Ylva!
+Dialogue: 0,0:16:46.76,0:16:49.01,Default,,0,0,0,,{\i1}Next, Skaldi.{\i0}
+Dialogue: 0,0:16:49.13,0:16:51.39,Default,,0,0,0,,Can't we do something on our own?
+Dialogue: 0,0:16:51.51,0:16:52.89,Default,,0,0,0,,{\i1}Olav.{\i0}
+Dialogue: 0,0:16:53.01,0:16:54.85,Default,,0,0,0,,This is a dream! I must be dreaming!
+Dialogue: 0,0:16:54.97,0:16:56.31,Default,,0,0,0,,Bosses!
+Dialogue: 0,0:16:56.35,0:16:59.14,Default,,0,0,0,,Olav! My grandson!
+Dialogue: 0,0:16:59.27,0:17:00.35,Default,,0,0,0,,{\i1}Karin.{\i0}
+Dialogue: 0,0:17:01.94,0:17:04.86,Default,,0,0,0,,These things always happen to me.
+Dialogue: 0,0:17:04.98,0:17:06.19,Default,,0,0,0,,{\i1}Mag.{\i0}
+Dialogue: 0,0:17:06.32,0:17:08.95,Default,,0,0,0,,I'm strong, but I can't stop!
+Dialogue: 0,0:17:09.07,0:17:10.36,Default,,0,0,0,,{\i1}Ronja.{\i0}
+Dialogue: 0,0:17:10.49,0:17:12.91,Default,,0,0,0,,Don't worry! It's gonna be alright!
+Dialogue: 0,0:17:13.74,0:17:16.87,Default,,0,0,0,,Ronja?! Why did they take my daughter?!
+Dialogue: 0,0:17:16.91,0:17:19.16,Default,,0,0,0,,They're on Branch 8, right?!\NI'm on my way!
+Dialogue: 0,0:17:24.04,0:17:25.42,Default,,0,0,0,,I'll handle things here!
+Dialogue: 0,0:17:27.00,0:17:29.09,Default,,0,0,0,,And Bent...
+Dialogue: 0,0:17:29.72,0:17:32.05,Default,,0,0,0,,Mom's gonna be so mad at me!
+Dialogue: 0,0:17:33.18,0:17:34.55,Default,,0,0,0,,{\i1}Johanna.{\i0}
+Dialogue: 0,0:17:34.68,0:17:37.52,Default,,0,0,0,,It's good you guys have parents.
+Dialogue: 0,0:17:38.52,0:17:40.48,Default,,0,0,0,,Not that I want them or anything, though.
+Dialogue: 0,0:17:40.60,0:17:41.85,Default,,0,0,0,,{\i1}Bjorn.{\i0}
+Dialogue: 0,0:17:41.98,0:17:44.56,Default,,0,0,0,,Can't I at least be saved?
+Dialogue: 0,0:17:44.69,0:17:47.94,Default,,0,0,0,,You're horrible!\NBjorn, how can you say something like that?!
+Dialogue: 0,0:17:48.07,0:17:49.44,Default,,0,0,0,,S-Sorry...
+Dialogue: 0,0:17:49.57,0:17:51.03,Default,,0,0,0,,You're just like your brother!
+Dialogue: 0,0:17:52.28,0:17:54.87,Default,,0,0,0,,I'm nothing like that creep...
+Dialogue: 0,0:17:58.83,0:18:00.00,Default,,0,0,0,,Those are...
+Dialogue: 0,0:18:02.71,0:18:05.50,Default,,0,0,0,,...all the children that were taken away...
+Dialogue: 0,0:18:05.54,0:18:07.17,Default,,0,0,0,,{\i1}...from the school.{\i0}
+Dialogue: 0,0:18:12.26,0:18:14.34,Default,,0,0,0,,Bosses!
+Dialogue: 0,0:18:15.72,0:18:17.68,Default,,0,0,0,,What a disaster...
+Dialogue: 0,0:18:17.81,0:18:18.68,Default,,0,0,0,,Mr. Ya!
+Dialogue: 0,0:18:19.18,0:18:20.68,Default,,0,0,0,,Oh! Ripley!
+Dialogue: 0,0:18:20.81,0:18:22.27,Default,,0,0,0,,I'm glad everyone's okay!
+Dialogue: 0,0:18:23.27,0:18:24.15,Default,,0,0,0,,You're...
+Dialogue: 0,0:18:24.27,0:18:26.02,Default,,0,0,0,,{\i1}That's nine.{\i0}
+Dialogue: 0,0:18:27.77,0:18:31.61,Default,,0,0,0,,But, to save his friends,
+Dialogue: 0,0:18:32.11,0:18:35.28,Default,,0,0,0,,a little warrior named Collun\Nappeared just now!
+Dialogue: 0,0:18:36.49,0:18:38.20,Default,,0,0,0,,{\i1}So now there's ten of them.{\i0}
+Dialogue: 0,0:18:38.33,0:18:40.16,Default,,0,0,0,,What?! Collun?!
+Dialogue: 0,0:18:40.75,0:18:42.46,Default,,0,0,0,,Did you hear that, Ripley?
+Dialogue: 0,0:18:42.50,0:18:44.37,Default,,0,0,0,,I'm proud of you, son!
+Dialogue: 0,0:18:44.50,0:18:47.13,Default,,0,0,0,,This is no time for that.
+Dialogue: 0,0:18:48.13,0:18:50.34,Default,,0,0,0,,{\i1}Now, here are our orders.{\i0}
+Dialogue: 0,0:18:50.38,0:18:52.13,Default,,0,0,0,,{\i1}Listen carefully, Elbaph.{\i0}
+Dialogue: 0,0:18:52.72,0:18:55.43,Default,,0,0,0,,Your school serves no purpose in war!
+Dialogue: 0,0:18:56.76,0:19:00.06,Default,,0,0,0,,Your library is packed\Nwith useless records of the past!
+Dialogue: 0,0:19:01.85,0:19:04.14,Default,,0,0,0,,Burn them both to the ground now!
+Dialogue: 0,0:19:11.61,0:19:14.70,Default,,0,0,0,,And swear allegiance to us!
+Dialogue: 0,0:19:18.99,0:19:20.62,Default,,0,0,0,,Otherwise...
+Dialogue: 0,0:19:20.66,0:19:21.74,Default,,0,0,0,,...the kids...
+Dialogue: 0,0:19:23.62,0:19:25.21,Default,,0,0,0,,...will be eliminated...
+Dialogue: 0,0:19:25.96,0:19:27.42,Default,,0,0,0,,...one at a time.
+Dialogue: 0,0:19:38.59,0:19:40.51,Default,,0,0,0,,What the hell did he just say?
+Dialogue: 0,0:19:44.35,0:19:46.23,Default,,0,0,0,,We know where they are!
+Dialogue: 0,0:19:46.77,0:19:47.69,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:19:48.52,0:19:50.98,Default,,0,0,0,,Let's beat the hell out of them...
+Dialogue: 0,0:19:51.02,0:19:53.48,Default,,0,0,0,,...and rescue the children!
+Dialogue: 0,0:19:53.61,0:19:56.45,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:19:58.66,0:19:59.41,Default,,0,0,0,,Now,
+Dialogue: 0,0:20:00.12,0:20:01.78,Default,,0,0,0,,Elder Jarul.
+Dialogue: 0,0:20:03.45,0:20:05.37,Default,,0,0,0,,You decide.
+Dialogue: 0,0:20:06.37,0:20:08.08,Default,,0,0,0,,Me?
+Dialogue: 0,0:20:10.96,0:20:12.55,Default,,0,0,0,,Wait, please!
+Dialogue: 0,0:20:13.09,0:20:15.01,Default,,0,0,0,,That's too cruel!
+Dialogue: 0,0:20:15.72,0:20:19.30,Default,,0,0,0,,The school is a symbol of peace\Nin present-day Elbaph!
+Dialogue: 0,0:20:20.22,0:20:21.51,Default,,0,0,0,,And the library...!
+Dialogue: 0,0:20:22.89,0:20:25.98,Default,,0,0,0,,{\i1}The library holds Elbaph's ancient history...{\i0}
+Dialogue: 0,0:20:26.02,0:20:31.81,Default,,0,0,0,,{\i1}...as well as knowledge of the world preserved\Nthrough the sacrifices of Ohara's scholars!{\i0}
+Dialogue: 0,0:20:36.82,0:20:37.49,Default,,0,0,0,,Robin?
+Dialogue: 0,0:20:37.61,0:20:39.20,Default,,0,0,0,,It's a treasure...
+Dialogue: 0,0:20:39.24,0:20:43.08,Default,,0,0,0,,...that's not just Elbaph's alone!
+Dialogue: 0,0:20:44.16,0:20:45.87,Default,,0,0,0,,Chill, lady...
+Dialogue: 0,0:20:47.50,0:20:49.33,Default,,0,0,0,,Calm down, Robin.
+Dialogue: 0,0:20:49.79,0:20:50.79,Default,,0,0,0,,Stay hidden!
+Dialogue: 0,0:20:52.08,0:20:53.25,Default,,0,0,0,,{\i1}Choose.{\i0}
+Dialogue: 0,0:20:54.50,0:20:55.63,Default,,0,0,0,,Abandon the kids...
+Dialogue: 0,0:20:58.97,0:21:00.72,Default,,0,0,0,,...or swear allegiance?
+Dialogue: 0,0:21:06.06,0:21:08.06,Default,,0,0,0,,Mr. Ya, I'm counting on you!
+Dialogue: 0,0:21:09.06,0:21:10.10,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:21:18.74,0:21:20.32,Default,,0,0,0,,I won't let them...
+Dialogue: 0,0:21:22.91,0:21:24.03,Default,,0,0,0,,...have their way!
+Dialogue: 0,0:21:34.13,0:21:37.80,Default,,0,0,0,,{\i1}Here I am straining both my eyes{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,Default,,0,0,0,,{\i1}And checking where I am standing right now{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,Default,,0,0,0,,{\i1}With my brain consumed\NBy all the delusion and despair{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,Default,,0,0,0,,{\i1}I'm always bound to be a little off somehow{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,Default,,0,0,0,,{\i1}The things that come up vividly{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,Default,,0,0,0,,{\i1}Are always the cruel memories{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,Default,,0,0,0,,{\i1}I gather up the scraps\NOf the simple boredom of my life{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,Default,,0,0,0,,{\i1}I might turn into somebody else but me{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,Default,,0,0,0,,{\i1}I wonder which future\NWould fit someone like me now{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,Default,,0,0,0,,{\i1}From here on\NNo matter how hard I try to strain my eyes{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,Default,,0,0,0,,{\i1}I'll still see nothing anyhow{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,Default,,0,0,0,,{\i1}I'm riding the headwind{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,Default,,0,0,0,,{\i1}I pour it into the tear of destiny{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,Default,,0,0,0,,{\i1}As I split all the false fantasies apart{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,Default,,0,0,0,,{\i1}And everyone's{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,Default,,0,0,0,,{\i1}Piling up their own life-or-death reality\NAll the time just like that{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,Default,,0,0,0,,{\i1}Then tomorrow comes way too loud{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,Default,,0,0,0,,{\i1}Leaving no time even just to pray{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,Default,,0,0,0,,{\i1}And that future we see{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,Default,,0,0,0,,{\i1}It all belongs to me{\i0}
+Dialogue: 0,0:23:04.38,0:23:08.14,Default,,0,0,0,,{\i1}Tensions escalate in Elbaph\Nafter its children are taken hostage.{\i0}
+Dialogue: 0,0:23:08.18,0:23:12.68,Default,,0,0,0,,{\i1}The Knights of God resort to a dirty tactic,\Nusing a young girl's life as leverage.{\i0}
+Dialogue: 0,0:23:12.73,0:23:15.44,Default,,0,0,0,,{\i1}As the countdown to death ticks away,{\i0}
+Dialogue: 0,0:23:15.48,0:23:19.61,Default,,0,0,0,,{\i1}will Jarul be forced to make\Nthe bitter decision?{\i0}
+Dialogue: 0,0:23:19.73,0:23:21.28,Default,,0,0,0,,On the next episode of ONE PIECE!
+Dialogue: 0,0:23:21.32,0:23:25.32,Default,,0,0,0,,"Protect History and the Future -\NRobin and Gaban Go on the Attack"
+Dialogue: 0,0:23:25.36,0:23:30.62,Default,,0,0,0,,I'm gonna be King of the Pirates!
+
