@@ -6183,3 +6183,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Levely (Reverie) / unaffiliated country | 世界會議 / 非加盟國 | 1170 |
 | Ms. Ange (kids' address) | 安琪小姐 | 1170 |
 | 1171 preview title: The Heinous Sinner - Loki of the Underworld Freed?! | 「萬惡的罪人──地下世界的洛基被釋放？！」 | 1170 |
+| Ragnir (Loki's hammer) | 拉格尼爾 | COINED, 1171 (verify_names NOT_FOUND) |
+| Haugen (village on a severed Adam branch) | 豪根村 | COINED, 1171 (verify_names NOT_FOUND) |
+| Draugr (role in kids' target game) | 德勞格 | COINED, 1171 (verify_names NOT_FOUND) |
+| Excalibur (Usopp's name for Jarul's sword) | 王者之劍 | 1171 |
+| Adam tour card: ADAM / HOUSES / WALRUS SCHOOL / UNDERWORLD | 亞當 / 住宅區 / 海象學校 / 地下世界 | 1171 |
+| 1172 preview title: Monsters Appear in Elbaph - 'What I Fear Most' | 「怪物出現在艾爾巴夫──『我最害怕的東西』」 | 1171 |
+| Gerd (Elbaf arc standard) | 格爾德 | 1171: keep 格爾德 (used throughout Elbaf 1156+), not the older verified 桂樂茲 row |

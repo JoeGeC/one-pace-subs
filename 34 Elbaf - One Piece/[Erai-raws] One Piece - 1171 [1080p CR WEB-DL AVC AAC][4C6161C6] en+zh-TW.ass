@@ -1,0 +1,685 @@
+﻿[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+PlayResX: 640
+WrapStyle: 0
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+Style: Default ZH,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top ZH,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.68,0:00:14.97,On Top,,0,0,0,,{\i1}kakero todoku made{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,On Top,,0,0,0,,{\i1}kiseki no kakera{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,On Top,,0,0,0,,{\i1}kawaranai yo{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,On Top,,0,0,0,,{\i1}kakero{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i0}
+Dialogue: 0,0:03:12.61,0:03:17.41,On Top,,0,0,0,,JEWEL TREE ADAM TOUR
+Dialogue: 0,0:03:44.06,0:03:46.73,On Top,,0,0,0,,ADAM
+Dialogue: 0,0:03:46.77,0:03:49.10,On Top,,0,0,0,,HOUSES
+Dialogue: 0,0:10:25.46,0:10:30.26,On Top,,0,0,0,,WALRUS SCHOOL
+Dialogue: 0,0:12:10.15,0:12:14.90,On Top,,0,0,0,,UNDERWORLD
+Dialogue: 0,0:21:34.13,0:21:37.80,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,On Top,,0,0,0,,{\i1}ore no mon da yo{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.97,Default,,0,0,0,,{\i1}Run, until we reach{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default,,0,0,0,,{\i1}Until we reach you{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default,,0,0,0,,{\i1}The clear blue open sea{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default,,0,0,0,,{\i1}A sliver of a miracle{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default,,0,0,0,,{\i1}We've encountered more\NThan we could ever imagine{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default,,0,0,0,,{\i1}With every step we take on this journey{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default,,0,0,0,,{\i1}The goal is still out of sight{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default,,0,0,0,,{\i1}But we can overcome anything{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default,,0,0,0,,{\i1}Just to see your smile{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default,,0,0,0,,{\i1}If we wavered, we couldn't shine{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default,,0,0,0,,{\i1}We even strove to conquer our weaknesses{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default,,0,0,0,,{\i1}We, who were truly devoted{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default,,0,0,0,,{\i1}Have always been the same{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default,,0,0,0,,{\i1}Run{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default,,0,0,0,,{\i1}Until we reach\NUntil we reach you, hey{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default,,0,0,0,,{\i1}Less than legendary?\NNo problem! It's all good!{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default,,0,0,0,,{\i1}Until the day we can laugh\NFollow the shining map{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default,,0,0,0,,{\i1}So, no more hesitation, fighter\NIt's gonna be alright{\i0}
+Dialogue: 0,0:01:44.10,0:01:45.52,Default,,0,0,0,,Look behind you.
+Dialogue: 0,0:01:45.56,0:01:48.44,Default,,0,0,0,,You already got the key.
+Dialogue: 0,0:01:52.28,0:01:55.62,Default,,0,0,0,,If Elbaph is still in one piece\Nwhen you're moving on from here,
+Dialogue: 0,0:01:56.91,0:01:59.20,Default,,0,0,0,,come see me.
+Dialogue: 0,0:02:01.54,0:02:07.38,Default,,0,0,0,,{\i1}"The Heinous Sinner -\NLoki of the Underworld Freed?!"{\i0}
+Dialogue: 0,0:02:25.48,0:02:28.86,Default,,0,0,0,,Massive diamonds or gold or pearls!
+Dialogue: 0,0:02:29.44,0:02:32.69,Default,,0,0,0,,I walked all over that huge castle\Njust because I thought they'd be there!
+Dialogue: 0,0:02:32.74,0:02:35.11,Default,,0,0,0,,That was my only purpose!
+Dialogue: 0,0:02:36.03,0:02:40.08,Default,,0,0,0,,I'm not interested\Nin that monster called Loki!
+Dialogue: 0,0:02:40.20,0:02:42.16,Default,,0,0,0,,L-Loki?
+Dialogue: 0,0:02:42.29,0:02:43.04,Default,,0,0,0,,Diamonds?
+Dialogue: 0,0:02:43.16,0:02:45.79,Default,,0,0,0,,Oh, no, no, it's nothing-{\i1}gozaru{\i0}.
+Dialogue: 0,0:02:45.83,0:02:47.33,Default,,0,0,0,,You guys need to rest.
+Dialogue: 0,0:02:47.38,0:02:49.00,Default,,0,0,0,,Get some sleep.
+Dialogue: 0,0:02:49.13,0:02:50.38,Default,,0,0,0,,Okay.
+Dialogue: 0,0:02:54.05,0:02:57.34,Default,,0,0,0,,Please, Ultrarare Nami!\NLet's not talk about that here.
+Dialogue: 0,0:02:57.47,0:03:00.06,Default,,0,0,0,,I can't believe\NI'm heading back empty-handed!
+Dialogue: 0,0:03:00.18,0:03:04.06,Default,,0,0,0,,Ultrarare Nami! You're sharing\Nway too many things you shouldn't-{\i1}gozaru{\i0}!
+Dialogue: 0,0:03:05.85,0:03:08.52,Default,,0,0,0,,--Treasure!\N--Ultrarare Nami!
+Dialogue: 0,0:03:20.37,0:03:23.62,Default,,0,0,0,,There's more to see here than I expected.
+Dialogue: 0,0:03:23.66,0:03:25.96,Default,,0,0,0,,I can't believe this is all part of an Adam!
+Dialogue: 0,0:03:26.92,0:03:27.92,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:03:28.38,0:03:29.75,Default,,0,0,0,,It'll be bad if you fall.
+Dialogue: 0,0:03:29.88,0:03:31.34,Default,,0,0,0,,Thanks, Ripley.
+Dialogue: 0,0:03:39.43,0:03:44.02,Default,,0,0,0,,We're living on the branches of\Na massive Adam tree.
+Dialogue: 0,0:03:44.06,0:03:48.73,Default,,0,0,0,,So each of those branches\Nhas a long, long history of its own.
+Dialogue: 0,0:03:49.52,0:03:50.81,Default,,0,0,0,,Look over there.
+Dialogue: 0,0:03:53.94,0:03:55.44,Default,,0,0,0,,That's...!
+Dialogue: 0,0:03:55.57,0:04:00.07,Default,,0,0,0,,At the tip of the branch,\Nthere used to be a village called Haugen.
+Dialogue: 0,0:04:00.20,0:04:02.33,Default,,0,0,0,,What?! A village?!
+Dialogue: 0,0:04:02.45,0:04:06.54,Default,,0,0,0,,One day, lightning struck the village\Nand started a fire.
+Dialogue: 0,0:04:06.58,0:04:10.13,Default,,0,0,0,,When a branch is too old,\Na fire can't possibly be put out.
+Dialogue: 0,0:04:10.79,0:04:13.84,Default,,0,0,0,,So, to stop the fire\Nfrom spreading to the other branches,
+Dialogue: 0,0:04:13.88,0:04:16.59,Default,,0,0,0,,they cut the branch right there,\Nalong with the village.
+Dialogue: 0,0:04:16.72,0:04:18.26,Default,,0,0,0,,Along with the village?
+Dialogue: 0,0:04:18.93,0:04:20.64,Default,,0,0,0,,I can't believe it.
+Dialogue: 0,0:04:22.97,0:04:25.39,Default,,0,0,0,,That must have been a painful decision.
+Dialogue: 0,0:04:25.85,0:04:28.14,Default,,0,0,0,,Even if it's an Adam, when it gets old...
+Dialogue: 0,0:04:29.10,0:04:30.81,Default,,0,0,0,,I see...
+Dialogue: 0,0:04:30.94,0:04:33.82,Default,,0,0,0,,Those might be Elbaph's weaknesses.
+Dialogue: 0,0:04:33.86,0:04:35.78,Default,,0,0,0,,Fire and lightning.
+Dialogue: 0,0:04:53.08,0:04:54.38,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:04:55.71,0:04:58.01,Default,,0,0,0,,Woo-hoo...
+Dialogue: 0,0:04:58.05,0:05:02.14,Default,,0,0,0,,Nami! Where've you bin?!
+Dialogue: 0,0:05:02.68,0:05:04.60,Default,,0,0,0,,You're all flushed!
+Dialogue: 0,0:05:04.64,0:05:06.93,Default,,0,0,0,,You're completely wasted.
+Dialogue: 0,0:05:07.06,0:05:10.19,Default,,0,0,0,,I can't f-find Luhhy and Roro anywhere...
+Dialogue: 0,0:05:10.23,0:05:13.31,Default,,0,0,0,,You guys missed oud on\Nsome mind-blowin' stuff.
+Dialogue: 0,0:05:14.61,0:05:16.57,Default,,0,0,0,,Luffy and Zoro...
+Dialogue: 0,0:05:17.36,0:05:18.53,Default,,0,0,0,,...must've gone exploring.
+Dialogue: 0,0:05:18.65,0:05:22.61,Default,,0,0,0,,Goood, goood! That'z nice.
+Dialogue: 0,0:05:24.32,0:05:25.53,Default,,0,0,0,,Woo-hoo.
+Dialogue: 0,0:05:25.58,0:05:28.75,Default,,0,0,0,,Jarul! Here'z our genius navigator.
+Dialogue: 0,0:05:28.87,0:05:30.25,Default,,0,0,0,,Stop it...
+Dialogue: 0,0:05:30.37,0:05:33.79,Default,,0,0,0,,Oh. She's beautiful.
+Dialogue: 0,0:05:33.92,0:05:36.21,Default,,0,0,0,,Oh, you pervy old man.
+Dialogue: 0,0:05:36.25,0:05:41.09,Default,,0,0,0,,I betcha flirt with ev'ryone like that!
+Dialogue: 0,0:05:41.22,0:05:43.05,Default,,0,0,0,,How dare you say that!
+Dialogue: 0,0:05:43.18,0:05:45.76,Default,,0,0,0,,Chief Jarul wouldn't do such a thing.
+Dialogue: 0,0:05:47.60,0:05:51.73,Default,,0,0,0,,Then do you have a type?
+Dialogue: 0,0:05:51.85,0:05:53.60,Default,,0,0,0,,A type?
+Dialogue: 0,0:05:57.07,0:05:59.28,Default,,0,0,0,,An older woman.
+Dialogue: 0,0:05:59.86,0:06:01.49,Default,,0,0,0,,No one's older than you!
+Dialogue: 0,0:06:01.61,0:06:03.24,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:06:03.36,0:06:05.16,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:06:05.28,0:06:07.45,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:06:07.58,0:06:10.54,Default,,0,0,0,,You're the oldest in the world!
+Dialogue: 0,0:06:12.04,0:06:15.29,Default,,0,0,0,,Hey, Usopp!\NDon't touch Chief Jarul's sword!
+Dialogue: 0,0:06:15.42,0:06:16.75,Default,,0,0,0,,Shrrup, Dorryyy!
+Dialogue: 0,0:06:17.25,0:06:21.84,Default,,0,0,0,,Hey, isn't anyone brave enough\Nto pull out this Excalibur?!
+Dialogue: 0,0:06:21.97,0:06:25.51,Default,,0,0,0,,Don't do it! He'll bleed to death!
+Dialogue: 0,0:06:29.76,0:06:31.98,Default,,0,0,0,,Come on, big man!
+Dialogue: 0,0:06:32.02,0:06:34.52,Default,,0,0,0,,I'll give ya a massive reward!
+Dialogue: 0,0:06:37.73,0:06:39.44,Default,,0,0,0,,Honestly...
+Dialogue: 0,0:06:43.70,0:06:45.70,Default,,0,0,0,,{\i1}Bone! Bone!{\i0}
+Dialogue: 0,0:06:45.74,0:06:48.37,Default,,0,0,0,,{\i1}Bone! Bone! Bone!{\i0}
+Dialogue: 0,0:06:50.70,0:06:52.91,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:06:54.00,0:06:58.08,Default,,0,0,0,,Usopp-{\i1}san{\i0}'s really happy drrrunk!
+Dialogue: 0,0:06:58.21,0:06:59.84,Default,,0,0,0,,You, too!
+Dialogue: 0,0:07:05.30,0:07:06.55,Default,,0,0,0,,But...
+Dialogue: 0,0:07:06.59,0:07:08.18,Default,,0,0,0,,...we can't blame him.
+Dialogue: 0,0:07:08.55,0:07:10.64,Default,,0,0,0,,Because it was his dream...
+Dialogue: 0,0:07:11.18,0:07:12.68,Default,,0,0,0,,...to come here.
+Dialogue: 0,0:07:12.81,0:07:16.81,Default,,0,0,0,,Yeah, I can tell.\NI've never seen him so happy.
+Dialogue: 0,0:07:16.94,0:07:19.52,Default,,0,0,0,,Then I'm gonna pull the sword out!
+Dialogue: 0,0:07:19.56,0:07:23.49,Default,,0,0,0,,I'm gonna become\Na brave warrior of the sh-ea!
+Dialogue: 0,0:07:34.79,0:07:37.37,Default,,0,0,0,,You're too young for that!
+Dialogue: 0,0:07:38.75,0:07:41.88,Default,,0,0,0,,I've confirmed that Nami-{\i1}san{\i0} is safe, but...
+Dialogue: 0,0:07:45.34,0:07:46.59,Default,,0,0,0,,Oh?
+Dialogue: 0,0:07:48.09,0:07:50.60,Default,,0,0,0,,Where's Gerd-{\i1}chan{\i0}?
+Dialogue: 0,0:07:58.40,0:08:00.06,Default,,0,0,0,,For now,
+Dialogue: 0,0:08:00.11,0:08:03.27,Default,,0,0,0,,their injuries aren't life-threatening.
+Dialogue: 0,0:08:03.32,0:08:05.53,Default,,0,0,0,,But he has compression fractures\Nin all four limbs.
+Dialogue: 0,0:08:05.57,0:08:09.24,Default,,0,0,0,,And for this one,\Nthere's trauma caused by a sharp object.
+Dialogue: 0,0:08:09.28,0:08:13.99,Default,,0,0,0,,Or could it be from a small\Nbut powerful blow by a Human?
+Dialogue: 0,0:08:15.58,0:08:20.67,Default,,0,0,0,,It's not normal for two castle guards\Nto suffer such severe injuries at the same time.
+Dialogue: 0,0:08:21.50,0:08:24.46,Default,,0,0,0,,What happened? Tell me everything!
+Dialogue: 0,0:08:26.80,0:08:29.59,Default,,0,0,0,,No, no, I don't know anything...
+Dialogue: 0,0:08:29.72,0:08:30.97,Default,,0,0,0,,Really?
+Dialogue: 0,0:08:31.09,0:08:32.93,Default,,0,0,0,,Yes, really-{\i1}gozaru{\i0}.
+Dialogue: 0,0:08:32.97,0:08:36.47,Default,,0,0,0,,I went there for sightseeing,\Nto get inspiration for my block castle.
+Dialogue: 0,0:08:36.52,0:08:38.56,Default,,0,0,0,,But for some reason,\Nthe gates were broken.
+Dialogue: 0,0:08:38.60,0:08:40.94,Default,,0,0,0,,And the guards were injured like this!
+Dialogue: 0,0:08:42.69,0:08:44.23,Default,,0,0,0,,You're sweating a lot.
+Dialogue: 0,0:08:44.27,0:08:45.57,Default,,0,0,0,,Is it hot today?
+Dialogue: 0,0:08:45.69,0:08:46.65,Default,,0,0,0,,What?!
+Dialogue: 0,0:08:47.15,0:08:49.40,Default,,0,0,0,,No, I...
+Dialogue: 0,0:08:51.74,0:08:55.58,Default,,0,0,0,,{\i1}I can't say we were looking for the key\Nto free Loki! Not in a million years!{\i0}
+Dialogue: 0,0:08:58.33,0:09:01.88,Default,,0,0,0,,{\i1}But I want her to glare at me forever!{\i0}
+Dialogue: 0,0:09:02.00,0:09:06.25,Default,,0,0,0,,All right. If you don't tell me,\NI'll wake the guards and ask them.
+Dialogue: 0,0:09:06.38,0:09:08.84,Default,,0,0,0,,Oh no! Let's let them rest.
+Dialogue: 0,0:09:08.97,0:09:11.59,Default,,0,0,0,,Then I'll report this to Chief Jarul.
+Dialogue: 0,0:09:12.64,0:09:16.06,Default,,0,0,0,,I don't think it's right to ruin\Nsuch a great banquet!
+Dialogue: 0,0:09:16.10,0:09:20.06,Default,,0,0,0,,It would completely spoil the fun\Nif we brought in baseless fears...
+Dialogue: 0,0:09:20.10,0:09:22.31,Default,,0,0,0,,...right in the middle of a party!
+Dialogue: 0,0:09:25.65,0:09:30.24,Default,,0,0,0,,When the guards wake up,\NI'll ask them what happened
+Dialogue: 0,0:09:30.28,0:09:32.32,Default,,0,0,0,,and let everyone know.
+Dialogue: 0,0:09:34.16,0:09:35.20,Default,,0,0,0,,All right.
+Dialogue: 0,0:09:35.83,0:09:38.24,Default,,0,0,0,,Then I'll leave it to you.
+Dialogue: 0,0:09:38.37,0:09:40.71,Default,,0,0,0,,Count on me-{\i1}gozaru{\i0}!
+Dialogue: 0,0:09:43.92,0:09:47.50,Default,,0,0,0,,{\i1}I have to hold out\Nuntil Ultrarare Luffy and Ultrarare Zoro return.{\i0}
+Dialogue: 0,0:09:47.96,0:09:51.05,Default,,0,0,0,,{\i1}If they find out about Loki's release,\NI'll be seen as an accomplice.{\i0}
+Dialogue: 0,0:09:51.09,0:09:56.76,Default,,0,0,0,,{\i1}I've always wanted Loki to be released\Nand let off this island!{\i0}
+Dialogue: 0,0:09:56.81,0:09:59.43,Default,,0,0,0,,{\i1}I don't care if he goes wild abroad!{\i0}
+Dialogue: 0,0:10:01.94,0:10:03.56,Default,,0,0,0,,{\i1}But there's one concern.{\i0}
+Dialogue: 0,0:10:03.60,0:10:07.57,Default,,0,0,0,,{\i1}Leaving the Red-Hair look-alike intruder\Nroaming free...{\i0}
+Dialogue: 0,0:10:15.91,0:10:17.70,Default,,0,0,0,,Just tell me straight!
+Dialogue: 0,0:10:17.74,0:10:19.74,Default,,0,0,0,,You know something, don't you?!
+Dialogue: 0,0:10:20.20,0:10:22.79,Default,,0,0,0,,What a reward!
+Dialogue: 0,0:10:34.26,0:10:35.72,Default,,0,0,0,,I missed!
+Dialogue: 0,0:10:35.84,0:10:38.43,Default,,0,0,0,,It's my turn!
+Dialogue: 0,0:10:43.06,0:10:44.52,Default,,0,0,0,,Aim at the target.
+Dialogue: 0,0:10:44.64,0:10:45.48,Default,,0,0,0,,Okay.
+Dialogue: 0,0:10:46.56,0:10:48.69,Default,,0,0,0,,I'm Draugr!
+Dialogue: 0,0:10:53.11,0:10:55.20,Default,,0,0,0,,There you are, Draugr!
+Dialogue: 0,0:10:58.91,0:11:00.33,Default,,0,0,0,,Ready?
+Dialogue: 0,0:11:15.51,0:11:17.18,Default,,0,0,0,,Here it comes!
+Dialogue: 0,0:11:19.18,0:11:21.01,Default,,0,0,0,,Where are you throwing, Mag?!
+Dialogue: 0,0:11:21.14,0:11:22.72,Default,,0,0,0,,Sorry, sorry!
+Dialogue: 0,0:11:26.90,0:11:28.19,Default,,0,0,0,,--Yay!\N--You did it!
+Dialogue: 0,0:11:37.24,0:11:38.45,Default,,0,0,0,,Oh?
+Dialogue: 0,0:11:39.37,0:11:40.83,Default,,0,0,0,,Little Humans?
+Dialogue: 0,0:11:40.95,0:11:42.58,Default,,0,0,0,,You people...
+Dialogue: 0,0:11:43.33,0:11:44.37,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:12:32.50,0:12:35.76,Default,,0,0,0,,Hey, Luffy!\NThis is nothing like what you said.
+Dialogue: 0,0:12:35.88,0:12:38.42,Default,,0,0,0,,It wasn't like this when I left!
+Dialogue: 0,0:12:39.09,0:12:41.18,Default,,0,0,0,,And those animals...
+Dialogue: 0,0:12:41.55,0:12:43.64,Default,,0,0,0,,What's with them?
+Dialogue: 0,0:12:55.65,0:12:57.11,Default,,0,0,0,,Loki!
+Dialogue: 0,0:12:57.15,0:12:58.65,Default,,0,0,0,,What happened?!
+Dialogue: 0,0:12:58.70,0:12:59.90,Default,,0,0,0,,Who did this?!
+Dialogue: 0,0:13:09.62,0:13:12.75,Default,,0,0,0,,This Giant is huge.
+Dialogue: 0,0:13:13.25,0:13:15.55,Default,,0,0,0,,Loki! Answer me!
+Dialogue: 0,0:13:15.59,0:13:17.30,Default,,0,0,0,,Look, the key!
+Dialogue: 0,0:13:17.34,0:13:18.42,Default,,0,0,0,,I brought it for you!
+Dialogue: 0,0:13:28.85,0:13:30.69,Default,,0,0,0,,He's still breathing.
+Dialogue: 0,0:13:30.81,0:13:32.02,Default,,0,0,0,,That's good.
+Dialogue: 0,0:13:34.06,0:13:35.19,Default,,0,0,0,,Hey!
+Dialogue: 0,0:13:41.28,0:13:45.16,Default,,0,0,0,,You can't free him yet.\NThat's not what we agreed on, Luffy!
+Dialogue: 0,0:13:45.66,0:13:48.62,Default,,0,0,0,,He's badly hurt!\NThere's no way he can go wild!
+Dialogue: 0,0:13:50.96,0:13:55.13,Default,,0,0,0,,Zoro! Help me uncuff him...
+Dialogue: 0,0:13:57.71,0:14:00.21,Default,,0,0,0,,I guess those cuffs are Sea Prism Stone.
+Dialogue: 0,0:14:03.63,0:14:05.05,Default,,0,0,0,,Dammit!
+Dialogue: 0,0:14:07.47,0:14:08.43,Default,,0,0,0,,Let's try one more time!
+Dialogue: 0,0:14:08.56,0:14:10.64,Default,,0,0,0,,Luffy, calm down.
+Dialogue: 0,0:14:11.35,0:14:12.23,Default,,0,0,0,,Not yet.
+Dialogue: 0,0:14:12.27,0:14:15.48,Default,,0,0,0,,We'll wait until I hear what he has to say.
+Dialogue: 0,0:14:15.61,0:14:17.94,Default,,0,0,0,,This Giant is dying!
+Dialogue: 0,0:14:17.98,0:14:19.44,Default,,0,0,0,,We have to help him!
+Dialogue: 0,0:14:19.57,0:14:22.61,Default,,0,0,0,,And I'm telling you,\NI have no obligation to do that!
+Dialogue: 0,0:14:22.65,0:14:27.49,Default,,0,0,0,,I've never even spoken to him,\Nand all I hear are bad things about him!
+Dialogue: 0,0:14:29.33,0:14:30.75,Default,,0,0,0,,All I know is...
+Dialogue: 0,0:14:30.79,0:14:34.67,Default,,0,0,0,,...if this Oars-sized Giant\Nstarts rampaging,
+Dialogue: 0,0:14:34.71,0:14:39.42,Default,,0,0,0,,even Elbaph will\Nsurely be in danger.
+Dialogue: 0,0:14:40.00,0:14:43.34,Default,,0,0,0,,Don't you care\Nwhat happens to this country?!
+Dialogue: 0,0:14:48.76,0:14:50.47,Default,,0,0,0,,Well...
+Dialogue: 0,0:14:51.14,0:14:52.39,Default,,0,0,0,,Wait there!
+Dialogue: 0,0:14:52.52,0:14:53.23,Default,,0,0,0,,What?
+Dialogue: 0,0:15:01.65,0:15:04.03,Default,,0,0,0,,Hey! What are you doing, Zoro?!
+Dialogue: 0,0:15:10.12,0:15:11.41,Default,,0,0,0,,Are you okay, Loki?!
+Dialogue: 0,0:15:18.63,0:15:20.92,Default,,0,0,0,,Both his wounds and blood are real.
+Dialogue: 0,0:15:20.96,0:15:22.76,Default,,0,0,0,,This doesn't seem like an act.
+Dialogue: 0,0:15:25.42,0:15:27.51,Default,,0,0,0,,Luffy, give me the key!
+Dialogue: 0,0:15:28.72,0:15:29.89,Default,,0,0,0,,O-Okay...
+Dialogue: 0,0:15:34.18,0:15:36.56,Default,,0,0,0,,What the hell are you trying to...
+Dialogue: 0,0:15:40.69,0:15:42.28,Default,,0,0,0,,He died!
+Dialogue: 0,0:15:42.40,0:15:45.24,Default,,0,0,0,,If he's dead, then that was his destiny.
+Dialogue: 0,0:15:45.36,0:15:47.16,Default,,0,0,0,,You're awful!
+Dialogue: 0,0:15:52.03,0:15:53.87,Default,,0,0,0,,We're gonna uncuff him.
+Dialogue: 0,0:15:53.91,0:15:57.62,Default,,0,0,0,,But we'll leave Sea Prism Stone\Non one of his legs.
+Dialogue: 0,0:15:58.08,0:16:00.46,Default,,0,0,0,,When he wakes up, we'll talk.
+Dialogue: 0,0:16:00.59,0:16:01.84,Default,,0,0,0,,Got it.
+Dialogue: 0,0:16:02.25,0:16:04.30,Default,,0,0,0,,Should I bring Chopper?
+Dialogue: 0,0:16:04.42,0:16:07.76,Default,,0,0,0,,No, the library is way too far from here.
+Dialogue: 0,0:16:08.38,0:16:11.47,Default,,0,0,0,,There must be a doctor\Nin the village where they're having the banquet.
+Dialogue: 0,0:16:15.52,0:16:19.15,Default,,0,0,0,,But if we go get a doctor\Nand get caught freeing Loki,
+Dialogue: 0,0:16:19.19,0:16:20.98,Default,,0,0,0,,we'll be kicked out.
+Dialogue: 0,0:16:21.11,0:16:24.40,Default,,0,0,0,,If we get kicked out, we get kicked out.\NLet's do it.
+Dialogue: 0,0:16:24.44,0:16:26.15,Default,,0,0,0,,I'll go get a doctor.
+Dialogue: 0,0:16:26.19,0:16:28.61,Default,,0,0,0,,And we need some meat, too.
+Dialogue: 0,0:16:28.65,0:16:30.49,Default,,0,0,0,,He has to eat to recover.
+Dialogue: 0,0:16:32.16,0:16:34.41,Default,,0,0,0,,There's plenty of meat over there.
+Dialogue: 0,0:16:35.54,0:16:37.33,Default,,0,0,0,,Don't ever say that again!
+Dialogue: 0,0:16:37.37,0:16:39.79,Default,,0,0,0,,They're my friends!
+Dialogue: 0,0:16:39.83,0:16:42.08,Default,,0,0,0,,I'm gonna go hunt something\Nin the mountains!
+Dialogue: 0,0:16:42.21,0:16:43.42,Default,,0,0,0,,Meat is meat.
+Dialogue: 0,0:16:43.54,0:16:46.76,Default,,0,0,0,,You don't eat animals you've bonded with!
+Dialogue: 0,0:16:47.22,0:16:50.38,Default,,0,0,0,,All right! Sorry, my bad.
+Dialogue: 0,0:16:50.84,0:16:52.68,Default,,0,0,0,,First, a doctor.
+Dialogue: 0,0:16:52.72,0:16:53.72,Default,,0,0,0,,You stay here.
+Dialogue: 0,0:16:53.85,0:16:54.81,Default,,0,0,0,,Okay.
+Dialogue: 0,0:17:08.32,0:17:10.40,Default,,0,0,0,,We're doomed!
+Dialogue: 0,0:17:10.91,0:17:14.12,Default,,0,0,0,,Island Clouds vanish in the Underworld!
+Dialogue: 0,0:17:14.24,0:17:17.08,Default,,0,0,0,,All we need is a little buoyancy!
+Dialogue: 0,0:17:17.20,0:17:19.16,Default,,0,0,0,,Why couldn't we take the lift?
+Dialogue: 0,0:17:19.29,0:17:21.62,Default,,0,0,0,,We didn't have time to take the lift!
+Dialogue: 0,0:17:21.75,0:17:23.46,Default,,0,0,0,,It's an emergency!
+Dialogue: 0,0:17:23.58,0:17:26.67,Default,,0,0,0,,If Loki is released, it's going to be hell!
+Dialogue: 0,0:17:29.01,0:17:32.59,Default,,0,0,0,,The Island Clouds are gone,\Nso we can't stop now-{\i1}gozaru{\i0}!
+Dialogue: 0,0:17:34.68,0:17:35.93,Default,,0,0,0,,There he is!
+Dialogue: 0,0:17:35.97,0:17:38.02,Default,,0,0,0,,Loki is still tied up!
+Dialogue: 0,0:17:38.60,0:17:40.81,Default,,0,0,0,,But it's not looking good!\NWe're gonna die!
+Dialogue: 0,0:17:40.85,0:17:43.94,Default,,0,0,0,,Sorry, guys! I made a bad decision!
+Dialogue: 0,0:17:44.06,0:17:47.90,Default,,0,0,0,,I don't blame you!\NYou made the decision to save Elbaph!
+Dialogue: 0,0:17:48.03,0:17:49.53,Default,,0,0,0,,Farewell, my life!
+Dialogue: 0,0:17:49.65,0:17:51.15,Default,,0,0,0,,We're gonna crash!
+Dialogue: 0,0:17:51.28,0:17:52.91,Default,,0,0,0,,No!
+Dialogue: 0,0:17:56.58,0:17:57.83,Default,,0,0,0,,Don't worry!
+Dialogue: 0,0:17:58.33,0:18:00.79,Default,,0,0,0,,Gerd-{\i1}chan{\i0}, you're safe with me!
+Dialogue: 0,0:18:04.08,0:18:06.25,Default,,0,0,0,,Gum-Gum...
+Dialogue: 0,0:18:09.34,0:18:10.34,Default,,0,0,0,,...Balloon!
+Dialogue: 0,0:18:15.68,0:18:16.76,Default,,0,0,0,,Straw Hat!
+Dialogue: 0,0:18:27.61,0:18:29.53,Default,,0,0,0,,Are you okay, Gerd-{\i1}chan{\i0}?
+Dialogue: 0,0:18:29.65,0:18:31.69,Default,,0,0,0,,Yeah, barely.
+Dialogue: 0,0:18:31.74,0:18:33.11,Default,,0,0,0,,Where are Hajrudin and the others?!
+Dialogue: 0,0:18:33.24,0:18:34.45,Default,,0,0,0,,Oops...
+Dialogue: 0,0:18:39.08,0:18:41.00,Default,,0,0,0,,But thank you.
+Dialogue: 0,0:18:41.12,0:18:43.21,Default,,0,0,0,,We did end up with some serious injuries,
+Dialogue: 0,0:18:43.25,0:18:44.96,Default,,0,0,0,,but we would've died on the spot otherwise.
+Dialogue: 0,0:18:45.08,0:18:47.21,Default,,0,0,0,,I'm glad to help.
+Dialogue: 0,0:18:47.34,0:18:51.13,Default,,0,0,0,,A death like that\Nis anything but honorable.
+Dialogue: 0,0:18:51.26,0:18:54.72,Default,,0,0,0,,We rushed here.\NI'm glad we made it in time.
+Dialogue: 0,0:18:54.76,0:18:58.97,Default,,0,0,0,,Whatever you do,\Njust don't free Loki, Straw Hat!
+Dialogue: 0,0:18:59.10,0:19:00.14,Default,,0,0,0,,What?
+Dialogue: 0,0:19:00.51,0:19:02.64,Default,,0,0,0,,I made Rodo spit it all out.
+Dialogue: 0,0:19:02.77,0:19:04.73,Default,,0,0,0,,Sorry, Ultrarare Luffy.
+Dialogue: 0,0:19:04.85,0:19:07.31,Default,,0,0,0,,You can't trust Loki!
+Dialogue: 0,0:19:07.90,0:19:12.53,Default,,0,0,0,,He is cunning, brutal, insidious,\Nand irredeemably evil.
+Dialogue: 0,0:19:13.07,0:19:16.11,Default,,0,0,0,,We've known him since he was a kid.
+Dialogue: 0,0:19:16.78,0:19:20.87,Default,,0,0,0,,If he tells you what you want to hear,\Nhe's plotting something.
+Dialogue: 0,0:19:20.91,0:19:22.58,Default,,0,0,0,,He's a monster...
+Dialogue: 0,0:19:22.62,0:19:25.21,Default,,0,0,0,,...who wouldn't hesitate\Nto kill his own friend.
+Dialogue: 0,0:19:25.25,0:19:28.25,Default,,0,0,0,,He is an enemy of the world!
+Dialogue: 0,0:19:31.63,0:19:33.34,Default,,0,0,0,,Please understand.
+Dialogue: 0,0:19:33.38,0:19:34.72,Default,,0,0,0,,Straw Hat!
+Dialogue: 0,0:19:38.05,0:19:39.26,Default,,0,0,0,,Well...
+Dialogue: 0,0:19:39.68,0:19:41.93,Default,,0,0,0,,It's a little too late...
+Dialogue: 0,0:19:50.27,0:19:51.11,Default,,0,0,0,,What?!
+Dialogue: 0,0:19:52.19,0:19:53.03,Default,,0,0,0,,What?!
+Dialogue: 0,0:20:25.64,0:20:26.93,Default,,0,0,0,,Loki!
+Dialogue: 0,0:20:27.06,0:20:28.14,Default,,0,0,0,,What?!
+Dialogue: 0,0:20:30.69,0:20:33.77,Default,,0,0,0,,I thought you were passed out...
+Dialogue: 0,0:20:58.13,0:21:01.93,Default,,0,0,0,,Loki! Drop Ragnir!
+Dialogue: 0,0:21:34.13,0:21:37.80,Default,,0,0,0,,{\i1}Here I am straining both my eyes{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,Default,,0,0,0,,{\i1}And checking where I am standing right now{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,Default,,0,0,0,,{\i1}With my brain consumed\NBy all the delusion and despair{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,Default,,0,0,0,,{\i1}I'm always bound to be a little off somehow{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,Default,,0,0,0,,{\i1}The things that come up vividly{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,Default,,0,0,0,,{\i1}Are always the cruel memories{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,Default,,0,0,0,,{\i1}I gather up the scraps\NOf the simple boredom of my life{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,Default,,0,0,0,,{\i1}I might turn into somebody else but me{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,Default,,0,0,0,,{\i1}I wonder which future\NWould fit someone like me now{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,Default,,0,0,0,,{\i1}From here on\NNo matter how hard I try to strain my eyes{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,Default,,0,0,0,,{\i1}I'll still see nothing anyhow{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,Default,,0,0,0,,{\i1}I'm riding the headwind{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,Default,,0,0,0,,{\i1}I pour it into the tear of destiny{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,Default,,0,0,0,,{\i1}As I split all the false fantasies apart{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,Default,,0,0,0,,{\i1}And everyone's{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,Default,,0,0,0,,{\i1}Piling up their own life-or-death reality\NAll the time just like that{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,Default,,0,0,0,,{\i1}Then tomorrow comes way too loud{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,Default,,0,0,0,,{\i1}Leaving no time even just to pray{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,Default,,0,0,0,,{\i1}And that future we see{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,Default,,0,0,0,,{\i1}It all belongs to me{\i0}
+Dialogue: 0,0:23:04.34,0:23:06.76,Default,,0,0,0,,{\i1}Thunderous rumbling and spreading flames!{\i0}
+Dialogue: 0,0:23:06.80,0:23:11.27,Default,,0,0,0,,{\i1}As chaos sweeps the land,\Nchildren suddenly fall asleep.{\i0}
+Dialogue: 0,0:23:11.31,0:23:15.31,Default,,0,0,0,,{\i1}While Robin and Chopper reel from the anomaly,\Na huge procession of giant monsters...{\i0}
+Dialogue: 0,0:23:15.35,0:23:16.98,Default,,0,0,0,,{\i1}...suddenly looms before them.{\i0}
+Dialogue: 0,0:23:17.56,0:23:20.77,Default,,0,0,0,,{\i1}What is the true nature of\Nthis new threat attacking Elbaph?{\i0}
+Dialogue: 0,0:23:20.90,0:23:22.44,Default,,0,0,0,,On the next episode of ONE PIECE!
+Dialogue: 0,0:23:22.48,0:23:25.99,Default,,0,0,0,,"Monsters Appear in Elbaph -\N'What I Fear Most'"
+Dialogue: 0,0:23:26.03,0:23:30.62,Default,,0,0,0,,I'm gonna be King of the Pirates!
+Dialogue: 0,0:03:12.61,0:03:17.41,On Top ZH,,0,0,100,,{\an8\pos(320,100)}寶樹亞當參觀行
+Dialogue: 0,0:03:44.06,0:03:46.73,On Top ZH,,0,0,100,,{\an8\pos(320,100)}亞當
+Dialogue: 0,0:03:46.77,0:03:49.10,On Top ZH,,0,0,100,,{\an8\pos(320,100)}住宅區
+Dialogue: 0,0:10:25.46,0:10:30.26,On Top ZH,,0,0,100,,{\an8\pos(320,100)}海象學校
+Dialogue: 0,0:12:10.15,0:12:14.90,On Top ZH,,0,0,100,,{\an8\pos(320,100)}地下世界
+Dialogue: 0,0:00:11.68,0:00:14.97,Default ZH,,0,0,0,,{\i1}奔跑吧，直到抵達{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default ZH,,0,0,0,,{\i1}直到抵達你身邊{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default ZH,,0,0,0,,{\i1}清澈湛藍的大海{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default ZH,,0,0,0,,{\i1}奇蹟的碎片{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default ZH,,0,0,0,,{\i1}我們邂逅的事物\N多得超乎想像{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default ZH,,0,0,0,,{\i1}旅途中的每一步{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default ZH,,0,0,0,,{\i1}終點依然遙不可見{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default ZH,,0,0,0,,{\i1}但我們什麼都能跨越{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default ZH,,0,0,0,,{\i1}只為了看見你的笑容{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default ZH,,0,0,0,,{\i1}若是猶豫，我們便無法閃耀{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default ZH,,0,0,0,,{\i1}我們甚至努力克服了自己的弱點{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default ZH,,0,0,0,,{\i1}真心全力以赴的我們{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default ZH,,0,0,0,,{\i1}始終都沒有改變{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default ZH,,0,0,0,,{\i1}奔跑吧{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default ZH,,0,0,0,,{\i1}直到抵達\N直到抵達你身邊，嘿{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default ZH,,0,0,0,,{\i1}稱不上傳說？\N沒問題！這樣就好！{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default ZH,,0,0,0,,{\i1}直到能歡笑的那一天\N追隨閃耀的地圖{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default ZH,,0,0,0,,{\i1}所以，不再猶豫，戰士\N一切都會沒事的{\i0}
+Dialogue: 0,0:01:44.10,0:01:45.52,Default ZH,,0,0,0,,看看你身後。
+Dialogue: 0,0:01:45.56,0:01:48.44,Default ZH,,0,0,0,,鑰匙已經到手了。
+Dialogue: 0,0:01:52.28,0:01:55.62,Default ZH,,0,0,0,,等你們要離開這裡的時候，\N如果艾爾巴夫還完好無損的話，
+Dialogue: 0,0:01:56.91,0:01:59.20,Default ZH,,0,0,0,,就來找我吧。
+Dialogue: 0,0:02:01.54,0:02:07.38,Default ZH,,0,0,0,,{\i1}「萬惡的罪人──\N地下世界的洛基被釋放？！」{\i0}
+Dialogue: 0,0:02:25.48,0:02:28.86,Default ZH,,0,0,0,,巨大的鑽石、黃金或珍珠！
+Dialogue: 0,0:02:29.44,0:02:32.69,Default ZH,,0,0,0,,我就是以為那裡會有寶藏，\N才在那座超大的城堡裡走來走去的！
+Dialogue: 0,0:02:32.74,0:02:35.11,Default ZH,,0,0,0,,我的目的就只有那個！
+Dialogue: 0,0:02:36.03,0:02:40.08,Default ZH,,0,0,0,,我對那個叫洛基的怪物\N一點興趣都沒有！
+Dialogue: 0,0:02:40.20,0:02:42.16,Default ZH,,0,0,0,,洛、洛基？
+Dialogue: 0,0:02:42.29,0:02:43.04,Default ZH,,0,0,0,,鑽石？
+Dialogue: 0,0:02:43.16,0:02:45.79,Default ZH,,0,0,0,,啊，不不不，沒什麼啦。
+Dialogue: 0,0:02:45.83,0:02:47.33,Default ZH,,0,0,0,,你們需要好好休息。
+Dialogue: 0,0:02:47.38,0:02:49.00,Default ZH,,0,0,0,,快睡吧。
+Dialogue: 0,0:02:49.13,0:02:50.38,Default ZH,,0,0,0,,好。
+Dialogue: 0,0:02:54.05,0:02:57.34,Default ZH,,0,0,0,,拜託你，超稀有娜美！\N這件事別在這裡說嘛。
+Dialogue: 0,0:02:57.47,0:03:00.06,Default ZH,,0,0,0,,沒想到我居然要空手而回！
+Dialogue: 0,0:03:00.18,0:03:04.06,Default ZH,,0,0,0,,超稀有娜美！不該說的事\N你說得太多了啦！
+Dialogue: 0,0:03:05.85,0:03:08.52,Default ZH,,0,0,0,,--寶藏！\N--超稀有娜美！
+Dialogue: 0,0:03:20.37,0:03:23.62,Default ZH,,0,0,0,,這裡可看的東西比我想像的還多。
+Dialogue: 0,0:03:23.66,0:03:25.96,Default ZH,,0,0,0,,真不敢相信這些全都是亞當的一部分！
+Dialogue: 0,0:03:26.92,0:03:27.92,Default ZH,,0,0,0,,小心！
+Dialogue: 0,0:03:28.38,0:03:29.75,Default ZH,,0,0,0,,掉下去就糟了。
+Dialogue: 0,0:03:29.88,0:03:31.34,Default ZH,,0,0,0,,謝謝妳，莉普莉。
+Dialogue: 0,0:03:39.43,0:03:44.02,Default ZH,,0,0,0,,我們生活在一棵\N巨大亞當樹的枝幹上。
+Dialogue: 0,0:03:44.06,0:03:48.73,Default ZH,,0,0,0,,所以每一根樹枝\N都有它自己悠久的歷史。
+Dialogue: 0,0:03:49.52,0:03:50.81,Default ZH,,0,0,0,,你們看那邊。
+Dialogue: 0,0:03:53.94,0:03:55.44,Default ZH,,0,0,0,,那是……！
+Dialogue: 0,0:03:55.57,0:04:00.07,Default ZH,,0,0,0,,在那根樹枝的末端，\N以前有一座叫做豪根的村子。
+Dialogue: 0,0:04:00.20,0:04:02.33,Default ZH,,0,0,0,,什麼？！村子？！
+Dialogue: 0,0:04:02.45,0:04:06.54,Default ZH,,0,0,0,,有一天，雷擊中了村子，\N引發了火災。
+Dialogue: 0,0:04:06.58,0:04:10.13,Default ZH,,0,0,0,,樹枝太老的話，\N火是不可能撲滅的。
+Dialogue: 0,0:04:10.79,0:04:13.84,Default ZH,,0,0,0,,所以，為了不讓火勢\N蔓延到其他樹枝，
+Dialogue: 0,0:04:13.88,0:04:16.59,Default ZH,,0,0,0,,他們就從那裡\N連同村子一起把樹枝砍斷了。
+Dialogue: 0,0:04:16.72,0:04:18.26,Default ZH,,0,0,0,,連同村子一起？
+Dialogue: 0,0:04:18.93,0:04:20.64,Default ZH,,0,0,0,,真不敢相信。
+Dialogue: 0,0:04:22.97,0:04:25.39,Default ZH,,0,0,0,,那一定是個痛苦的決定。
+Dialogue: 0,0:04:25.85,0:04:28.14,Default ZH,,0,0,0,,就算是亞當，一旦老了……
+Dialogue: 0,0:04:29.10,0:04:30.81,Default ZH,,0,0,0,,原來如此……
+Dialogue: 0,0:04:30.94,0:04:33.82,Default ZH,,0,0,0,,那或許就是艾爾巴夫的弱點。
+Dialogue: 0,0:04:33.86,0:04:35.78,Default ZH,,0,0,0,,火和雷。
+Dialogue: 0,0:04:53.08,0:04:54.38,Default ZH,,0,0,0,,謝啦！
+Dialogue: 0,0:04:55.71,0:04:58.01,Default ZH,,0,0,0,,嗚呼……
+Dialogue: 0,0:04:58.05,0:05:02.14,Default ZH,,0,0,0,,娜美！妳跑到哪裡企了？！
+Dialogue: 0,0:05:02.68,0:05:04.60,Default ZH,,0,0,0,,你整張臉都紅通通的！
+Dialogue: 0,0:05:04.64,0:05:06.93,Default ZH,,0,0,0,,你根本完全醉了嘛。
+Dialogue: 0,0:05:07.06,0:05:10.19,Default ZH,,0,0,0,,我、我到處都找不到魯呼和索囉……
+Dialogue: 0,0:05:10.23,0:05:13.31,Default ZH,,0,0,0,,你們錯過了\N超～厲害的場面餒。
+Dialogue: 0,0:05:14.61,0:05:16.57,Default ZH,,0,0,0,,魯夫和索隆……
+Dialogue: 0,0:05:17.36,0:05:18.53,Default ZH,,0,0,0,,……大概跑去探險了吧。
+Dialogue: 0,0:05:18.65,0:05:22.61,Default ZH,,0,0,0,,好～好～！不錯喔。
+Dialogue: 0,0:05:24.32,0:05:25.53,Default ZH,,0,0,0,,嗚呼。
+Dialogue: 0,0:05:25.58,0:05:28.75,Default ZH,,0,0,0,,亞魯爾！這位係我們的天才航海士。
+Dialogue: 0,0:05:28.87,0:05:30.25,Default ZH,,0,0,0,,別這樣啦……
+Dialogue: 0,0:05:30.37,0:05:33.79,Default ZH,,0,0,0,,喔，真是個美人。
+Dialogue: 0,0:05:33.92,0:05:36.21,Default ZH,,0,0,0,,喂，你這個色老頭。
+Dialogue: 0,0:05:36.25,0:05:41.09,Default ZH,,0,0,0,,我看你對每個人都這樣說吧！
+Dialogue: 0,0:05:41.22,0:05:43.05,Default ZH,,0,0,0,,你怎麼敢這樣說！
+Dialogue: 0,0:05:43.18,0:05:45.76,Default ZH,,0,0,0,,亞魯爾族長才不會做那種事。
+Dialogue: 0,0:05:47.60,0:05:51.73,Default ZH,,0,0,0,,那你喜歡哪種類型？
+Dialogue: 0,0:05:51.85,0:05:53.60,Default ZH,,0,0,0,,類型？
+Dialogue: 0,0:05:57.07,0:05:59.28,Default ZH,,0,0,0,,年紀比我大的女人。
+Dialogue: 0,0:05:59.86,0:06:01.49,Default ZH,,0,0,0,,根本沒有人比你還老啦！
+Dialogue: 0,0:06:01.61,0:06:03.24,Default ZH,,0,0,0,,好痛！
+Dialogue: 0,0:06:03.36,0:06:05.16,Default ZH,,0,0,0,,亞魯爾族長！
+Dialogue: 0,0:06:05.28,0:06:07.45,Default ZH,,0,0,0,,亞魯爾族長！
+Dialogue: 0,0:06:07.58,0:06:10.54,Default ZH,,0,0,0,,你是全世界最老的耶！
+Dialogue: 0,0:06:12.04,0:06:15.29,Default ZH,,0,0,0,,喂，騙人布！\N不准碰亞魯爾族長的劍！
+Dialogue: 0,0:06:15.42,0:06:16.75,Default ZH,,0,0,0,,吵屎了，多利～！
+Dialogue: 0,0:06:17.25,0:06:21.84,Default ZH,,0,0,0,,喂，難道沒有人有勇氣\N拔出這把王者之劍嗎？！
+Dialogue: 0,0:06:21.97,0:06:25.51,Default ZH,,0,0,0,,別拔啊！他會失血而死的！
+Dialogue: 0,0:06:29.76,0:06:31.98,Default ZH,,0,0,0,,來嘛，大個子！
+Dialogue: 0,0:06:32.02,0:06:34.52,Default ZH,,0,0,0,,我會給你一大筆獎賞喔！
+Dialogue: 0,0:06:37.73,0:06:39.44,Default ZH,,0,0,0,,真是的……
+Dialogue: 0,0:06:43.70,0:06:45.70,Default ZH,,0,0,0,,{\i1}骨頭！骨頭！{\i0}
+Dialogue: 0,0:06:45.74,0:06:48.37,Default ZH,,0,0,0,,{\i1}骨頭！骨頭！骨頭！{\i0}
+Dialogue: 0,0:06:50.70,0:06:52.91,Default ZH,,0,0,0,,耶！
+Dialogue: 0,0:06:54.00,0:06:58.08,Default ZH,,0,0,0,,騙人布喝醉了以後好開～心喔！
+Dialogue: 0,0:06:58.21,0:06:59.84,Default ZH,,0,0,0,,你也是啊！
+Dialogue: 0,0:07:05.30,0:07:06.55,Default ZH,,0,0,0,,不過……
+Dialogue: 0,0:07:06.59,0:07:08.18,Default ZH,,0,0,0,,……也不能怪他。
+Dialogue: 0,0:07:08.55,0:07:10.64,Default ZH,,0,0,0,,因為這是他的夢想……
+Dialogue: 0,0:07:11.18,0:07:12.68,Default ZH,,0,0,0,,……來到這裡。
+Dialogue: 0,0:07:12.81,0:07:16.81,Default ZH,,0,0,0,,是啊，看得出來。\N我從來沒看過他那麼開心。
+Dialogue: 0,0:07:16.94,0:07:19.52,Default ZH,,0,0,0,,那我要把劍拔出來！
+Dialogue: 0,0:07:19.56,0:07:23.49,Default ZH,,0,0,0,,我要成為勇敢的海……\N海上戰士！
+Dialogue: 0,0:07:34.79,0:07:37.37,Default ZH,,0,0,0,,你還太年輕了啦！
+Dialogue: 0,0:07:38.75,0:07:41.88,Default ZH,,0,0,0,,我已經確認娜美小姐平安無事了，可是……
+Dialogue: 0,0:07:45.34,0:07:46.59,Default ZH,,0,0,0,,嗯？
+Dialogue: 0,0:07:48.09,0:07:50.60,Default ZH,,0,0,0,,格爾德在哪裡？
+Dialogue: 0,0:07:58.40,0:08:00.06,Default ZH,,0,0,0,,目前，
+Dialogue: 0,0:08:00.11,0:08:03.27,Default ZH,,0,0,0,,他們的傷勢還沒有危及性命。
+Dialogue: 0,0:08:03.32,0:08:05.53,Default ZH,,0,0,0,,可是他的四肢都有壓迫性骨折。
+Dialogue: 0,0:08:05.57,0:08:09.24,Default ZH,,0,0,0,,至於這一位，\N是被尖銳物體造成的外傷。
+Dialogue: 0,0:08:09.28,0:08:13.99,Default ZH,,0,0,0,,還是說，是人類那種\N範圍小卻強力的一擊造成的？
+Dialogue: 0,0:08:15.58,0:08:20.67,Default ZH,,0,0,0,,兩名城堡守衛同時受這麼重的傷，\N這可不正常。
+Dialogue: 0,0:08:21.50,0:08:24.46,Default ZH,,0,0,0,,到底發生了什麼事？全都告訴我！
+Dialogue: 0,0:08:26.80,0:08:29.59,Default ZH,,0,0,0,,不不，我什麼都不知道……
+Dialogue: 0,0:08:29.72,0:08:30.97,Default ZH,,0,0,0,,真的嗎？
+Dialogue: 0,0:08:31.09,0:08:32.93,Default ZH,,0,0,0,,是的，真的。
+Dialogue: 0,0:08:32.97,0:08:36.47,Default ZH,,0,0,0,,我是為了替我的積木城堡找靈感，\N才去那裡觀光的。
+Dialogue: 0,0:08:36.52,0:08:38.56,Default ZH,,0,0,0,,可是不知道為什麼，\N城門被破壞了。
+Dialogue: 0,0:08:38.60,0:08:40.94,Default ZH,,0,0,0,,守衛們也都受了這樣的傷！
+Dialogue: 0,0:08:42.69,0:08:44.23,Default ZH,,0,0,0,,你流了好多汗。
+Dialogue: 0,0:08:44.27,0:08:45.57,Default ZH,,0,0,0,,今天很熱嗎？
+Dialogue: 0,0:08:45.69,0:08:46.65,Default ZH,,0,0,0,,什麼？！
+Dialogue: 0,0:08:47.15,0:08:49.40,Default ZH,,0,0,0,,不，我……
+Dialogue: 0,0:08:51.74,0:08:55.58,Default ZH,,0,0,0,,{\i1}我們在找解放洛基的鑰匙這種事，\N我死都不能說出口！{\i0}
+Dialogue: 0,0:08:58.33,0:09:01.88,Default ZH,,0,0,0,,{\i1}可是我好想一直被她這樣瞪著！{\i0}
+Dialogue: 0,0:09:02.00,0:09:06.25,Default ZH,,0,0,0,,好吧。既然你不肯說，\N我就叫醒守衛問他們。
+Dialogue: 0,0:09:06.38,0:09:08.84,Default ZH,,0,0,0,,不行啦！讓他們休息吧。
+Dialogue: 0,0:09:08.97,0:09:11.59,Default ZH,,0,0,0,,那我就去向亞魯爾族長報告。
+Dialogue: 0,0:09:12.64,0:09:16.06,Default ZH,,0,0,0,,我覺得破壞這麼棒的宴會\N不太好吧！
+Dialogue: 0,0:09:16.10,0:09:20.06,Default ZH,,0,0,0,,要是帶來沒有根據的恐慌，\N會把大家的興致全都毀了……
+Dialogue: 0,0:09:20.10,0:09:22.31,Default ZH,,0,0,0,,……而且還是在宴會進行到一半的時候！
+Dialogue: 0,0:09:25.65,0:09:30.24,Default ZH,,0,0,0,,等守衛們醒來，\N我會問他們發生了什麼事，
+Dialogue: 0,0:09:30.28,0:09:32.32,Default ZH,,0,0,0,,然後再告訴大家。
+Dialogue: 0,0:09:34.16,0:09:35.20,Default ZH,,0,0,0,,好吧。
+Dialogue: 0,0:09:35.83,0:09:38.24,Default ZH,,0,0,0,,那就交給你了。
+Dialogue: 0,0:09:38.37,0:09:40.71,Default ZH,,0,0,0,,包在我身上！
+Dialogue: 0,0:09:43.92,0:09:47.50,Default ZH,,0,0,0,,{\i1}我得撐到超稀有魯夫\N和超稀有索隆回來才行。{\i0}
+Dialogue: 0,0:09:47.96,0:09:51.05,Default ZH,,0,0,0,,{\i1}要是他們知道洛基被解放了，\N我就會被當成共犯。{\i0}
+Dialogue: 0,0:09:51.09,0:09:56.76,Default ZH,,0,0,0,,{\i1}我一直都希望洛基被解放，\N然後離開這座島！{\i0}
+Dialogue: 0,0:09:56.81,0:09:59.43,Default ZH,,0,0,0,,{\i1}就算他到國外去大鬧，我也無所謂！{\i0}
+Dialogue: 0,0:10:01.94,0:10:03.56,Default ZH,,0,0,0,,{\i1}可是有一件事讓我很擔心。{\i0}
+Dialogue: 0,0:10:03.60,0:10:07.57,Default ZH,,0,0,0,,{\i1}就是放任那個長得像紅髮的入侵者\N四處亂晃……{\i0}
+Dialogue: 0,0:10:15.91,0:10:17.70,Default ZH,,0,0,0,,給我老實說！
+Dialogue: 0,0:10:17.74,0:10:19.74,Default ZH,,0,0,0,,你知道些什麼對吧？！
+Dialogue: 0,0:10:20.20,0:10:22.79,Default ZH,,0,0,0,,好大的獎品！
+Dialogue: 0,0:10:34.26,0:10:35.72,Default ZH,,0,0,0,,沒射中！
+Dialogue: 0,0:10:35.84,0:10:38.43,Default ZH,,0,0,0,,換我了！
+Dialogue: 0,0:10:43.06,0:10:44.52,Default ZH,,0,0,0,,瞄準目標。
+Dialogue: 0,0:10:44.64,0:10:45.48,Default ZH,,0,0,0,,好。
+Dialogue: 0,0:10:46.56,0:10:48.69,Default ZH,,0,0,0,,我是德勞格！
+Dialogue: 0,0:10:53.11,0:10:55.20,Default ZH,,0,0,0,,找到你了，德勞格！
+Dialogue: 0,0:10:58.91,0:11:00.33,Default ZH,,0,0,0,,準備好了嗎？
+Dialogue: 0,0:11:15.51,0:11:17.18,Default ZH,,0,0,0,,來囉！
+Dialogue: 0,0:11:19.18,0:11:21.01,Default ZH,,0,0,0,,你往哪裡丟啊，馬格？！
+Dialogue: 0,0:11:21.14,0:11:22.72,Default ZH,,0,0,0,,抱歉抱歉！
+Dialogue: 0,0:11:26.90,0:11:28.19,Default ZH,,0,0,0,,--耶！\N--你成功了！
+Dialogue: 0,0:11:37.24,0:11:38.45,Default ZH,,0,0,0,,嗯？
+Dialogue: 0,0:11:39.37,0:11:40.83,Default ZH,,0,0,0,,小小的人類？
+Dialogue: 0,0:11:40.95,0:11:42.58,Default ZH,,0,0,0,,你們這些人……
+Dialogue: 0,0:11:43.33,0:11:44.37,Default ZH,,0,0,0,,是誰啊？
+Dialogue: 0,0:12:32.50,0:12:35.76,Default ZH,,0,0,0,,喂，魯夫！\N這跟你說的完全不一樣啊。
+Dialogue: 0,0:12:35.88,0:12:38.42,Default ZH,,0,0,0,,我離開的時候不是這樣的！
+Dialogue: 0,0:12:39.09,0:12:41.18,Default ZH,,0,0,0,,還有那些動物……
+Dialogue: 0,0:12:41.55,0:12:43.64,Default ZH,,0,0,0,,牠們是怎麼回事？
+Dialogue: 0,0:12:55.65,0:12:57.11,Default ZH,,0,0,0,,洛基！
+Dialogue: 0,0:12:57.15,0:12:58.65,Default ZH,,0,0,0,,發生什麼事了？！
+Dialogue: 0,0:12:58.70,0:12:59.90,Default ZH,,0,0,0,,是誰幹的？！
+Dialogue: 0,0:13:09.62,0:13:12.75,Default ZH,,0,0,0,,這個巨人還真大。
+Dialogue: 0,0:13:13.25,0:13:15.55,Default ZH,,0,0,0,,洛基！回答我！
+Dialogue: 0,0:13:15.59,0:13:17.30,Default ZH,,0,0,0,,你看，是鑰匙！
+Dialogue: 0,0:13:17.34,0:13:18.42,Default ZH,,0,0,0,,我帶來給你了！
+Dialogue: 0,0:13:28.85,0:13:30.69,Default ZH,,0,0,0,,他還有呼吸。
+Dialogue: 0,0:13:30.81,0:13:32.02,Default ZH,,0,0,0,,太好了。
+Dialogue: 0,0:13:34.06,0:13:35.19,Default ZH,,0,0,0,,喂！
+Dialogue: 0,0:13:41.28,0:13:45.16,Default ZH,,0,0,0,,現在還不能放他。\N我們不是這樣說好的，魯夫！
+Dialogue: 0,0:13:45.66,0:13:48.62,Default ZH,,0,0,0,,他傷得這麼重！\N根本不可能大鬧啦！
+Dialogue: 0,0:13:50.96,0:13:55.13,Default ZH,,0,0,0,,索隆！幫我解開他的手銬……
+Dialogue: 0,0:13:57.71,0:14:00.21,Default ZH,,0,0,0,,那些手銬應該是海樓石做的吧。
+Dialogue: 0,0:14:03.63,0:14:05.05,Default ZH,,0,0,0,,可惡！
+Dialogue: 0,0:14:07.47,0:14:08.43,Default ZH,,0,0,0,,再試一次！
+Dialogue: 0,0:14:08.56,0:14:10.64,Default ZH,,0,0,0,,魯夫，冷靜點。
+Dialogue: 0,0:14:11.35,0:14:12.23,Default ZH,,0,0,0,,還不行。
+Dialogue: 0,0:14:12.27,0:14:15.48,Default ZH,,0,0,0,,等我聽完他要說的話再說。
+Dialogue: 0,0:14:15.61,0:14:17.94,Default ZH,,0,0,0,,這個巨人快死了！
+Dialogue: 0,0:14:17.98,0:14:19.44,Default ZH,,0,0,0,,我們得救他啊！
+Dialogue: 0,0:14:19.57,0:14:22.61,Default ZH,,0,0,0,,我就跟你說了，\N我沒有義務那麼做！
+Dialogue: 0,0:14:22.65,0:14:27.49,Default ZH,,0,0,0,,我連話都沒跟他說過，\N聽到的全是關於他的壞話！
+Dialogue: 0,0:14:29.33,0:14:30.75,Default ZH,,0,0,0,,我只知道……
+Dialogue: 0,0:14:30.79,0:14:34.67,Default ZH,,0,0,0,,……要是這個跟奧茲一樣大的巨人\N大鬧起來，
+Dialogue: 0,0:14:34.71,0:14:39.42,Default ZH,,0,0,0,,就連艾爾巴夫\N也一定會陷入危險。
+Dialogue: 0,0:14:40.00,0:14:43.34,Default ZH,,0,0,0,,你難道不在乎\N這個國家會變成怎樣嗎？！
+Dialogue: 0,0:14:48.76,0:14:50.47,Default ZH,,0,0,0,,這個嘛……
+Dialogue: 0,0:14:51.14,0:14:52.39,Default ZH,,0,0,0,,你在那邊等著！
+Dialogue: 0,0:14:52.52,0:14:53.23,Default ZH,,0,0,0,,什麼？
+Dialogue: 0,0:15:01.65,0:15:04.03,Default ZH,,0,0,0,,喂！你在幹嘛啊，索隆？！
+Dialogue: 0,0:15:10.12,0:15:11.41,Default ZH,,0,0,0,,你沒事吧，洛基？！
+Dialogue: 0,0:15:18.63,0:15:20.92,Default ZH,,0,0,0,,他的傷和血都是真的。
+Dialogue: 0,0:15:20.96,0:15:22.76,Default ZH,,0,0,0,,看起來不像是在演戲。
+Dialogue: 0,0:15:25.42,0:15:27.51,Default ZH,,0,0,0,,魯夫，把鑰匙給我！
+Dialogue: 0,0:15:28.72,0:15:29.89,Default ZH,,0,0,0,,好、好……
+Dialogue: 0,0:15:34.18,0:15:36.56,Default ZH,,0,0,0,,你到底想幹什麼……
+Dialogue: 0,0:15:40.69,0:15:42.28,Default ZH,,0,0,0,,他死掉了！
+Dialogue: 0,0:15:42.40,0:15:45.24,Default ZH,,0,0,0,,如果他死了，那就是他的命。
+Dialogue: 0,0:15:45.36,0:15:47.16,Default ZH,,0,0,0,,你好過分！
+Dialogue: 0,0:15:52.03,0:15:53.87,Default ZH,,0,0,0,,我們要解開他的手銬。
+Dialogue: 0,0:15:53.91,0:15:57.62,Default ZH,,0,0,0,,不過他的一隻腳\N要留著海樓石。
+Dialogue: 0,0:15:58.08,0:16:00.46,Default ZH,,0,0,0,,等他醒來，我們再談。
+Dialogue: 0,0:16:00.59,0:16:01.84,Default ZH,,0,0,0,,知道了。
+Dialogue: 0,0:16:02.25,0:16:04.30,Default ZH,,0,0,0,,要不要把喬巴帶來？
+Dialogue: 0,0:16:04.42,0:16:07.76,Default ZH,,0,0,0,,不行，圖書館離這裡太遠了。
+Dialogue: 0,0:16:08.38,0:16:11.47,Default ZH,,0,0,0,,在舉辦宴會的村子裡\N一定有醫生。
+Dialogue: 0,0:16:15.52,0:16:19.15,Default ZH,,0,0,0,,可是如果我們去找醫生，\N被發現在放洛基的話，
+Dialogue: 0,0:16:19.19,0:16:20.98,Default ZH,,0,0,0,,我們會被趕出去的。
+Dialogue: 0,0:16:21.11,0:16:24.40,Default ZH,,0,0,0,,被趕出去就被趕出去吧。\N就這麼辦。
+Dialogue: 0,0:16:24.44,0:16:26.15,Default ZH,,0,0,0,,我去找醫生。
+Dialogue: 0,0:16:26.19,0:16:28.61,Default ZH,,0,0,0,,還有我們也需要一些肉。
+Dialogue: 0,0:16:28.65,0:16:30.49,Default ZH,,0,0,0,,他得吃東西才能恢復。
+Dialogue: 0,0:16:32.16,0:16:34.41,Default ZH,,0,0,0,,那邊不是有很多肉嗎？
+Dialogue: 0,0:16:35.54,0:16:37.33,Default ZH,,0,0,0,,不准你再說那種話！
+Dialogue: 0,0:16:37.37,0:16:39.79,Default ZH,,0,0,0,,牠們是我的朋友！
+Dialogue: 0,0:16:39.83,0:16:42.08,Default ZH,,0,0,0,,我要去山裡\N打點獵物回來！
+Dialogue: 0,0:16:42.21,0:16:43.42,Default ZH,,0,0,0,,肉就是肉啊。
+Dialogue: 0,0:16:43.54,0:16:46.76,Default ZH,,0,0,0,,有感情的動物是不能吃的！
+Dialogue: 0,0:16:47.22,0:16:50.38,Default ZH,,0,0,0,,好啦！抱歉，是我不對。
+Dialogue: 0,0:16:50.84,0:16:52.68,Default ZH,,0,0,0,,首先是醫生。
+Dialogue: 0,0:16:52.72,0:16:53.72,Default ZH,,0,0,0,,你待在這裡。
+Dialogue: 0,0:16:53.85,0:16:54.81,Default ZH,,0,0,0,,好。
+Dialogue: 0,0:17:08.32,0:17:10.40,Default ZH,,0,0,0,,我們死定了！
+Dialogue: 0,0:17:10.91,0:17:14.12,Default ZH,,0,0,0,,島雲在地下世界會消失啊！
+Dialogue: 0,0:17:14.24,0:17:17.08,Default ZH,,0,0,0,,我們只需要一點點浮力就好！
+Dialogue: 0,0:17:17.20,0:17:19.16,Default ZH,,0,0,0,,為什麼我們不搭升降梯啊？
+Dialogue: 0,0:17:19.29,0:17:21.62,Default ZH,,0,0,0,,根本沒時間搭升降梯啦！
+Dialogue: 0,0:17:21.75,0:17:23.46,Default ZH,,0,0,0,,這是緊急狀況！
+Dialogue: 0,0:17:23.58,0:17:26.67,Default ZH,,0,0,0,,要是洛基被放出來，那就慘了！
+Dialogue: 0,0:17:29.01,0:17:32.59,Default ZH,,0,0,0,,島雲都沒了，\N我們現在也停不下來了！
+Dialogue: 0,0:17:34.68,0:17:35.93,Default ZH,,0,0,0,,他在那裡！
+Dialogue: 0,0:17:35.97,0:17:38.02,Default ZH,,0,0,0,,洛基還被綁著！
+Dialogue: 0,0:17:38.60,0:17:40.81,Default ZH,,0,0,0,,可是情況不太妙！\N我們要死了！
+Dialogue: 0,0:17:40.85,0:17:43.94,Default ZH,,0,0,0,,抱歉，各位！是我判斷錯誤！
+Dialogue: 0,0:17:44.06,0:17:47.90,Default ZH,,0,0,0,,我不怪你！\N你是為了拯救艾爾巴夫才做出決定的！
+Dialogue: 0,0:17:48.03,0:17:49.53,Default ZH,,0,0,0,,永別了，我的人生！
+Dialogue: 0,0:17:49.65,0:17:51.15,Default ZH,,0,0,0,,要撞上了！
+Dialogue: 0,0:17:51.28,0:17:52.91,Default ZH,,0,0,0,,不要啊！
+Dialogue: 0,0:17:56.58,0:17:57.83,Default ZH,,0,0,0,,別擔心！
+Dialogue: 0,0:17:58.33,0:18:00.79,Default ZH,,0,0,0,,格爾德，有我在妳就安全了！
+Dialogue: 0,0:18:04.08,0:18:06.25,Default ZH,,0,0,0,,橡膠……
+Dialogue: 0,0:18:09.34,0:18:10.34,Default ZH,,0,0,0,,……氣球！
+Dialogue: 0,0:18:15.68,0:18:16.76,Default ZH,,0,0,0,,草帽！
+Dialogue: 0,0:18:27.61,0:18:29.53,Default ZH,,0,0,0,,妳沒事吧，格爾德？
+Dialogue: 0,0:18:29.65,0:18:31.69,Default ZH,,0,0,0,,嗯，勉強還活著。
+Dialogue: 0,0:18:31.74,0:18:33.11,Default ZH,,0,0,0,,哈爾汀他們人呢？！
+Dialogue: 0,0:18:33.24,0:18:34.45,Default ZH,,0,0,0,,糟糕……
+Dialogue: 0,0:18:39.08,0:18:41.00,Default ZH,,0,0,0,,不過還是謝謝你們。
+Dialogue: 0,0:18:41.12,0:18:43.21,Default ZH,,0,0,0,,雖然我們受了很重的傷，
+Dialogue: 0,0:18:43.25,0:18:44.96,Default ZH,,0,0,0,,但要不是你們，我們早就當場死了。
+Dialogue: 0,0:18:45.08,0:18:47.21,Default ZH,,0,0,0,,能幫上忙就好。
+Dialogue: 0,0:18:47.34,0:18:51.13,Default ZH,,0,0,0,,那樣的死法\N一點都稱不上光榮。
+Dialogue: 0,0:18:51.26,0:18:54.72,Default ZH,,0,0,0,,我們是趕過來的。\N還好來得及。
+Dialogue: 0,0:18:54.76,0:18:58.97,Default ZH,,0,0,0,,不管怎樣，\N千萬不要放了洛基，草帽！
+Dialogue: 0,0:18:59.10,0:19:00.14,Default ZH,,0,0,0,,什麼？
+Dialogue: 0,0:19:00.51,0:19:02.64,Default ZH,,0,0,0,,我逼羅德全都招了。
+Dialogue: 0,0:19:02.77,0:19:04.73,Default ZH,,0,0,0,,對不起，超稀有魯夫。
+Dialogue: 0,0:19:04.85,0:19:07.31,Default ZH,,0,0,0,,洛基是不能信任的！
+Dialogue: 0,0:19:07.90,0:19:12.53,Default ZH,,0,0,0,,他狡猾、殘暴、陰險，\N而且是無可救藥的邪惡。
+Dialogue: 0,0:19:13.07,0:19:16.11,Default ZH,,0,0,0,,我們從他小時候就認識他了。
+Dialogue: 0,0:19:16.78,0:19:20.87,Default ZH,,0,0,0,,如果他說了你想聽的話，\N那就代表他在打什麼主意。
+Dialogue: 0,0:19:20.91,0:19:22.58,Default ZH,,0,0,0,,他是個怪物……
+Dialogue: 0,0:19:22.62,0:19:25.21,Default ZH,,0,0,0,,……連自己的朋友\N都能毫不猶豫地殺掉。
+Dialogue: 0,0:19:25.25,0:19:28.25,Default ZH,,0,0,0,,他是世界的敵人！
+Dialogue: 0,0:19:31.63,0:19:33.34,Default ZH,,0,0,0,,請你理解。
+Dialogue: 0,0:19:33.38,0:19:34.72,Default ZH,,0,0,0,,草帽！
+Dialogue: 0,0:19:38.05,0:19:39.26,Default ZH,,0,0,0,,這個嘛……
+Dialogue: 0,0:19:39.68,0:19:41.93,Default ZH,,0,0,0,,已經有點太遲了……
+Dialogue: 0,0:19:50.27,0:19:51.11,Default ZH,,0,0,0,,什麼？！
+Dialogue: 0,0:19:52.19,0:19:53.03,Default ZH,,0,0,0,,什麼？！
+Dialogue: 0,0:20:25.64,0:20:26.93,Default ZH,,0,0,0,,洛基！
+Dialogue: 0,0:20:27.06,0:20:28.14,Default ZH,,0,0,0,,什麼？！
+Dialogue: 0,0:20:30.69,0:20:33.77,Default ZH,,0,0,0,,我還以為你昏過去了……
+Dialogue: 0,0:20:58.13,0:21:01.93,Default ZH,,0,0,0,,洛基！放下拉格尼爾！
+Dialogue: 0,0:21:34.13,0:21:37.80,Default ZH,,0,0,0,,{\i1}我在這裡瞪大雙眼{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,Default ZH,,0,0,0,,{\i1}確認自己現在站在哪裡{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,Default ZH,,0,0,0,,{\i1}被妄想與絕望\N侵蝕的大腦{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,Default ZH,,0,0,0,,{\i1}總是會有那麼一點偏差{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,Default ZH,,0,0,0,,{\i1}鮮明浮現的{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,Default ZH,,0,0,0,,{\i1}總是那些殘酷的回憶{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,Default ZH,,0,0,0,,{\i1}我拾起生活中\N那些簡單無聊的碎片{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,Default ZH,,0,0,0,,{\i1}我可能會變成別人而不是我自己{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,Default ZH,,0,0,0,,{\i1}不知道哪一種未來\N才適合現在的我{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,Default ZH,,0,0,0,,{\i1}從這裡開始\N無論我再怎麼瞪大雙眼{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,Default ZH,,0,0,0,,{\i1}還是什麼都看不見{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,Default ZH,,0,0,0,,{\i1}我乘著逆風{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,Default ZH,,0,0,0,,{\i1}把它灌進命運的裂縫{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,Default ZH,,0,0,0,,{\i1}將所有錯誤的幻想劈開{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,Default ZH,,0,0,0,,{\i1}每個人{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,Default ZH,,0,0,0,,{\i1}都一直這樣\N堆疊著賭上性命的現實{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,Default ZH,,0,0,0,,{\i1}然後喧囂的明天到來{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,Default ZH,,0,0,0,,{\i1}連祈禱的時間都沒有{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,Default ZH,,0,0,0,,{\i1}而我們看見的那個未來{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,Default ZH,,0,0,0,,{\i1}全都屬於我{\i0}
+Dialogue: 0,0:23:04.34,0:23:06.76,Default ZH,,0,0,0,,{\i1}雷聲轟鳴，烈焰蔓延！{\i0}
+Dialogue: 0,0:23:06.80,0:23:11.27,Default ZH,,0,0,0,,{\i1}就在一片混亂席捲大地之際，\N孩子們突然陷入沉睡。{\i0}
+Dialogue: 0,0:23:11.31,0:23:15.31,Default ZH,,0,0,0,,{\i1}正當羅賓和喬巴因這異變而動搖時，\N一大群巨大怪物組成的隊伍……{\i0}
+Dialogue: 0,0:23:15.35,0:23:16.98,Default ZH,,0,0,0,,{\i1}……突然出現在他們面前。{\i0}
+Dialogue: 0,0:23:17.56,0:23:20.77,Default ZH,,0,0,0,,{\i1}襲擊艾爾巴夫的這個新威脅，\N真面目究竟是什麼？{\i0}
+Dialogue: 0,0:23:20.90,0:23:22.44,Default ZH,,0,0,0,,下集《航海王》！
+Dialogue: 0,0:23:22.48,0:23:25.99,Default ZH,,0,0,0,,「怪物出現在艾爾巴夫──\N『我最害怕的東西』」
+Dialogue: 0,0:23:26.03,0:23:30.62,Default ZH,,0,0,0,,我要成為海賊王！
