@@ -6241,3 +6241,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Craspedia (Robin, after Cien Fleurs) | 金槌花 | COINED, 1178 |
 | Cuatro Mano … Clutch (split) | 四手！／鎖技！ | established, 1178 |
 | 1179 preview title: One Do-or-Die Second - Gaban vs. the Knights of God | 「決死的一秒──賈巴對決神之騎士團」 | 1178 |
+| Thorn Sulation (Sommers) | 荊棘隔絕 | COINED, 1179 |
+| Thorn Hunt (Sommers) | 荊棘狩獵 | COINED, 1179 |
+| Crimson Lotus Hell (split) | 還有……／……紅蓮地獄！ | COINED, 1179 |
+| Axe Symphony (Gaban) | 斧之交響曲 | COINED, 1179 |
+| Domi Reversi (Gunko) / Diabolical Covenant | 統治翻轉 / 惡魔的契約 | COINED, 1179 |
+| "the dominance of god" | 神的支配 | 1179 |
+| 1180 preview title | 「絕望的艾爾巴夫──惡魔的契約『統治翻轉』」 | 1179 |
