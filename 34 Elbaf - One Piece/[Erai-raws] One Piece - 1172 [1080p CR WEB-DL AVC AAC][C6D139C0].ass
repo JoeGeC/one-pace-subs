@@ -1,0 +1,337 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+PlayResX: 640
+WrapStyle: 0
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.68,0:00:14.97,On Top,,0,0,0,,{\i1}kakero todoku made{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,On Top,,0,0,0,,{\i1}kiseki no kakera{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,On Top,,0,0,0,,{\i1}kawaranai yo{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,On Top,,0,0,0,,{\i1}kakero{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i0}
+Dialogue: 0,0:04:41.28,0:04:44.58,On Top,,0,0,0,,MR. BLADE, A MATH TEACHER\NMR. WOLF, A GYM TEACHER
+Dialogue: 0,0:05:14.73,0:05:17.57,On Top,,0,0,0,,PRINCIPAL KIBA, WALRUS SCHOOL
+Dialogue: 0,0:08:06.82,0:08:17.12,On Top,,0,0,0,,PRINCIPAL KIBA, A FORMER GIANT PIRATE CREW MEMBER
+Dialogue: 0,0:13:34.27,0:13:38.61,On Top,,0,0,0,,UNDERWORLD, ELBAPH
+Dialogue: 0,0:21:34.08,0:21:37.76,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i0}
+Dialogue: 0,0:21:39.51,0:21:43.26,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i0}
+Dialogue: 0,0:21:44.72,0:21:49.27,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i0}
+Dialogue: 0,0:21:49.31,0:21:52.56,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i0}
+Dialogue: 0,0:21:53.19,0:21:56.98,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i0}
+Dialogue: 0,0:21:58.36,0:22:02.03,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i0}
+Dialogue: 0,0:22:03.74,0:22:08.16,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i0}
+Dialogue: 0,0:22:08.20,0:22:11.75,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i0}
+Dialogue: 0,0:22:13.33,0:22:16.42,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i0}
+Dialogue: 0,0:22:16.46,0:22:20.34,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i0}
+Dialogue: 0,0:22:20.38,0:22:22.80,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i0}
+Dialogue: 0,0:22:22.84,0:22:26.26,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i0}
+Dialogue: 0,0:22:26.30,0:22:29.14,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i0}
+Dialogue: 0,0:22:29.18,0:22:33.60,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i0}
+Dialogue: 0,0:22:33.64,0:22:37.15,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i0}
+Dialogue: 0,0:22:37.19,0:22:41.69,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i0}
+Dialogue: 0,0:22:41.74,0:22:44.28,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i0}
+Dialogue: 0,0:22:44.32,0:22:48.83,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i0}
+Dialogue: 0,0:22:48.87,0:22:53.66,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i0}
+Dialogue: 0,0:22:53.71,0:22:57.84,On Top,,0,0,0,,{\i1}ore no mon da yo{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.97,Default,,0,0,0,,{\i1}Run, until we reach{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default,,0,0,0,,{\i1}Until we reach you{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default,,0,0,0,,{\i1}The clear blue open sea{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default,,0,0,0,,{\i1}A sliver of a miracle{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default,,0,0,0,,{\i1}We've encountered more\NThan we could ever imagine{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default,,0,0,0,,{\i1}With every step we take on this journey{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default,,0,0,0,,{\i1}The goal is still out of sight{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default,,0,0,0,,{\i1}But we can overcome anything{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default,,0,0,0,,{\i1}Just to see your smile{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default,,0,0,0,,{\i1}If we wavered, we couldn't shine{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default,,0,0,0,,{\i1}We even strove to conquer our weaknesses{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default,,0,0,0,,{\i1}We, who were truly devoted{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default,,0,0,0,,{\i1}Have always been the same{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default,,0,0,0,,{\i1}Run{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default,,0,0,0,,{\i1}Until we reach\NUntil we reach you, hey{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default,,0,0,0,,{\i1}Less than legendary?\NNo problem! It's all good!{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default,,0,0,0,,{\i1}Until the day we can laugh\NFollow the shining map{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default,,0,0,0,,{\i1}So, no more hesitation, fighter\NIt's gonna be alright{\i0}
+Dialogue: 0,0:01:41.48,0:01:42.73,Default,,0,0,0,,Look over there.
+Dialogue: 0,0:01:44.61,0:01:49.32,Default,,0,0,0,,At the tip of the branch,\Nthere used to be a village called Haugen.
+Dialogue: 0,0:01:49.44,0:01:51.32,Default,,0,0,0,,What?! A village?!
+Dialogue: 0,0:01:51.90,0:01:54.99,Default,,0,0,0,,To stop the fire\Nfrom spreading to the other branches,
+Dialogue: 0,0:01:55.03,0:01:57.83,Default,,0,0,0,,they cut the branch right there,\Nalong with the village.
+Dialogue: 0,0:01:57.95,0:01:59.62,Default,,0,0,0,,I can't believe it.
+Dialogue: 0,0:01:59.75,0:02:02.66,Default,,0,0,0,,Those might be Elbaph's weaknesses.
+Dialogue: 0,0:02:02.71,0:02:04.29,Default,,0,0,0,,Fire and lightning.
+Dialogue: 0,0:02:08.50,0:02:09.92,Default,,0,0,0,,I missed!
+Dialogue: 0,0:02:13.01,0:02:15.59,Default,,0,0,0,,It's my turn!
+Dialogue: 0,0:02:19.72,0:02:21.22,Default,,0,0,0,,Aim at the target.
+Dialogue: 0,0:02:21.35,0:02:22.14,Default,,0,0,0,,Okay.
+Dialogue: 0,0:02:31.23,0:02:32.49,Default,,0,0,0,,Oh?
+Dialogue: 0,0:02:33.45,0:02:34.86,Default,,0,0,0,,Little Humans?
+Dialogue: 0,0:02:34.99,0:02:36.62,Default,,0,0,0,,You people...
+Dialogue: 0,0:02:37.37,0:02:38.37,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:03:14.40,0:03:20.83,Default,,0,0,0,,{\i1}"Monsters Appear in Elbaph -\N'What I Fear Most'"{\i0}
+Dialogue: 0,0:03:33.84,0:03:34.80,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:03:34.92,0:03:35.97,Default,,0,0,0,,What's that?
+Dialogue: 0,0:03:36.09,0:03:36.76,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:21.89,0:04:22.72,Default,,0,0,0,,It's a huge snake!
+Dialogue: 0,0:04:22.85,0:04:25.47,Default,,0,0,0,,That's Jormungandr!\NIt must be Jormungandr!
+Dialogue: 0,0:04:25.52,0:04:27.23,Default,,0,0,0,,The snake that brings the weak their end!
+Dialogue: 0,0:04:27.35,0:04:29.10,Default,,0,0,0,,Weekend? Like Saturday?
+Dialogue: 0,0:04:32.48,0:04:33.65,Default,,0,0,0,,It's gonna eat us!
+Dialogue: 0,0:04:35.61,0:04:38.45,Default,,0,0,0,,Mr. Wolf! Mr. Blade! Mr. Wolf! Mr. Blade!
+Dialogue: 0,0:04:38.57,0:04:39.57,Default,,0,0,0,,Help!
+Dialogue: 0,0:04:39.70,0:04:41.16,Default,,0,0,0,,Mr. Wolf!
+Dialogue: 0,0:04:41.28,0:04:42.78,Default,,0,0,0,,What's that?!
+Dialogue: 0,0:04:42.91,0:04:44.58,Default,,0,0,0,,I'll take care of the kids!
+Dialogue: 0,0:04:44.62,0:04:46.58,Default,,0,0,0,,Let the principal know about this!
+Dialogue: 0,0:04:46.70,0:04:47.58,Default,,0,0,0,,Got it!
+Dialogue: 0,0:05:03.14,0:05:04.72,Default,,0,0,0,,Mr. Wolf!
+Dialogue: 0,0:05:06.56,0:05:08.48,Default,,0,0,0,,Get inside the building!
+Dialogue: 0,0:05:18.44,0:05:20.24,Default,,0,0,0,,We have a problem, everyone!
+Dialogue: 0,0:05:21.03,0:05:22.78,Default,,0,0,0,,What is it?
+Dialogue: 0,0:05:26.83,0:05:28.54,Default,,0,0,0,,Why are you shouting?
+Dialogue: 0,0:05:28.66,0:05:32.12,Default,,0,0,0,,Principal! There's a massive snake\Nin the schoolyard!
+Dialogue: 0,0:05:32.25,0:05:33.21,Default,,0,0,0,,A snake?!
+Dialogue: 0,0:05:33.33,0:05:35.96,Default,,0,0,0,,Why is a beast from the Underworld\Nin the Sun World?
+Dialogue: 0,0:05:36.09,0:05:38.76,Default,,0,0,0,,No, it's not from the Underworld.
+Dialogue: 0,0:05:38.80,0:05:40.38,Default,,0,0,0,,It's something else entirely.
+Dialogue: 0,0:05:40.42,0:05:42.63,Default,,0,0,0,,Anyway, Mr. Wolf is dealing with it now!
+Dialogue: 0,0:05:51.94,0:05:54.02,Default,,0,0,0,,What the hell is that?
+Dialogue: 0,0:05:54.48,0:05:56.86,Default,,0,0,0,,I just hope everyone makes it out safely!
+Dialogue: 0,0:05:56.98,0:05:58.65,Default,,0,0,0,,Let's call the Bosses!
+Dialogue: 0,0:05:58.78,0:06:02.11,Default,,0,0,0,,What are you talking about?!\NThe kids could get hurt while we wait!
+Dialogue: 0,0:06:02.24,0:06:04.53,Default,,0,0,0,,Go away! Go away!
+Dialogue: 0,0:06:31.73,0:06:32.85,Default,,0,0,0,,Aegir!
+Dialogue: 0,0:06:34.48,0:06:36.40,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:06:50.62,0:06:52.04,Default,,0,0,0,,Principal!
+Dialogue: 0,0:06:57.96,0:07:00.96,Default,,0,0,0,,Mr. Wolf! They're gonna get eaten!
+Dialogue: 0,0:07:01.09,0:07:03.30,Default,,0,0,0,,Aegir! Eric!
+Dialogue: 0,0:07:04.88,0:07:06.47,Default,,0,0,0,,Get out of my way!
+Dialogue: 0,0:07:17.85,0:07:20.27,Default,,0,0,0,,Stay away...
+Dialogue: 0,0:07:20.32,0:07:22.65,Default,,0,0,0,,...from the kids!
+Dialogue: 0,0:07:31.45,0:07:33.29,Default,,0,0,0,,Sorry I'm late!
+Dialogue: 0,0:07:34.20,0:07:36.33,Default,,0,0,0,,Get back, Kiba!
+Dialogue: 0,0:07:39.92,0:07:41.17,Default,,0,0,0,,Midterm...
+Dialogue: 0,0:07:44.17,0:07:45.17,Default,,0,0,0,,...Ex-Slam!
+Dialogue: 0,0:08:05.69,0:08:06.70,Default,,0,0,0,,What?!
+Dialogue: 0,0:08:07.45,0:08:09.82,Default,,0,0,0,,Ow, ow, ow... My back...
+Dialogue: 0,0:08:09.86,0:08:11.99,Default,,0,0,0,,You saved me. Thanks, Saul.
+Dialogue: 0,0:08:12.12,0:08:15.45,Default,,0,0,0,,Don't mention it, but what's with this snake?
+Dialogue: 0,0:08:15.58,0:08:17.12,Default,,0,0,0,,I have no idea.
+Dialogue: 0,0:08:21.42,0:08:24.67,Default,,0,0,0,,You're okay now. You can relax, everyone.
+Dialogue: 0,0:08:24.80,0:08:26.67,Default,,0,0,0,,Principal, what did you just do?!
+Dialogue: 0,0:08:26.80,0:08:28.84,Default,,0,0,0,,Principal, were you a warrior too?
+Dialogue: 0,0:08:28.97,0:08:32.72,Default,,0,0,0,,So the rumor is true, Mr. Saul!\NYou're super strong!
+Dialogue: 0,0:08:32.85,0:08:34.22,Default,,0,0,0,,You worked for the Navy, right?
+Dialogue: 0,0:08:34.35,0:08:35.81,Default,,0,0,0,,So cool!
+Dialogue: 0,0:08:37.73,0:08:39.52,Default,,0,0,0,,I'm glad...
+Dialogue: 0,0:08:41.02,0:08:42.15,Default,,0,0,0,,Oh?
+Dialogue: 0,0:08:45.69,0:08:47.69,Default,,0,0,0,,There you are!
+Dialogue: 0,0:08:47.74,0:08:49.65,Default,,0,0,0,,Hey, kids, everything's okay now!
+Dialogue: 0,0:08:50.20,0:08:53.87,Default,,0,0,0,,The principal and Mr. Saul\Ngot rid of the massive snake.
+Dialogue: 0,0:08:54.33,0:08:56.08,Default,,0,0,0,,Let's go back to the schoolyard.
+Dialogue: 0,0:09:01.25,0:09:03.00,Default,,0,0,0,,What's the matter, guys?
+Dialogue: 0,0:09:04.84,0:09:05.46,Default,,0,0,0,,Hey!
+Dialogue: 0,0:09:12.64,0:09:14.43,Default,,0,0,0,,It's huge!
+Dialogue: 0,0:09:14.55,0:09:17.22,Default,,0,0,0,,Are there monsters like this\Nin the Sun World, Saul?
+Dialogue: 0,0:09:17.35,0:09:19.35,Default,,0,0,0,,Not that I know of.
+Dialogue: 0,0:09:19.39,0:09:22.56,Default,,0,0,0,,There is standard wildlife\Nbut nothing like this...
+Dialogue: 0,0:09:25.27,0:09:28.65,Default,,0,0,0,,I'm sorry. That must have been scary.
+Dialogue: 0,0:09:28.78,0:09:30.49,Default,,0,0,0,,That's okay! Thanks for saving us!
+Dialogue: 0,0:09:30.61,0:09:32.86,Default,,0,0,0,,Let me see that punch one more time!
+Dialogue: 0,0:09:32.99,0:09:34.82,Default,,0,0,0,,Is everyone okay?
+Dialogue: 0,0:09:34.95,0:09:35.83,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:09:36.87,0:09:38.24,Default,,0,0,0,,U-Um...
+Dialogue: 0,0:09:38.29,0:09:40.54,Default,,0,0,0,,Are you a friend of Luffy's?
+Dialogue: 0,0:09:40.66,0:09:42.00,Default,,0,0,0,,Yes, I am!
+Dialogue: 0,0:09:51.93,0:09:54.34,Default,,0,0,0,,Did Luffy do something to you?
+Dialogue: 0,0:09:56.14,0:09:58.01,Default,,0,0,0,,Huh?! What is it this time?!
+Dialogue: 0,0:10:03.77,0:10:05.19,Default,,0,0,0,,Mr. Wolf!
+Dialogue: 0,0:10:08.27,0:10:11.03,Default,,0,0,0,,Mr. Wolf! Stay with us!
+Dialogue: 0,0:10:11.15,0:10:12.61,Default,,0,0,0,,I'll treat your wounds.
+Dialogue: 0,0:10:14.11,0:10:17.33,Default,,0,0,0,,Don't worry about me...\NTh-Those children...
+Dialogue: 0,0:10:18.66,0:10:20.66,Default,,0,0,0,,Which children?! What happened?!
+Dialogue: 0,0:10:21.70,0:10:23.50,Default,,0,0,0,,Where are Ylva and the others?!
+Dialogue: 0,0:10:23.62,0:10:25.88,Default,,0,0,0,,They walked off somewhere.
+Dialogue: 0,0:10:26.00,0:10:27.04,Default,,0,0,0,,Which way?!
+Dialogue: 0,0:10:27.17,0:10:28.59,Default,,0,0,0,,That way, that way!
+Dialogue: 0,0:10:32.51,0:10:34.59,Default,,0,0,0,,Be careful, Mr. Saul.
+Dialogue: 0,0:10:34.72,0:10:35.93,Default,,0,0,0,,Stay still!
+Dialogue: 0,0:10:36.05,0:10:39.39,Default,,0,0,0,,Whatever you do, don't touch the children!
+Dialogue: 0,0:10:39.51,0:10:40.81,Default,,0,0,0,,What?
+Dialogue: 0,0:10:45.69,0:10:47.44,Default,,0,0,0,,Where did Ylva and the others go?
+Dialogue: 0,0:10:47.56,0:10:49.27,Default,,0,0,0,,That way! To the beach!
+Dialogue: 0,0:10:53.32,0:10:56.45,Default,,0,0,0,,Mr. Saul, what happened to them?
+Dialogue: 0,0:10:56.49,0:10:58.28,Default,,0,0,0,,They're sleeping and aren't answering us!
+Dialogue: 0,0:10:58.41,0:11:01.12,Default,,0,0,0,,Sleeping? But they're walking, right?
+Dialogue: 0,0:11:02.70,0:11:04.29,Default,,0,0,0,,Yes, they're walking!
+Dialogue: 0,0:11:04.79,0:11:06.42,Default,,0,0,0,,But they're sleeping!
+Dialogue: 0,0:11:08.67,0:11:12.01,Default,,0,0,0,,Ylva, Skaldi, and the others!\NThey aren't answering us!
+Dialogue: 0,0:11:13.26,0:11:15.72,Default,,0,0,0,,Where are you going?!
+Dialogue: 0,0:11:15.84,0:11:19.05,Default,,0,0,0,,Hey! Come back here!
+Dialogue: 0,0:11:20.18,0:11:22.56,Default,,0,0,0,,Sound the horn!
+Dialogue: 0,0:11:23.27,0:11:26.77,Default,,0,0,0,,Alert the whole country!
+Dialogue: 0,0:11:27.27,0:11:30.98,Default,,0,0,0,,Kiba! A country-wide alarm is a bit much,\Ndon't you think?!
+Dialogue: 0,0:11:31.11,0:11:34.40,Default,,0,0,0,,No, Saul.\NSomething is seriously wrong here.
+Dialogue: 0,0:11:34.90,0:11:36.28,Default,,0,0,0,,Look at the forest!
+Dialogue: 0,0:11:49.00,0:11:51.29,Default,,0,0,0,,There's another monster!
+Dialogue: 0,0:11:53.05,0:11:53.76,Default,,0,0,0,,What?!
+Dialogue: 0,0:12:08.73,0:12:10.10,Default,,0,0,0,,Oh, there's another one!
+Dialogue: 0,0:12:10.23,0:12:12.19,Default,,0,0,0,,Where did it come from?!
+Dialogue: 0,0:12:12.32,0:12:15.94,Default,,0,0,0,,I don't know.\NBut this is definitely an emergency.
+Dialogue: 0,0:12:16.07,0:12:17.20,Default,,0,0,0,,Principal!
+Dialogue: 0,0:12:31.00,0:12:32.54,Default,,0,0,0,,The children...!
+Dialogue: 0,0:12:32.59,0:12:35.05,Default,,0,0,0,,What's happening? Everyone, stay with me!
+Dialogue: 0,0:12:35.42,0:12:36.67,Default,,0,0,0,,What's going on?!
+Dialogue: 0,0:12:39.72,0:12:41.01,Default,,0,0,0,,She's sleeping.
+Dialogue: 0,0:12:41.14,0:12:42.89,Default,,0,0,0,,I don't understand!
+Dialogue: 0,0:12:43.43,0:12:44.76,Default,,0,0,0,,Everyone!
+Dialogue: 0,0:12:46.31,0:12:47.98,Default,,0,0,0,,What?!
+Dialogue: 0,0:12:48.94,0:12:50.65,Default,,0,0,0,,Wake up! Wake up!
+Dialogue: 0,0:12:50.77,0:12:52.36,Default,,0,0,0,,Aegir! Aegir!
+Dialogue: 0,0:12:53.52,0:12:55.07,Default,,0,0,0,,What's going on?!
+Dialogue: 0,0:12:55.19,0:12:58.03,Default,,0,0,0,,Saul, put me down!\NI'll take a look at them!
+Dialogue: 0,0:12:58.15,0:13:01.99,Default,,0,0,0,,Thanks! We're counting on you!\NI can't make heads or tails of this...
+Dialogue: 0,0:13:08.91,0:13:13.42,Default,,0,0,0,,If anything happens to their precious children,\NI'll never be able to face the parents!
+Dialogue: 0,0:13:13.54,0:13:16.00,Default,,0,0,0,,Mr. Saul. Principal.
+Dialogue: 0,0:13:16.13,0:13:17.51,Default,,0,0,0,,What is it?
+Dialogue: 0,0:13:17.63,0:13:18.72,Default,,0,0,0,,I...
+Dialogue: 0,0:13:19.47,0:13:23.39,Default,,0,0,0,,I think I recognize those monsters...
+Dialogue: 0,0:13:39.61,0:13:43.32,Default,,0,0,0,,You thought you could contain my power...
+Dialogue: 0,0:13:44.37,0:13:47.99,Default,,0,0,0,,...by leaving Sea Prism Stone\Non one of my legs?
+Dialogue: 0,0:13:48.04,0:13:50.08,Default,,0,0,0,,How naive...
+Dialogue: 0,0:14:02.30,0:14:05.01,Default,,0,0,0,,If you want to save Elbaph,
+Dialogue: 0,0:14:05.05,0:14:08.22,Default,,0,0,0,,release the last lock right away...
+Dialogue: 0,0:14:08.89,0:14:13.02,Default,,0,0,0,,You think\NI can't do anything in this state?
+Dialogue: 0,0:14:13.52,0:14:15.19,Default,,0,0,0,,Let me show you!
+Dialogue: 0,0:14:15.69,0:14:16.94,Default,,0,0,0,,You...!
+Dialogue: 0,0:14:17.57,0:14:19.28,Default,,0,0,0,,Who exactly is that guy?
+Dialogue: 0,0:14:28.24,0:14:29.95,Default,,0,0,0,,You better hurry.
+Dialogue: 0,0:14:29.99,0:14:33.62,Default,,0,0,0,,If I keep swinging,\NI'll hit something eventually!
+Dialogue: 0,0:14:34.21,0:14:36.58,Default,,0,0,0,,Then fire will spread!
+Dialogue: 0,0:14:37.25,0:14:41.46,Default,,0,0,0,,You know Elbaph's weaknesses, right?!
+Dialogue: 0,0:14:43.42,0:14:46.72,Default,,0,0,0,,I can...
+Dialogue: 0,0:14:51.97,0:14:54.89,Default,,0,0,0,,...destroy you all!
+Dialogue: 0,0:14:55.48,0:14:58.23,Default,,0,0,0,,Don't do it, Loki!
+Dialogue: 0,0:15:20.09,0:15:21.88,Default,,0,0,0,,Loki!
+Dialogue: 0,0:16:01.59,0:16:04.38,Default,,0,0,0,,Don't do it, Loki!
+Dialogue: 0,0:16:17.48,0:16:19.27,Default,,0,0,0,,Loki!
+Dialogue: 0,0:16:40.46,0:16:42.29,Default,,0,0,0,,What was that? Lightning?!
+Dialogue: 0,0:16:42.42,0:16:45.05,Default,,0,0,0,,I think I heard a horn, too...
+Dialogue: 0,0:16:46.34,0:16:48.76,Default,,0,0,0,,Chief Jarul!
+Dialogue: 0,0:16:49.47,0:16:52.35,Default,,0,0,0,,A fire broke out\Non the south side of the island!
+Dialogue: 0,0:16:52.47,0:16:54.01,Default,,0,0,0,,A... A...
+Dialogue: 0,0:16:54.68,0:16:56.47,Default,,0,0,0,,A fire?
+Dialogue: 0,0:16:57.98,0:16:59.81,Default,,0,0,0,,That is not good.
+Dialogue: 0,0:17:00.31,0:17:01.15,Default,,0,0,0,,P... P...
+Dialogue: 0,0:17:01.27,0:17:04.94,Default,,0,0,0,,Put it out... immediately!
+Dialogue: 0,0:17:06.57,0:17:08.15,Default,,0,0,0,,Are they gonna be okay?
+Dialogue: 0,0:17:08.28,0:17:10.74,Default,,0,0,0,,That doesn't sound good.
+Dialogue: 0,0:17:15.95,0:17:18.20,Default,,0,0,0,,His breathing and pulse are normal.
+Dialogue: 0,0:17:18.75,0:17:20.79,Default,,0,0,0,,Does this anomaly in the children...
+Dialogue: 0,0:17:20.83,0:17:24.71,Default,,0,0,0,,...have something to do with\Nthe appearance of the monsters?
+Dialogue: 0,0:17:28.01,0:17:32.84,Default,,0,0,0,,Do you really recognize those monsters,\NMs. Ange?
+Dialogue: 0,0:17:37.18,0:17:39.68,Default,,0,0,0,,{\i1}In today's class...{\i0}
+Dialogue: 0,0:17:44.73,0:17:46.69,Default,,0,0,0,,Is that Loki?
+Dialogue: 0,0:17:46.82,0:17:48.57,Default,,0,0,0,,Yeah, it is!
+Dialogue: 0,0:17:48.69,0:17:52.32,Default,,0,0,0,,Loki has a big hammer,\Nand he can destroy the world.
+Dialogue: 0,0:17:52.45,0:17:53.78,Default,,0,0,0,,No!
+Dialogue: 0,0:17:54.87,0:17:57.54,Default,,0,0,0,,Nika is the one who'll destroy the world!
+Dialogue: 0,0:17:57.58,0:17:58.08,Default,,0,0,0,,Look!
+Dialogue: 0,0:17:59.66,0:18:00.87,Default,,0,0,0,,That's terrifying!
+Dialogue: 0,0:18:01.00,0:18:04.38,Default,,0,0,0,,No! Loki is more terrifying!
+Dialogue: 0,0:18:06.29,0:18:08.75,Default,,0,0,0,,Skaldi, don't get on the desk!
+Dialogue: 0,0:18:09.26,0:18:10.88,Default,,0,0,0,,Mag, sit down!
+Dialogue: 0,0:18:11.84,0:18:12.97,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:18:13.09,0:18:16.39,Default,,0,0,0,,Ghosts are definitely the scariest!
+Dialogue: 0,0:18:16.51,0:18:18.47,Default,,0,0,0,,No, the Draugr is!
+Dialogue: 0,0:18:18.60,0:18:20.06,Default,,0,0,0,,Storms!
+Dialogue: 0,0:18:20.18,0:18:22.14,Default,,0,0,0,,I'm scared of lightning!
+Dialogue: 0,0:18:22.27,0:18:23.48,Default,,0,0,0,,Nidhoggr!
+Dialogue: 0,0:18:23.60,0:18:24.94,Default,,0,0,0,,Jormungandr!
+Dialogue: 0,0:18:25.06,0:18:26.94,Default,,0,0,0,,Here, here, here!
+Dialogue: 0,0:18:27.52,0:18:28.86,Default,,0,0,0,,My...
+Dialogue: 0,0:18:28.90,0:18:29.98,Default,,0,0,0,,...mom!
+Dialogue: 0,0:18:31.36,0:18:34.41,Default,,0,0,0,,Bent is right. His mom is terrifying!
+Dialogue: 0,0:18:37.37,0:18:39.66,Default,,0,0,0,,All right. Quiet please, everyone.
+Dialogue: 0,0:18:40.66,0:18:42.12,Default,,0,0,0,,Ms. Ange.
+Dialogue: 0,0:18:43.50,0:18:45.08,Default,,0,0,0,,What's the matter, Ylva?
+Dialogue: 0,0:18:47.25,0:18:49.88,Default,,0,0,0,,If I keep thinking about all this,
+Dialogue: 0,0:18:49.92,0:18:52.55,Default,,0,0,0,,I'm going to have a nightmare tonight.
+Dialogue: 0,0:18:52.67,0:18:55.30,Default,,0,0,0,,Don't worry! You'll be fine.
+Dialogue: 0,0:18:55.43,0:18:56.14,Default,,0,0,0,,Why?
+Dialogue: 0,0:18:56.76,0:19:00.06,Default,,0,0,0,,You've got us adults looking out for you!
+Dialogue: 0,0:19:00.10,0:19:04.14,Default,,0,0,0,,You can count on us!\NWe'll make quick work of any nightmare!
+Dialogue: 0,0:19:05.69,0:19:10.15,Default,,0,0,0,,Every single one of these drawings and essays\Nreally shows your personalities.
+Dialogue: 0,0:19:10.19,0:19:12.74,Default,,0,0,0,,You are all so creative and expressive!
+Dialogue: 0,0:19:12.78,0:19:15.20,Default,,0,0,0,,I'm impressed!
+Dialogue: 0,0:20:13.25,0:20:14.92,Default,,0,0,0,,Those are all...
+Dialogue: 0,0:20:15.42,0:20:19.59,Default,,0,0,0,,...the "scary things"\Nthe children imagined in their minds.
+Dialogue: 0,0:20:20.34,0:20:21.93,Default,,0,0,0,,No way!
+Dialogue: 0,0:20:23.06,0:20:24.10,Default,,0,0,0,,This is...
+Dialogue: 0,0:20:24.52,0:20:25.85,Default,,0,0,0,,...the world...
+Dialogue: 0,0:20:26.31,0:20:28.85,Default,,0,0,0,,...that the children fear most!
+Dialogue: 0,0:20:39.07,0:20:40.32,Default,,0,0,0,,All right.
+Dialogue: 0,0:20:40.36,0:20:42.87,Default,,0,0,0,,We're all set.
+Dialogue: 0,0:20:44.33,0:20:47.66,Default,,0,0,0,,Yeah. Thanks, Killingham.
+Dialogue: 0,0:20:51.25,0:20:55.92,Default,,0,0,0,,The time limit is\Nuntil those kids reach the ship.
+Dialogue: 0,0:20:55.96,0:20:58.34,Default,,0,0,0,,Do you think they can take them back?
+Dialogue: 0,0:21:01.01,0:21:02.34,Default,,0,0,0,,To love...
+Dialogue: 0,0:21:02.39,0:21:04.47,Default,,0,0,0,,...is to hurt one another.
+Dialogue: 0,0:21:04.97,0:21:08.39,Default,,0,0,0,,Anyway, they're such scaredy-cats.
+Dialogue: 0,0:21:08.43,0:21:10.52,Default,,0,0,0,,How can they be scared of that?
+Dialogue: 0,0:21:11.15,0:21:12.86,Default,,0,0,0,,Hey, Gunko.
+Dialogue: 0,0:21:13.36,0:21:14.48,Default,,0,0,0,,Are you...
+Dialogue: 0,0:21:14.98,0:21:17.03,Default,,0,0,0,,...afraid of anything?
+Dialogue: 0,0:21:23.37,0:21:24.45,Default,,0,0,0,,Nika.
+Dialogue: 0,0:21:34.08,0:21:37.76,Default,,0,0,0,,{\i1}Here I am straining both my eyes{\i0}
+Dialogue: 0,0:21:39.51,0:21:43.26,Default,,0,0,0,,{\i1}And checking where I am standing right now{\i0}
+Dialogue: 0,0:21:44.72,0:21:49.27,Default,,0,0,0,,{\i1}With my brain consumed\NBy all the delusion and despair{\i0}
+Dialogue: 0,0:21:49.31,0:21:52.56,Default,,0,0,0,,{\i1}I'm always bound to be a little off somehow{\i0}
+Dialogue: 0,0:21:53.19,0:21:56.98,Default,,0,0,0,,{\i1}The things that come up vividly{\i0}
+Dialogue: 0,0:21:58.36,0:22:02.03,Default,,0,0,0,,{\i1}Are always the cruel memories{\i0}
+Dialogue: 0,0:22:03.74,0:22:08.16,Default,,0,0,0,,{\i1}I gather up the scraps\NOf the simple boredom of my life{\i0}
+Dialogue: 0,0:22:08.20,0:22:11.75,Default,,0,0,0,,{\i1}I might turn into somebody else but me{\i0}
+Dialogue: 0,0:22:13.33,0:22:16.42,Default,,0,0,0,,{\i1}I wonder which future\NWould fit someone like me now{\i0}
+Dialogue: 0,0:22:16.46,0:22:20.34,Default,,0,0,0,,{\i1}From here on\NNo matter how hard I try to strain my eyes{\i0}
+Dialogue: 0,0:22:20.38,0:22:22.80,Default,,0,0,0,,{\i1}I'll still see nothing anyhow{\i0}
+Dialogue: 0,0:22:22.84,0:22:26.26,Default,,0,0,0,,{\i1}I'm riding the headwind{\i0}
+Dialogue: 0,0:22:26.30,0:22:29.14,Default,,0,0,0,,{\i1}I pour it into the tear of destiny{\i0}
+Dialogue: 0,0:22:29.18,0:22:33.60,Default,,0,0,0,,{\i1}As I split all the false fantasies apart{\i0}
+Dialogue: 0,0:22:33.64,0:22:37.15,Default,,0,0,0,,{\i1}And everyone's{\i0}
+Dialogue: 0,0:22:37.19,0:22:41.69,Default,,0,0,0,,{\i1}Piling up their own life-or-death reality\NAll the time just like that{\i0}
+Dialogue: 0,0:22:41.74,0:22:44.28,Default,,0,0,0,,{\i1}Then tomorrow comes way too loud{\i0}
+Dialogue: 0,0:22:44.32,0:22:48.83,Default,,0,0,0,,{\i1}Leaving no time even just to pray{\i0}
+Dialogue: 0,0:22:48.87,0:22:53.66,Default,,0,0,0,,{\i1}And that future we see{\i0}
+Dialogue: 0,0:22:53.71,0:22:57.84,Default,,0,0,0,,{\i1}It all belongs to me{\i0}
+Dialogue: 0,0:23:05.26,0:23:08.68,Default,,0,0,0,,{\i1}More and more monsters begin to stir.\NThe fire rages on.{\i0}
+Dialogue: 0,0:23:08.72,0:23:11.39,Default,,0,0,0,,{\i1}The sleeping children keep walking.{\i0}
+Dialogue: 0,0:23:11.43,0:23:13.77,Default,,0,0,0,,{\i1}Amidst the onslaught of strange events,{\i0}
+Dialogue: 0,0:23:13.81,0:23:16.94,Default,,0,0,0,,{\i1}Saul runs flat out to save the children.{\i0}
+Dialogue: 0,0:23:16.98,0:23:20.48,Default,,0,0,0,,{\i1}Is there any way out of\Nthis desperate situation?{\i0}
+Dialogue: 0,0:23:20.61,0:23:22.03,Default,,0,0,0,,On the next episode of ONE PIECE!
+Dialogue: 0,0:23:22.07,0:23:25.36,Default,,0,0,0,,"A Nightmarish Game -\NThe Dark Plot of the Knights of God"
+Dialogue: 0,0:23:25.40,0:23:30.58,Default,,0,0,0,,I'm gonna be King of the Pirates!
+

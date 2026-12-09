@@ -6190,3 +6190,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Adam tour card: ADAM / HOUSES / WALRUS SCHOOL / UNDERWORLD | 亞當 / 住宅區 / 海象學校 / 地下世界 | 1171 |
 | 1172 preview title: Monsters Appear in Elbaph - 'What I Fear Most' | 「怪物出現在艾爾巴夫──『我最害怕的東西』」 | 1171 |
 | Gerd (Elbaf arc standard) | 格爾德 | 1171: keep 格爾德 (used throughout Elbaf 1156+), not the older verified 桂樂茲 row |
+| Mr. Blade (math teacher) / Mr. Wolf (gym teacher), Walrus School | 布雷德老師 / 沃爾夫老師 | COINED, 1172 |
+| Principal Kiba, former Giant Pirate crew member (card) | 前巨兵海賊團成員 基巴校長 | 1172 |
+| Jormungandr / Nidhoggr | 耶夢加得 / 尼德霍格 | COINED (Norse standard), 1172 |
+| Aegir / Eric / Bent (schoolchildren) | 埃吉爾 / 艾瑞克 / 班特 | COINED, 1172 |
+| Midterm Ex-Slam (Kiba attack, split) | 期中……／……考砸！ | COINED pun, 1172 |
+| weak-end / weekend pun | 末日 / 週末 | 1172 |
+| 1173 preview title: A Nightmarish Game - The Dark Plot of the Knights of God | 「惡夢般的遊戲──神之騎士團的黑暗陰謀」 | 1172 |
