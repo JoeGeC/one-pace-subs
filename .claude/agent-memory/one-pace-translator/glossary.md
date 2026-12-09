@@ -6176,3 +6176,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Dosundada / Long-Limb-Necks (hybrid races) | 多孫達達族 / 長手長頸族 | COINED, 1169 (resolver returned unrelated 夏洛特·諾爾蔓德; Snakeneck NOT_FOUND) |
 | Throne room / magic circle / treasure (box) chamber, Aurust Castle | 王座廳 / 魔法陣 / 寶物庫・寶箱庫 | 1169 |
 | 1170 preview title: Get the Key! Luffy vs. Scopper Gaban | 「搶下鑰匙！魯夫對決斯克巴·賈巴」 | 1169 |
+| Saint Shepherd Sommers, Knight of God (card: 神之騎士團 雪帕德家 索馬斯聖) | 索馬斯聖 / 雪帕德家 | COINED, 1170 (verify_names NOT_FOUND); family follows 雪帕德·十·彼德 (L5920) |
+| Saint Rimoshifu Killingham, Knight of God (card: 神之騎士團 利莫西夫家 奇靈漢聖) | 奇靈漢聖 / 利莫西夫家 | COINED, 1170 (verify_names NOT_FOUND) |
+| Yasotakeru (Gaban axe technique) | 八十猛 | COINED from ヤソタケル, 1170 |
+| Abyss (Knights of God travel/summoning) / the mark (needed to pass) | 深淵 / 印記 | COINED, 1170 |
+| Levely (Reverie) / unaffiliated country | 世界會議 / 非加盟國 | 1170 |
+| Ms. Ange (kids' address) | 安琪小姐 | 1170 |
+| 1171 preview title: The Heinous Sinner - Loki of the Underworld Freed?! | 「萬惡的罪人──地下世界的洛基被釋放？！」 | 1170 |

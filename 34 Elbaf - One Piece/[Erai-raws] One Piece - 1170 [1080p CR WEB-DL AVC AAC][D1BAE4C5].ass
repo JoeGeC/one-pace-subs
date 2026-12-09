@@ -1,0 +1,286 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+PlayResX: 640
+WrapStyle: 0
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.68,0:00:14.97,On Top,,0,0,0,,{\i1}kakero todoku made{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,On Top,,0,0,0,,{\i1}kimi ni todoku made{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,On Top,,0,0,0,,{\i1}aoku sunda unabara{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,On Top,,0,0,0,,{\i1}kiseki no kakera{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,On Top,,0,0,0,,{\i1}kazoekirenai hodo deaeta ne{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,On Top,,0,0,0,,{\i1}susumu tabi susumu tabi{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,On Top,,0,0,0,,{\i1}goru wa mada mienai mama{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,On Top,,0,0,0,,{\i1}demo nandatte koerareru yo{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,On Top,,0,0,0,,{\i1}sono egao mitai kara{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,On Top,,0,0,0,,{\i1}mayoeba hikari ni nareya shinakatta{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,On Top,,0,0,0,,{\i1}yowasa mo chanto tagayashita{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,On Top,,0,0,0,,{\i1}hontou honki de ita bokura mada{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,On Top,,0,0,0,,{\i1}kawaranai yo{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,On Top,,0,0,0,,{\i1}kakero{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,On Top,,0,0,0,,{\i1}todoku made kimi ni todoku made nee{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,On Top,,0,0,0,,{\i1}densetsu miman datte joutou joutou{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,On Top,,0,0,0,,{\i1}kirameku chizu itsuka waraeru hi made{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,On Top,,0,0,0,,{\i1}mou mayoi wa nainda Fighter daijoubu{\i0}
+Dialogue: 0,0:13:27.89,0:13:29.77,On Top,,0,0,0,,SUN WORLD
+Dialogue: 0,0:13:31.64,0:13:33.52,On Top,,0,0,0,,WALRUS SCHOOL
+Dialogue: 0,0:17:55.57,0:18:00.54,On Top,,0,0,0,,SAINT SOMMERS, KNIGHT OF GOD, SHEPHERD FAMILY
+Dialogue: 0,0:18:15.59,0:18:20.64,On Top,,0,0,0,,SAINT KILLINGHAM, KNIGHT OF GOD, RIMOSHIFU FAMILY
+Dialogue: 0,0:21:34.13,0:21:37.80,On Top,,0,0,0,,{\i1}kenmei ni me wo korashite{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,On Top,,0,0,0,,{\i1}genzaichi wo tashikameteiru{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,On Top,,0,0,0,,{\i1}mousou to zetsubou ni nareta noumiso dewa{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,On Top,,0,0,0,,{\i1}doushitatte chotto zurechimau ya{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,On Top,,0,0,0,,{\i1}senmei ni ukandekuru no wa{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,On Top,,0,0,0,,{\i1}itsudatte hidoi omoide de{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,On Top,,0,0,0,,{\i1}kantan na taikutsu wo hiroiatsumete wa{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,On Top,,0,0,0,,{\i1}dareka mitai ni nacchimaisou{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,On Top,,0,0,0,,{\i1}ore ni niau mirai wa doredarou{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,On Top,,0,0,0,,{\i1}koko kara jaa ikura me wo korashitemo{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,On Top,,0,0,0,,{\i1}nanimo mie wa shinai sa{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,On Top,,0,0,0,,{\i1}gyakufuu ni nokkatte{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,On Top,,0,0,0,,{\i1}machigatta kuusou wo{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,On Top,,0,0,0,,{\i1}kirisaita unmei no sakeme ni nagashikomu{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,On Top,,0,0,0,,{\i1}daremo ga sou yatte{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,On Top,,0,0,0,,{\i1}inochigake no genjitsu wo kasaneteirunda{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,On Top,,0,0,0,,{\i1}negau hima mo nai hodo{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,On Top,,0,0,0,,{\i1}sawagashii ashita ga kuru{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,On Top,,0,0,0,,{\i1}sono mirai wa hora{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,On Top,,0,0,0,,{\i1}ore no mon da yo{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.97,Default,,0,0,0,,{\i1}Run, until we reach{\i0}
+Dialogue: 0,0:00:15.02,0:00:19.31,Default,,0,0,0,,{\i1}Until we reach you{\i0}
+Dialogue: 0,0:00:24.40,0:00:27.57,Default,,0,0,0,,{\i1}The clear blue open sea{\i0}
+Dialogue: 0,0:00:28.11,0:00:30.91,Default,,0,0,0,,{\i1}A sliver of a miracle{\i0}
+Dialogue: 0,0:00:31.70,0:00:37.20,Default,,0,0,0,,{\i1}We've encountered more\NThan we could ever imagine{\i0}
+Dialogue: 0,0:00:37.75,0:00:40.37,Default,,0,0,0,,{\i1}With every step we take on this journey{\i0}
+Dialogue: 0,0:00:40.42,0:00:44.21,Default,,0,0,0,,{\i1}The goal is still out of sight{\i0}
+Dialogue: 0,0:00:44.25,0:00:47.76,Default,,0,0,0,,{\i1}But we can overcome anything{\i0}
+Dialogue: 0,0:00:47.80,0:00:51.18,Default,,0,0,0,,{\i1}Just to see your smile{\i0}
+Dialogue: 0,0:00:51.22,0:00:55.39,Default,,0,0,0,,{\i1}If we wavered, we couldn't shine{\i0}
+Dialogue: 0,0:00:55.43,0:00:58.98,Default,,0,0,0,,{\i1}We even strove to conquer our weaknesses{\i0}
+Dialogue: 0,0:00:59.02,0:01:04.56,Default,,0,0,0,,{\i1}We, who were truly devoted{\i0}
+Dialogue: 0,0:01:04.61,0:01:08.49,Default,,0,0,0,,{\i1}Have always been the same{\i0}
+Dialogue: 0,0:01:08.53,0:01:09.61,Default,,0,0,0,,{\i1}Run{\i0}
+Dialogue: 0,0:01:09.65,0:01:17.16,Default,,0,0,0,,{\i1}Until we reach\NUntil we reach you, hey{\i0}
+Dialogue: 0,0:01:17.20,0:01:23.83,Default,,0,0,0,,{\i1}Less than legendary?\NNo problem! It's all good!{\i0}
+Dialogue: 0,0:01:23.88,0:01:30.30,Default,,0,0,0,,{\i1}Until the day we can laugh\NFollow the shining map{\i0}
+Dialogue: 0,0:01:30.34,0:01:36.51,Default,,0,0,0,,{\i1}So, no more hesitation, fighter\NIt's gonna be alright{\i0}
+Dialogue: 0,0:01:41.02,0:01:42.73,Default,,0,0,0,,--Treasure!\N--Treasure!
+Dialogue: 0,0:01:42.85,0:01:44.48,Default,,0,0,0,,--Treasure!\N--Treasure!
+Dialogue: 0,0:01:44.61,0:01:46.02,Default,,0,0,0,,Treasure!
+Dialogue: 0,0:01:50.36,0:01:51.95,Default,,0,0,0,,Are they all empty?
+Dialogue: 0,0:01:51.99,0:01:53.91,Default,,0,0,0,,Then this isn't\Nreally a treasure chamber...
+Dialogue: 0,0:01:54.03,0:01:56.12,Default,,0,0,0,,It's just a treasure box chamber!
+Dialogue: 0,0:01:56.24,0:01:58.08,Default,,0,0,0,,You lied to us! You're the worst!
+Dialogue: 0,0:01:58.66,0:02:00.50,Default,,0,0,0,,Don't blame me.
+Dialogue: 0,0:02:00.54,0:02:02.33,Default,,0,0,0,,This is an abandoned castle.
+Dialogue: 0,0:02:02.37,0:02:05.21,Default,,0,0,0,,There's no way\Nthieves are passing that up.
+Dialogue: 0,0:02:05.25,0:02:06.42,Default,,0,0,0,,But look!
+Dialogue: 0,0:02:07.79,0:02:09.67,Default,,0,0,0,,Oh, the key! We found it!
+Dialogue: 0,0:02:10.84,0:02:15.47,Default,,0,0,0,,Even the thieves who come in and out of here\Nwouldn't want it.
+Dialogue: 0,0:02:17.76,0:02:24.02,Default,,0,0,0,,{\i1}"Get the Key!\NLuffy vs. Scopper Gaban"{\i0}
+Dialogue: 0,0:02:46.38,0:02:49.04,Default,,0,0,0,,That means...
+Dialogue: 0,0:02:49.84,0:02:54.01,Default,,0,0,0,,...even villains don't want Loki released.
+Dialogue: 0,0:02:59.68,0:03:02.06,Default,,0,0,0,,Try and take it from me!
+Dialogue: 0,0:03:05.64,0:03:08.06,Default,,0,0,0,,Sir Ya, what are you doing?!
+Dialogue: 0,0:03:08.19,0:03:12.69,Default,,0,0,0,,Didn't you bring us here\Nto give us the key?!
+Dialogue: 0,0:03:13.90,0:03:17.32,Default,,0,0,0,,Why do we need to take it from you?!
+Dialogue: 0,0:03:17.36,0:03:18.16,Default,,0,0,0,,Give it to us!
+Dialogue: 0,0:03:18.28,0:03:21.16,Default,,0,0,0,,Stop complaining and bring it on!
+Dialogue: 0,0:03:21.20,0:03:22.99,Default,,0,0,0,,Or...
+Dialogue: 0,0:03:23.62,0:03:25.62,Default,,0,0,0,,...are you unable to?
+Dialogue: 0,0:03:31.25,0:03:32.42,Default,,0,0,0,,You bastard!
+Dialogue: 0,0:03:32.55,0:03:33.34,Default,,0,0,0,,Luffy!
+Dialogue: 0,0:03:38.51,0:03:39.55,Default,,0,0,0,,Hey, Luffy!
+Dialogue: 0,0:03:40.22,0:03:42.93,Default,,0,0,0,,My dad is a Human.
+Dialogue: 0,0:03:43.06,0:03:44.39,Default,,0,0,0,,What?!
+Dialogue: 0,0:03:44.52,0:03:47.89,Default,,0,0,0,,Huh?! Your dad is human?!
+Dialogue: 0,0:03:48.02,0:03:52.65,Default,,0,0,0,,He used to be a pirate.\NHe wouldn't lose to even Elbaph warriors!
+Dialogue: 0,0:03:52.77,0:03:55.24,Default,,0,0,0,,My husband is younger than me,
+Dialogue: 0,0:03:55.28,0:03:58.99,Default,,0,0,0,,but he pouts, saying that he's the only one\Ngetting older and won't marry me.
+Dialogue: 0,0:04:32.15,0:04:33.65,Default,,0,0,0,,No, no.
+Dialogue: 0,0:04:33.69,0:04:37.15,Default,,0,0,0,,Old man! I just wanna\Nhandle things with Loki,
+Dialogue: 0,0:04:37.61,0:04:40.03,Default,,0,0,0,,so I can go back to the banquet!
+Dialogue: 0,0:04:41.03,0:04:42.74,Default,,0,0,0,,I see.
+Dialogue: 0,0:04:43.53,0:04:46.29,Default,,0,0,0,,Banquets are fun.
+Dialogue: 0,0:04:47.66,0:04:48.46,Default,,0,0,0,,Then...
+Dialogue: 0,0:04:51.08,0:04:53.04,Default,,0,0,0,,...just take it from me.
+Dialogue: 0,0:04:54.38,0:04:57.51,Default,,0,0,0,,He's completely impossible to reason with.
+Dialogue: 0,0:05:09.89,0:05:10.94,Default,,0,0,0,,Fine!
+Dialogue: 0,0:05:25.99,0:05:26.83,Default,,0,0,0,,Haki!
+Dialogue: 0,0:05:40.84,0:05:43.05,Default,,0,0,0,,H-Hey, Sir Ya!
+Dialogue: 0,0:05:43.59,0:05:45.39,Default,,0,0,0,,This can't be happening! Luffy!
+Dialogue: 0,0:06:03.99,0:06:06.12,Default,,0,0,0,,Hey! You caught me by surprise!
+Dialogue: 0,0:06:06.16,0:06:07.41,Default,,0,0,0,,Old man!
+Dialogue: 0,0:06:13.96,0:06:16.33,Default,,0,0,0,,Nice straw hat.
+Dialogue: 0,0:06:17.09,0:06:19.92,Default,,0,0,0,,I think that suits you\Nmuch better than the helmet.
+Dialogue: 0,0:06:22.97,0:06:24.26,Default,,0,0,0,,Of course!
+Dialogue: 0,0:06:25.26,0:06:28.31,Default,,0,0,0,,This is a treasure I'm looking after\Nfor Shanks!
+Dialogue: 0,0:06:29.64,0:06:31.56,Default,,0,0,0,,Give me the key!
+Dialogue: 0,0:06:36.02,0:06:38.94,Default,,0,0,0,,You're looking after it?\NHe didn't give it to you?
+Dialogue: 0,0:06:40.07,0:06:41.69,Default,,0,0,0,,What a cheapskate!
+Dialogue: 0,0:06:43.32,0:06:46.11,Default,,0,0,0,,You idiot! That's not the point!
+Dialogue: 0,0:06:52.12,0:06:57.38,Default,,0,0,0,,You don't know him!\NSo don't call him a cheapskate!
+Dialogue: 0,0:07:32.41,0:07:34.87,Default,,0,0,0,,You've got a smart mouth, you brat!
+Dialogue: 0,0:07:47.80,0:07:50.01,Default,,0,0,0,,What is he doing? Come on.
+Dialogue: 0,0:07:50.14,0:07:52.18,Default,,0,0,0,,W-Well, Ultrarare Nami...
+Dialogue: 0,0:07:52.72,0:07:56.94,Default,,0,0,0,,S-Sir Ya is incredibly strong.\NEven Ultrarare Luffy can't...
+Dialogue: 0,0:08:00.15,0:08:00.98,Default,,0,0,0,,Axes?
+Dialogue: 0,0:08:30.93,0:08:32.30,Default,,0,0,0,,Luffy, watch out!
+Dialogue: 0,0:08:35.18,0:08:36.43,Default,,0,0,0,,Yasotakeru.
+Dialogue: 0,0:09:16.22,0:09:16.89,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:09:51.26,0:09:53.43,Default,,0,0,0,,{\i1}He's got a solid crew.{\i0}
+Dialogue: 0,0:09:56.89,0:09:58.39,Default,,0,0,0,,Hey, Luffy!
+Dialogue: 0,0:10:26.84,0:10:28.17,Default,,0,0,0,,Sorry, sorry.
+Dialogue: 0,0:10:35.55,0:10:37.30,Default,,0,0,0,,Let's do it, Zoro!
+Dialogue: 0,0:10:37.76,0:10:38.64,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:10:40.14,0:10:42.85,Default,,0,0,0,,{\i1}So that's his white-colored form...{\i0}
+Dialogue: 0,0:10:50.28,0:10:51.36,Default,,0,0,0,,Brace yourself!
+Dialogue: 0,0:11:16.01,0:11:17.30,Default,,0,0,0,,I surrender!
+Dialogue: 0,0:11:23.68,0:11:25.89,Default,,0,0,0,,Cut the crap, geezer!
+Dialogue: 0,0:11:27.27,0:11:30.65,Default,,0,0,0,,Whoa, take it easy. It was just a joke.
+Dialogue: 0,0:11:30.77,0:11:35.03,Default,,0,0,0,,You almost killed me! That is not a joke!
+Dialogue: 0,0:11:35.07,0:11:36.86,Default,,0,0,0,,You could've killed me! You idiot!
+Dialogue: 0,0:11:36.99,0:11:38.87,Default,,0,0,0,,--You're alive. Let it go.\N--You stupid geezer! Idiot!
+Dialogue: 0,0:11:41.45,0:11:44.54,Default,,0,0,0,,Then what was that all about? Gee.
+Dialogue: 0,0:11:48.12,0:11:49.54,Default,,0,0,0,,Look behind you.
+Dialogue: 0,0:11:49.58,0:11:52.75,Default,,0,0,0,,You already got the key.
+Dialogue: 0,0:12:01.22,0:12:04.64,Default,,0,0,0,,U-Ultrarare Luffy, everyone,\Nthe truth is, he is...
+Dialogue: 0,0:12:04.77,0:12:06.52,Default,,0,0,0,,Not now, Rodo.
+Dialogue: 0,0:12:16.99,0:12:20.99,Default,,0,0,0,,If Elbaph is still in one piece\Nwhen you're moving on from here,
+Dialogue: 0,0:12:21.62,0:12:23.87,Default,,0,0,0,,come see me.
+Dialogue: 0,0:12:23.99,0:12:25.33,Default,,0,0,0,,What?!
+Dialogue: 0,0:12:25.45,0:12:27.71,Default,,0,0,0,,Why would we?!\NWe don't wanna see you again!
+Dialogue: 0,0:12:27.83,0:12:31.08,Default,,0,0,0,,That's right, you fool! About the key...
+Dialogue: 0,0:12:31.13,0:12:32.38,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:12:32.42,0:12:34.09,Default,,0,0,0,,But we're not gonna see you again!
+Dialogue: 0,0:12:50.52,0:12:52.19,Default,,0,0,0,,I get the point.
+Dialogue: 0,0:12:52.81,0:12:54.15,Default,,0,0,0,,But Shanks,
+Dialogue: 0,0:12:54.65,0:12:58.28,Default,,0,0,0,,what makes you think\NI'll just trust this guy?
+Dialogue: 0,0:13:01.66,0:13:04.83,Default,,0,0,0,,Fair enough. Do as you please, then.
+Dialogue: 0,0:13:04.87,0:13:06.20,Default,,0,0,0,,Gaban-{\i1}san{\i0}!
+Dialogue: 0,0:13:32.23,0:13:33.52,Default,,0,0,0,,Run!
+Dialogue: 0,0:13:37.86,0:13:38.74,Default,,0,0,0,,Come on!
+Dialogue: 0,0:13:39.24,0:13:40.95,Default,,0,0,0,,Ya-hoo!
+Dialogue: 0,0:13:47.04,0:13:48.75,Default,,0,0,0,,Get back here!
+Dialogue: 0,0:13:51.16,0:13:51.87,Default,,0,0,0,,Go, go!
+Dialogue: 0,0:14:00.30,0:14:03.59,Default,,0,0,0,,Hey! Climbing up a tree is cheating!
+Dialogue: 0,0:14:09.39,0:14:12.48,Default,,0,0,0,,The boys are playing tag again.
+Dialogue: 0,0:14:12.60,0:14:15.15,Default,,0,0,0,,They'll never grow up, will they?
+Dialogue: 0,0:14:37.84,0:14:40.05,Default,,0,0,0,,What's that?
+Dialogue: 0,0:14:42.47,0:14:43.55,Default,,0,0,0,,Ms. Ange!
+Dialogue: 0,0:14:43.67,0:14:46.14,Default,,0,0,0,,Ms. Ange! Ms. Ange! Ms. Ange!
+Dialogue: 0,0:14:46.51,0:14:47.43,Default,,0,0,0,,Yes?
+Dialogue: 0,0:14:47.55,0:14:49.64,Default,,0,0,0,,--There's something strange!\N--Really strange!
+Dialogue: 0,0:14:49.76,0:14:50.47,Default,,0,0,0,,What?
+Dialogue: 0,0:14:50.60,0:14:53.48,Default,,0,0,0,,--This way, this way!\N--Hurry up!
+Dialogue: 0,0:14:56.23,0:14:57.44,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:15:01.11,0:15:04.15,Default,,0,0,0,,Look, look, look! A bird, a bird, a bird!
+Dialogue: 0,0:15:05.11,0:15:06.86,Default,,0,0,0,,A bird! A bird, a bird!
+Dialogue: 0,0:15:06.99,0:15:08.45,Default,,0,0,0,,Birds aren't...
+Dialogue: 0,0:15:08.99,0:15:10.91,Default,,0,0,0,,...exactly rare...
+Dialogue: 0,0:15:11.04,0:15:13.58,Default,,0,0,0,,No! That one's so strange!
+Dialogue: 0,0:15:15.96,0:15:17.21,Default,,0,0,0,,Where?
+Dialogue: 0,0:15:17.33,0:15:19.29,Default,,0,0,0,,Where did it go?
+Dialogue: 0,0:15:31.68,0:15:33.43,Default,,0,0,0,,There is a school...
+Dialogue: 0,0:15:35.35,0:15:37.15,Default,,0,0,0,,It's like it was made just for us.
+Dialogue: 0,0:16:18.94,0:16:19.90,Default,,0,0,0,,I'll begin the summoning.
+Dialogue: 0,0:16:20.40,0:16:21.15,Default,,0,0,0,,Go ahead.
+Dialogue: 0,0:17:19.41,0:17:22.29,Default,,0,0,0,,{\i1}Yeah. I got it.{\i0}
+Dialogue: 0,0:17:22.33,0:17:24.54,Default,,0,0,0,,{\i1}I don't mind going at all, but...{\i0}
+Dialogue: 0,0:17:25.42,0:17:28.51,Default,,0,0,0,,{\i1}Where are we leaving from?!\NWhere's the Abyss?!{\i0}
+Dialogue: 0,0:17:32.01,0:17:36.43,Default,,0,0,0,,{\i1}If I'm going, give me about an hour.{\i0}
+Dialogue: 0,0:17:37.06,0:17:39.68,Default,,0,0,0,,{\i1}Where?! Where, where, where?!{\i0}
+Dialogue: 0,0:17:40.18,0:17:44.36,Default,,0,0,0,,{\i1}Come on,\Nthere's tons of stuff to do to get ready.{\i0}
+Dialogue: 0,0:17:44.81,0:17:46.57,Default,,0,0,0,,{\i1}Like getting changed!{\i0}
+Dialogue: 0,0:17:47.02,0:17:49.44,Default,,0,0,0,,{\i1}A Knight of God...{\i0}
+Dialogue: 0,0:17:52.15,0:17:55.20,Default,,0,0,0,,...can't just walk out naked!
+Dialogue: 0,0:17:56.74,0:17:58.91,Default,,0,0,0,,So what's going on?
+Dialogue: 0,0:17:58.95,0:18:00.54,Default,,0,0,0,,With getting food here!
+Dialogue: 0,0:18:00.58,0:18:03.87,Default,,0,0,0,,There's no way\Ngods would end up starving to death, right?
+Dialogue: 0,0:18:04.46,0:18:06.25,Default,,0,0,0,,--Hello?\N--Where, where, where?!
+Dialogue: 0,0:18:06.38,0:18:08.67,Default,,0,0,0,,--What? Mental Waves...\N--Where, where, where...
+Dialogue: 0,0:18:08.80,0:18:10.63,Default,,0,0,0,,--Hello? Can you hear me?\N--Where, where, where?!
+Dialogue: 0,0:18:11.22,0:18:13.47,Default,,0,0,0,,This is bad! Really bad!
+Dialogue: 0,0:18:13.51,0:18:16.43,Default,,0,0,0,,I'm late! I'm late!
+Dialogue: 0,0:18:16.89,0:18:18.22,Default,,0,0,0,,I was practically half-asleep.
+Dialogue: 0,0:18:18.26,0:18:20.64,Default,,0,0,0,,Where did they tell me to go?!
+Dialogue: 0,0:18:21.73,0:18:23.39,Default,,0,0,0,,Hustle! Hustle! Hustle!
+Dialogue: 0,0:18:23.52,0:18:25.77,Default,,0,0,0,,Shut up, Killingham.
+Dialogue: 0,0:18:27.52,0:18:29.57,Default,,0,0,0,,For now, I guess I'll get dressed.
+Dialogue: 0,0:18:29.61,0:18:31.82,Default,,0,0,0,,No, I gotta go to the bathroom first.
+Dialogue: 0,0:18:33.07,0:18:34.11,Default,,0,0,0,,Gee...
+Dialogue: 0,0:18:34.16,0:18:36.74,Default,,0,0,0,,I hate getting old.
+Dialogue: 0,0:18:38.58,0:18:39.95,Default,,0,0,0,,Killingham?
+Dialogue: 0,0:18:41.79,0:18:43.41,Default,,0,0,0,,Sommers?
+Dialogue: 0,0:18:46.33,0:18:48.42,Default,,0,0,0,,What? Shamrock?!
+Dialogue: 0,0:18:48.46,0:18:49.71,Default,,0,0,0,,And Gunko!
+Dialogue: 0,0:18:50.30,0:18:53.30,Default,,0,0,0,,Why are you here at my house?\NDo you need something?
+Dialogue: 0,0:19:06.27,0:19:07.65,Default,,0,0,0,,What?!
+Dialogue: 0,0:19:07.77,0:19:10.86,Default,,0,0,0,,We're in Elbaph?!
+Dialogue: 0,0:19:16.16,0:19:19.33,Default,,0,0,0,,You don't normally summon someone\Nalong with the sofa in their room!
+Dialogue: 0,0:19:26.00,0:19:30.09,Default,,0,0,0,,So this is the land of Giants.
+Dialogue: 0,0:19:30.13,0:19:33.17,Default,,0,0,0,,What's that tree? It's massive.
+Dialogue: 0,0:19:33.67,0:19:36.97,Default,,0,0,0,,We only needed one.
+Dialogue: 0,0:19:37.34,0:19:39.01,Default,,0,0,0,,Why are there two of you?
+Dialogue: 0,0:19:39.76,0:19:42.72,Default,,0,0,0,,Because you're going back, Commander.
+Dialogue: 0,0:19:42.85,0:19:44.39,Default,,0,0,0,,Me?
+Dialogue: 0,0:19:44.52,0:19:46.39,Default,,0,0,0,,That's an order from above.
+Dialogue: 0,0:19:47.40,0:19:49.15,Default,,0,0,0,,Oh, that's what this is about.
+Dialogue: 0,0:19:51.23,0:19:55.82,Default,,0,0,0,,It's fair to say that the Holy Land\Nis facing a dire situation right now.
+Dialogue: 0,0:19:56.57,0:19:59.62,Default,,0,0,0,,After the Levely,\Nthings are going crazy up there.
+Dialogue: 0,0:20:03.24,0:20:05.41,Default,,0,0,0,,They probably need you there.
+Dialogue: 0,0:20:06.12,0:20:07.21,Default,,0,0,0,,Shamrock.
+Dialogue: 0,0:20:09.75,0:20:12.21,Default,,0,0,0,,What's the situation and the mission?
+Dialogue: 0,0:20:12.63,0:20:15.88,Default,,0,0,0,,What are you doing\Nin an unaffiliated country like this?
+Dialogue: 0,0:20:16.63,0:20:19.01,Default,,0,0,0,,Paying your respects at Harald's grave?
+Dialogue: 0,0:20:35.53,0:20:39.24,Default,,0,0,0,,Okay, okay. So that's the plan.
+Dialogue: 0,0:20:39.28,0:20:43.08,Default,,0,0,0,,We'll kidnap some brats\Nand take them to the Holy Land.
+Dialogue: 0,0:20:43.20,0:20:44.29,Default,,0,0,0,,That's correct.
+Dialogue: 0,0:20:44.41,0:20:46.16,Default,,0,0,0,,But how do we do that?
+Dialogue: 0,0:20:46.20,0:20:49.87,Default,,0,0,0,,The kids here are too big\Nto stuff into bags.
+Dialogue: 0,0:20:50.33,0:20:54.63,Default,,0,0,0,,Those without the mark\Ncan't travel through the Abyss...
+Dialogue: 0,0:20:55.13,0:20:57.76,Default,,0,0,0,,That means...
+Dialogue: 0,0:21:00.55,0:21:04.97,Default,,0,0,0,,We need to transport them by ship.
+Dialogue: 0,0:21:09.69,0:21:10.85,Default,,0,0,0,,This son of a...
+Dialogue: 0,0:21:13.56,0:21:15.02,Default,,0,0,0,,Well...
+Dialogue: 0,0:21:15.61,0:21:18.03,Default,,0,0,0,,Considering your powers...
+Dialogue: 0,0:21:24.62,0:21:26.54,Default,,0,0,0,,make a game out of it.
+Dialogue: 0,0:21:34.13,0:21:37.80,Default,,0,0,0,,{\i1}Here I am straining both my eyes{\i0}
+Dialogue: 0,0:21:39.55,0:21:43.30,Default,,0,0,0,,{\i1}And checking where I am standing right now{\i0}
+Dialogue: 0,0:21:44.76,0:21:49.31,Default,,0,0,0,,{\i1}With my brain consumed\NBy all the delusion and despair{\i0}
+Dialogue: 0,0:21:49.35,0:21:52.60,Default,,0,0,0,,{\i1}I'm always bound to be a little off somehow{\i0}
+Dialogue: 0,0:21:53.23,0:21:57.02,Default,,0,0,0,,{\i1}The things that come up vividly{\i0}
+Dialogue: 0,0:21:58.40,0:22:02.07,Default,,0,0,0,,{\i1}Are always the cruel memories{\i0}
+Dialogue: 0,0:22:03.78,0:22:08.20,Default,,0,0,0,,{\i1}I gather up the scraps\NOf the simple boredom of my life{\i0}
+Dialogue: 0,0:22:08.24,0:22:11.79,Default,,0,0,0,,{\i1}I might turn into somebody else but me{\i0}
+Dialogue: 0,0:22:13.37,0:22:16.46,Default,,0,0,0,,{\i1}I wonder which future\NWould fit someone like me now{\i0}
+Dialogue: 0,0:22:16.50,0:22:20.38,Default,,0,0,0,,{\i1}From here on\NNo matter how hard I try to strain my eyes{\i0}
+Dialogue: 0,0:22:20.42,0:22:22.84,Default,,0,0,0,,{\i1}I'll still see nothing anyhow{\i0}
+Dialogue: 0,0:22:22.88,0:22:26.30,Default,,0,0,0,,{\i1}I'm riding the headwind{\i0}
+Dialogue: 0,0:22:26.35,0:22:29.18,Default,,0,0,0,,{\i1}I pour it into the tear of destiny{\i0}
+Dialogue: 0,0:22:29.22,0:22:33.64,Default,,0,0,0,,{\i1}As I split all the false fantasies apart{\i0}
+Dialogue: 0,0:22:33.69,0:22:37.19,Default,,0,0,0,,{\i1}And everyone's{\i0}
+Dialogue: 0,0:22:37.23,0:22:41.74,Default,,0,0,0,,{\i1}Piling up their own life-or-death reality\NAll the time just like that{\i0}
+Dialogue: 0,0:22:41.78,0:22:44.32,Default,,0,0,0,,{\i1}Then tomorrow comes way too loud{\i0}
+Dialogue: 0,0:22:44.36,0:22:48.87,Default,,0,0,0,,{\i1}Leaving no time even just to pray{\i0}
+Dialogue: 0,0:22:48.91,0:22:53.71,Default,,0,0,0,,{\i1}And that future we see{\i0}
+Dialogue: 0,0:22:53.75,0:22:57.88,Default,,0,0,0,,{\i1}It all belongs to me{\i0}
+Dialogue: 0,0:23:04.13,0:23:08.26,Default,,0,0,0,,{\i1}Luffy and Zoro go down to the Underworld\Nwith the key to unchain Loki,{\i0}
+Dialogue: 0,0:23:08.30,0:23:12.18,Default,,0,0,0,,{\i1}only to find him badly battered.{\i0}
+Dialogue: 0,0:23:12.22,0:23:14.60,Default,,0,0,0,,{\i1}As the evil hands of the invaders\Nclose in,{\i0}
+Dialogue: 0,0:23:14.64,0:23:19.77,Default,,0,0,0,,{\i1}the Accursed Prince bound to the Jewel Tree Adam\Nis finally unleashed!{\i0}
+Dialogue: 0,0:23:19.90,0:23:21.69,Default,,0,0,0,,On the next episode of ONE PIECE!
+Dialogue: 0,0:23:21.73,0:23:25.78,Default,,0,0,0,,"The Heinous Sinner -\NLoki of the Underworld Freed?!"
+Dialogue: 0,0:23:25.82,0:23:30.62,Default,,0,0,0,,I'm gonna be King of the Pirates!
+
