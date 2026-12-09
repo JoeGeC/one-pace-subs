@@ -6154,3 +6154,11 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Gunko, Knight of God (card) | 神之騎士團 軍子 | |
 | Shamrock, Commander of the Knights of God (1167 title) | 夏姆洛克 / 神之騎士團團長 | COINED phonetic — verify when it airs |
 | Mermaid Inlet / Neptunians | 人魚灣 / 海王類 | |
+| Saint Figarland Shamrock (Commander of the Knights of God, son of Garling) | 費加蘭德·夏姆洛克 / 夏姆洛克聖 | VERIFIED verify_names.py (Fandom zh), 1167. 1167 title 「夏姆洛克現身──神之騎士團團長」 |
+| Figarland family (Fandom form) | 費加蘭德家 | VERIFIED via Shamrock page; supersedes coined 費加蘭 (L5985) for Elbaf files. Card "A son of Saint Garling of the Five Elders" = 五老星加林聖之子 |
+| Saint Manmayer Gunko | 曼麥亞·軍子 / 軍子聖 | VERIFIED verify_names.py, 1167; supersedes coined 曼梅耶家 (L6002) → 曼麥亞家 |
+| Arrow-Arrow Fruit / Arrow-Woman (Gunko) | 箭箭果實 / 箭人 | COINED, 1167 (resolver returned unrelated 柯鐵) |
+| Ancient Giants (horned, Oars' kin) | 古代巨人族 | 1167 |
+| Rodo the Nerd (childhood taunt) | 宅男羅德 | 1167 |
+| 1168 preview title: Ancient History - The Harley Passed Down by Elbaph | 「古代史──艾爾巴夫流傳的《哈雷》」 | 1167 |
+| Hajrudin = King Harald's son by another woman (Loki's half brother) | 同父異母的兄弟 | 1167 |
