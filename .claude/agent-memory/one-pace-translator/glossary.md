@@ -6169,3 +6169,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Mollymére (Luffy's mangling of Bell-mère) | 莫莉梅爾 (Nami corrects: 貝爾梅爾小姐) | 1168 |
 | Harley text: First/Second/Third World; sun/earth/forest/sea god; half-moon, broken moon, promised day | 最初的世界／第二個世界／第三個世界；太陽神／大地之神／森林之神／海之神；半月之人、破碎之月、約定之日 | 1168. Refrains: 而他們將永不相見 / 而他們必將相見 |
 | Ancient children's wall paintings (petrified bark), national cultural heritage | 壁畫 / 國家文化遺產 | 1168 |
+| 1169 title: The Legend Lurking in Elbaph - The Identity of the Mountain-Eater | 「潛藏於艾爾巴夫的傳說──『食山者』的真面目」 | 1169 |
+| Mr. Ya / Sir Ya (Gaban's Elbaf alias; Rodo says "Sir Ya") | 亞先生 / 亞大人 | COINED, 1169 (verify_names "Mr. Ya" → Scopper Gaban 斯克巴·賈巴) |
+| "Mountain-Eater" (Gaban epithet) / Pirate King's Left Arm / Preacher of Love | 「食山者」 / 海賊王的左臂 / 愛的傳道者 | COINED, 1169 |
+| Gaban = Ripley's husband, Collun's father; lives in Elbaf 20+ yrs | 莉普莉的丈夫 / 柯倫的父親 | 1169 |
+| Dosundada / Long-Limb-Necks (hybrid races) | 多孫達達族 / 長手長頸族 | COINED, 1169 (resolver returned unrelated 夏洛特·諾爾蔓德; Snakeneck NOT_FOUND) |
+| Throne room / magic circle / treasure (box) chamber, Aurust Castle | 王座廳 / 魔法陣 / 寶物庫・寶箱庫 | 1169 |
+| 1170 preview title: Get the Key! Luffy vs. Scopper Gaban | 「搶下鑰匙！魯夫對決斯克巴·賈巴」 | 1169 |
