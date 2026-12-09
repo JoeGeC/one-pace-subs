@@ -6238,3 +6238,6 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | zombie woman (Gunko) | 殭屍女 | 1177 |
 | MMA / mystical creatures | 幻獸 | COINED, 1177 |
 | 1178 preview title: Protect History and the Future - Robin and Gaban Go on the Attack | 「守護歷史與未來──羅賓與賈巴展開攻勢」 | 1177 |
+| Craspedia (Robin, after Cien Fleurs) | 金槌花 | COINED, 1178 |
+| Cuatro Mano … Clutch (split) | 四手！／鎖技！ | established, 1178 |
+| 1179 preview title: One Do-or-Die Second - Gaban vs. the Knights of God | 「決死的一秒──賈巴對決神之騎士團」 | 1178 |
