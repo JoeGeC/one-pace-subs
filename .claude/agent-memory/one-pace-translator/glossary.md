@@ -6162,3 +6162,10 @@ Reconciled cross-episode splits (surgical string-swaps applied to zh-TW files): 
 | Rodo the Nerd (childhood taunt) | 宅男羅德 | 1167 |
 | 1168 preview title: Ancient History - The Harley Passed Down by Elbaph | 「古代史──艾爾巴夫流傳的《哈雷》」 | 1167 |
 | Hajrudin = King Harald's son by another woman (Loki's half brother) | 同父異母的兄弟 | 1167 |
+| Cerberus (Shamrock's multi-headed sword) | 刻耳柏洛斯 | 1168; follows L1139 form (not 地獄犬 L1347). Unverified vs Fandom |
+| Shamrock = Shanks' estranged younger twin brother / lower world | 斷絕往來的雙胞胎弟弟 / 下界 | 1168 |
+| Principal Kiba (Walrus School) / Skaldi / Ylva / Mag (Elbaf schoolchildren) | 基巴校長 / 斯卡蒂 / 伊爾娃 / 馬格 | COINED, 1168 (verify_names: Kiba hit unrelated frog; others NOT_FOUND) |
+| Franky's group, Jewel Tree Adam tour (card) | 佛朗基組 寶樹亞當參觀行 | 1168 |
+| Mollymére (Luffy's mangling of Bell-mère) | 莫莉梅爾 (Nami corrects: 貝爾梅爾小姐) | 1168 |
+| Harley text: First/Second/Third World; sun/earth/forest/sea god; half-moon, broken moon, promised day | 最初的世界／第二個世界／第三個世界；太陽神／大地之神／森林之神／海之神；半月之人、破碎之月、約定之日 | 1168. Refrains: 而他們將永不相見 / 而他們必將相見 |
+| Ancient children's wall paintings (petrified bark), national cultural heritage | 壁畫 / 國家文化遺產 | 1168 |
